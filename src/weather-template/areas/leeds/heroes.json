@@ -1,0 +1,150 @@
+[
+ [
+  "cc",
+  {
+   "file": "leeds-city-centre.jpg",
+   "mime": "image/jpeg",
+   "meta": [
+    [
+     "alt",
+     "Crown Point Bridge over the River Aire in Leeds, with Leeds city centre rooftops, domes and towers behind."
+    ],
+    [
+     "cap",
+     "River Aire and Crown Point Bridge, Leeds city centre"
+    ],
+    [
+     "by",
+     "Chemical Engineer"
+    ],
+    [
+     "site",
+     "Wikimedia Commons"
+    ],
+    [
+     "pg",
+     "https://commons.wikimedia.org/wiki/File:Crown_Point_Bridge_Leeds_11_August_2018_6.jpg"
+    ],
+    [
+     "lic",
+     "CC BY-SA 4.0"
+    ],
+    [
+     "licurl",
+     "https://creativecommons.org/licenses/by-sa/4.0"
+    ]
+   ]
+  }
+ ],
+ [
+  "hd",
+  {
+   "file": "headingley.jpg",
+   "mime": "image/jpeg",
+   "meta": [
+    [
+     "alt",
+     "The stone spire and red roofs of St Michael's Church, Headingley, behind bare trees under a blue sky."
+    ],
+    [
+     "cap",
+     "St Michael's Church, Headingley"
+    ],
+    [
+     "by",
+     "Stephen Craven"
+    ],
+    [
+     "site",
+     "Wikimedia Commons"
+    ],
+    [
+     "pg",
+     "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Church,_Headingley.jpg"
+    ],
+    [
+     "lic",
+     "CC BY-SA 2.0"
+    ],
+    [
+     "licurl",
+     "https://creativecommons.org/licenses/by-sa/2.0"
+    ]
+   ]
+  }
+ ],
+ [
+  "rh",
+  {
+   "file": "roundhay.jpg",
+   "mime": "image/jpeg",
+   "meta": [
+    [
+     "alt",
+     "The Upper Lake in Roundhay Park with a fountain and trees along the far bank."
+    ],
+    [
+     "cap",
+     "Upper Lake, Roundhay Park"
+    ],
+    [
+     "by",
+     "Mark Anderson"
+    ],
+    [
+     "site",
+     "Wikimedia Commons"
+    ],
+    [
+     "pg",
+     "https://commons.wikimedia.org/wiki/File:Upper_Lake,_Roundhay_Park_-_geograph.org.uk_-_3614724.jpg"
+    ],
+    [
+     "lic",
+     "CC BY-SA 2.0"
+    ],
+    [
+     "licurl",
+     "https://creativecommons.org/licenses/by-sa/2.0"
+    ]
+   ]
+  }
+ ],
+ [
+  "ks",
+  {
+   "file": "kirkstall.jpg",
+   "mime": "image/jpeg",
+   "meta": [
+    [
+     "alt",
+     "The ruined stone church of Kirkstall Abbey with its round-arched west doorway and lawn in front."
+    ],
+    [
+     "cap",
+     "Kirkstall Abbey"
+    ],
+    [
+     "by",
+     "Andy Li"
+    ],
+    [
+     "site",
+     "Wikimedia Commons"
+    ],
+    [
+     "pg",
+     "https://commons.wikimedia.org/wiki/File:Kirkstall_Abbey_-_Church.jpg"
+    ],
+    [
+     "lic",
+     "CC0"
+    ],
+    [
+     "licurl",
+     "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    ]
+   ]
+  }
+ ]
+]
