@@ -1,0 +1,6305 @@
+{
+ "meta": {
+  "area": "neath-port-talbot",
+  "fetched_at": "2026-12-06T07:01:08Z",
+  "days": 120,
+  "sources_ok": [
+   "porttalbot",
+   "npt-council",
+   "margam",
+   "eventbrite",
+   "useyourlocal",
+   "npt-democracy",
+   "neathrfc",
+   "allwalessport"
+  ],
+  "sources_failed": [
+   {
+    "id": "gwynhall",
+    "error": "Blocked: curl exit 92: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+   },
+   {
+    "id": "wherecanwego",
+    "error": "RuntimeError: parsed zero events (page layout changed?)"
+   },
+   {
+    "id": "pontardawe-arts",
+    "error": "Blocked: curl exit 92: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+   }
+  ],
+  "counts": {
+   "porttalbot": 9,
+   "npt-council": 103,
+   "margam": 5,
+   "eventbrite": 7,
+   "eventbrite_dropped_out_of_area": 32,
+   "useyourlocal": 6,
+   "npt-democracy": 44,
+   "neathrfc": 7,
+   "allwalessport": 191
+  }
+ },
+ "events": [
+  {
+   "id": "5a62b64653a9",
+   "title": "'Make me an ELF ' Christmas Workshops 2026",
+   "dates": [
+    "2026-12-06"
+   ],
+   "time": null,
+   "venue": "Margam Country Park, Neath Port Talbot County Borough Council, Neath Port Talbot, SA13 2TJ",
+   "town": "Margam",
+   "url": "https://www.eventbrite.co.uk/e/make-me-an-elf-christmas-workshops-2026-tickets-1996097534459",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "eventbrite",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "a532170f2a72",
+   "title": "12 Days of Christmas Hunt",
+   "dates": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "time": null,
+   "venue": "Gnoll Country Park",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60982",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "64d95a8efe07",
+   "title": "Briton Ferry Llansawel v Caerau Ely (youth)",
+   "dates": [
+    "2026-12-06"
+   ],
+   "time": null,
+   "venue": "Briton Ferry Llansawel (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/youth-football.aspx?cid=20908",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: youth football, FAW Youth Cup: FAW Youth Cup",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b0a134f66b33",
+   "title": "Santa Deer Feeds 2026",
+   "dates": [
+    "2026-12-06"
+   ],
+   "time": null,
+   "venue": "Margam Country Park, Neath Port Talbot County Borough Council, Neath Port Talbot, SA13 2TJ",
+   "town": "Margam",
+   "url": "https://www.eventbrite.co.uk/e/santa-deer-feeds-2026-tickets-1997683631518",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "eventbrite",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "3b86b61cd59f",
+   "title": "Santa and Soft Play at Gnoll Country Park",
+   "dates": [
+    "2026-12-06"
+   ],
+   "time": null,
+   "venue": "Gnoll Country Park",
+   "town": null,
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173678694/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173678694/events/428812895",
+   "price": null,
+   "category": null,
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "8ab29cf64c22",
+   "title": "Skewen's Christmas Festival: Ice Rink",
+   "dates": [
+    "2026-12-06"
+   ],
+   "time": null,
+   "venue": "Skewen Park, Wern Road, Skewen, SA10 6DP",
+   "town": "Skewen",
+   "url": "https://www.eventbrite.co.uk/e/skewens-christmas-festival-ice-rink-tickets-2002198639027",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "eventbrite",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2c4cc4c66d4d",
+   "title": "Santa and Soft play at Gnoll Country Park",
+   "dates": [
+    "2026-12-06"
+   ],
+   "time": "10:00",
+   "venue": "Gnoll Country Park",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60978",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "d0c9457ede3a",
+   "title": "Vivian Park Christmas Event",
+   "dates": [
+    "2026-12-06"
+   ],
+   "time": "14:00",
+   "venue": "Vivian Park",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=57696",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "e2fc6e8be243",
+   "title": "Goytre United v AFC Llwydcoed",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": null,
+   "venue": "Goytre United (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20157",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, FAW Cymru Reserves: South West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "e123eae1538d",
+   "title": "General Licensing Committee",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": "09:30",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=571&MId=13209",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "75466e2e6383",
+   "title": "Adult Board Games",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": "10:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=55043",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "8357e8cf6bf5",
+   "title": "Celtic Freeport Public Funds Committee",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=551&MId=13393",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "5b1d3475da6a",
+   "title": "Library of Things",
+   "dates": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-22"
+   ],
+   "time": "10:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54994",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "93b2a416e77e",
+   "title": "Talk with Tess Coffee Morning @ Cwmafan Library.",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21"
+   ],
+   "time": "10:00",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56301",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "c122b51ec291",
+   "title": "Art for Wellbeing",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08",
+    "2027-03-15",
+    "2027-03-22",
+    "2027-03-29",
+    "2027-04-05"
+   ],
+   "time": "10:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60723",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "ddd1cb435f9f",
+   "title": "Bore Coffi",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53913",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "3a3f54ae5372",
+   "title": "Knitting Group",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08",
+    "2027-03-15",
+    "2027-03-22",
+    "2027-03-29",
+    "2027-04-05"
+   ],
+   "time": "10:30",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54207",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "c39c31925625",
+   "title": "Monday Song & Rhyme",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54800",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "6d386fe7ea1c",
+   "title": "Song & Rhyme",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14"
+   ],
+   "time": "10:30",
+   "venue": "Neath Library",
+   "town": "Neath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=57464",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "bbeb37c8ba6e",
+   "title": "Welsh Reading Group",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": "10:30",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56099",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "ac1ef0830f16",
+   "title": "IT Support @ Cwmafan Library.",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14"
+   ],
+   "time": "14:00",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=58387",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "c0c4eae26902",
+   "title": "IT Support with Adult Community Learning",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08",
+    "2027-03-15",
+    "2027-03-22",
+    "2027-03-29",
+    "2027-04-05"
+   ],
+   "time": "14:00",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60551",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "8de8b1755853",
+   "title": "Monday Lego Club @ Cwmafan Library.",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56512",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "4d5b43d020c7",
+   "title": "Monday Reading Group",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": "14:30",
+   "venue": "Neath Library",
+   "town": "Neath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=57534",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "45c3d553d121",
+   "title": "Monday Lego Club",
+   "dates": [
+    "2026-12-07",
+    "2026-12-14"
+   ],
+   "time": "15:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54257",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "750da470da80",
+   "title": "After School Club",
+   "dates": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "time": "15:30",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=55579",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "db034c362c35",
+   "title": "Alltwen Triangle Christmas Switch On Event",
+   "dates": [
+    "2026-12-07"
+   ],
+   "time": "17:30",
+   "venue": "Alltwen Triangle",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60514",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "8600f724f6c2",
+   "title": "Dog Agility Area",
+   "dates": [
+    "2026-12-08"
+   ],
+   "time": null,
+   "venue": "Margam Country Park, Margam Country Park, Port Talbot, SA13 2TJ",
+   "town": "Margam",
+   "url": "https://www.eventbrite.co.uk/e/dog-agility-area-tickets-2004230811309",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "eventbrite",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c6470990a004",
+   "title": "Knitting & Crochet",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15",
+    "2027-01-05",
+    "2027-01-08",
+    "2027-01-12",
+    "2027-01-15",
+    "2027-01-19",
+    "2027-01-22",
+    "2027-01-26",
+    "2027-01-29",
+    "2027-02-02",
+    "2027-02-05",
+    "2027-02-09",
+    "2027-02-12",
+    "2027-02-16",
+    "2027-02-19",
+    "2027-02-23",
+    "2027-02-26",
+    "2027-03-02",
+    "2027-03-05",
+    "2027-03-09",
+    "2027-03-12",
+    "2027-03-16",
+    "2027-03-19",
+    "2027-03-23",
+    "2027-03-26",
+    "2027-03-30",
+    "2027-04-02"
+   ],
+   "time": null,
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53621",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "4b90c449332c",
+   "title": "Chat with a LAC",
+   "dates": [
+    "2026-12-08"
+   ],
+   "time": "10:00",
+   "venue": "Neath Library",
+   "town": "Neath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=58579",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "41b45a6a26c3",
+   "title": "Christmas Coffee Morning",
+   "dates": [
+    "2026-12-08"
+   ],
+   "time": "10:00",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60837",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "bae2f3345021",
+   "title": "Community Coffee Morning",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15"
+   ],
+   "time": "10:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=55637",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "bba3a3ab7641",
+   "title": "IT support",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15"
+   ],
+   "time": "10:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60975",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "6d2e3aa69fcf",
+   "title": "Little CHAMPS Christmas play session",
+   "dates": [
+    "2026-12-08"
+   ],
+   "time": "10:00",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53241",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "595d8410217b",
+   "title": "Coffee Morning",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16",
+    "2027-03-23",
+    "2027-03-30"
+   ],
+   "time": "10:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60840",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "43adade1823b",
+   "title": "Song & Rhyme",
+   "dates": [
+    "2026-12-08"
+   ],
+   "time": "10:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60828",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "4bffa139ec83",
+   "title": "Chat with a LAC",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-22",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02"
+   ],
+   "time": "11:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=58488",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "fcf3d9b82f18",
+   "title": "Creative Ladies Haven",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-22",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16",
+    "2027-03-23"
+   ],
+   "time": "11:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=58757",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "4c664ff4104b",
+   "title": "Song & Rhyme",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15"
+   ],
+   "time": "11:30",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60276",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "bda45302c07d",
+   "title": "Tuesday Lego Club @ Cwmafan Library.",
+   "dates": [
+    "2026-12-08",
+    "2026-12-15",
+    "2026-12-22"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56614",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "572c682d409c",
+   "title": "Reading Group",
+   "dates": [
+    "2026-12-08"
+   ],
+   "time": "16:00",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56824",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "a0dcdd047c8b",
+   "title": "Neath Port Talbot Coll v Ysgol Ystalyfera (U18)",
+   "dates": [
+    "2026-12-09"
+   ],
+   "time": null,
+   "venue": "Neath Port Talbot Coll (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/youth-rugby.aspx?cid=20623",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: youth rugby, U18 Schools & Colleges: Conference B",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "367213532739",
+   "title": "Craft Class",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "time": "10:00",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56352",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "9891e352d1f7",
+   "title": "Library Friends Coffee Morning",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16"
+   ],
+   "time": "10:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=55737",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "5d24c61ee64b",
+   "title": "Glass Fusion Workshop with Claire O'Flynn",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54046",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "3e5deceb1aae",
+   "title": "Song & Rhyme",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "time": "10:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56813",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "efdf563b624c",
+   "title": "Wednesday Song & Rhyme",
+   "dates": [
+    "2026-12-09"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54945",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "63c5d9816252",
+   "title": "Well Being Coffee Afternoon",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "time": "13:00",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53762",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "53ca00e3a283",
+   "title": "Adult Lego Club",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16",
+    "2026-12-23",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-10",
+    "2027-02-17",
+    "2027-02-24",
+    "2027-03-03",
+    "2027-03-10",
+    "2027-03-17",
+    "2027-03-24",
+    "2027-03-31"
+   ],
+   "time": "14:00",
+   "venue": "Neath Library",
+   "town": "Neath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60605",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "5021dc3a59d7",
+   "title": "Men's Social Group",
+   "dates": [
+    "2026-12-09"
+   ],
+   "time": "14:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60490",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "683bc9e6c2df",
+   "title": "Quiet Study Hour @ Cwmafan Library.",
+   "dates": [
+    "2026-12-09"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60512",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "153e5f5cc9f4",
+   "title": "Adult Colouring Club",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16",
+    "2026-12-23",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-10",
+    "2027-02-17",
+    "2027-02-24",
+    "2027-03-03",
+    "2027-03-10",
+    "2027-03-17",
+    "2027-03-24",
+    "2027-03-31"
+   ],
+   "time": "15:00",
+   "venue": "Neath Library",
+   "town": "Neath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60662",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "80dc1ef15931",
+   "title": "Christmas Club",
+   "dates": [
+    "2026-12-09",
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "time": "15:30",
+   "venue": "Neath Library",
+   "town": "Neath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=61184",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "a2ce44854b01",
+   "title": "K and Araoke nights",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17",
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "time": null,
+   "venue": "Pig Iron Tavern",
+   "town": "Port Talbot",
+   "url": "https://www.useyourlocal.com/pubs/pig-iron-tavern-port-talbot-46758/offers-events/k-and-araoke-nights-603543/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "useyourlocal",
+   "source_kind": "venue"
+  },
+  {
+   "id": "e35356a506c2",
+   "title": "Wellbeing Art & Crafts",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17"
+   ],
+   "time": "10:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56090",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "36889200bab6",
+   "title": "Parchment Craft",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53863",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "bd179839cded",
+   "title": "Coffee & Craft",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17"
+   ],
+   "time": "13:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53963",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "8559bef70845",
+   "title": "Digital Inclusion Help sessions @ Baglan Library.",
+   "dates": [
+    "2026-12-10",
+    "2026-12-17",
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25",
+    "2027-03-04",
+    "2027-03-11",
+    "2027-03-18",
+    "2027-03-25",
+    "2027-04-01"
+   ],
+   "time": "14:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60973",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "9733f0da99a3",
+   "title": "English Reading Group",
+   "dates": [
+    "2026-12-10"
+   ],
+   "time": "14:30",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54749",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "540b07431368",
+   "title": "The Signalman performed by Owen Staton",
+   "dates": [
+    "2026-12-10"
+   ],
+   "time": "18:00",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60829",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "5e964ac66ecd",
+   "title": "Quiet Lego",
+   "dates": [
+    "2026-12-11",
+    "2026-12-18",
+    "2026-12-23"
+   ],
+   "time": null,
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=55939",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "261bdb953bc8",
+   "title": "The Green Dragon Band",
+   "dates": [
+    "2026-12-11"
+   ],
+   "time": null,
+   "venue": "Pig Iron Tavern",
+   "town": "Port Talbot",
+   "url": "https://www.useyourlocal.com/pubs/pig-iron-tavern-port-talbot-46758/offers-events/the-green-dragon-band-584072/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "useyourlocal",
+   "source_kind": "venue"
+  },
+  {
+   "id": "6986ea039ecf",
+   "title": "Culture, Connection and Place Scrutiny Committee",
+   "dates": [
+    "2026-12-11"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=559&MId=13414",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "3b31bfc9611d",
+   "title": "Stroke Rehabilitation Class",
+   "dates": [
+    "2026-12-11",
+    "2026-12-18",
+    "2027-01-08"
+   ],
+   "time": "10:00",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=59822",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "d8c10cfeca03",
+   "title": "Community Coffee Morning",
+   "dates": [
+    "2026-12-11",
+    "2026-12-18"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53813",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "347781d3e34f",
+   "title": "Friday Song & Rhyme",
+   "dates": [
+    "2026-12-11"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54897",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "f7e40b261017",
+   "title": "Song & Rhyme",
+   "dates": [
+    "2026-12-11",
+    "2027-01-08",
+    "2027-01-22",
+    "2027-02-05",
+    "2027-02-19"
+   ],
+   "time": "10:30",
+   "venue": "Skewen Library",
+   "town": "Skewen",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=57078",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "cf9fd104d428",
+   "title": "Diamond Art Coffee & Chat",
+   "dates": [
+    "2026-12-11",
+    "2026-12-18"
+   ],
+   "time": "13:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54097",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "b4cf1cbfd521",
+   "title": "Friday Lego Club @ Cwmafan Library.",
+   "dates": [
+    "2026-12-11",
+    "2026-12-18"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56664",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "0d70277e6186",
+   "title": "Welsh Lessons",
+   "dates": [
+    "2026-12-11"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60800",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "942a102afd05",
+   "title": "Ystalyfera Santa Tour",
+   "dates": [
+    "2026-12-11"
+   ],
+   "time": "16:30",
+   "venue": null,
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60712",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "553e88e69ac5",
+   "title": "'Make me an ELF ' Christmas Workshops 2026",
+   "dates": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "time": null,
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60250",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "ed2773c5fe05",
+   "title": "'Make me an ELF ' Christmas Workshops 2026",
+   "dates": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "time": null,
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.margamcountrypark.co.uk/whats-on/event/?id=60250",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "margam",
+   "source_kind": "venue"
+  },
+  {
+   "id": "069c354074a4",
+   "title": "AFC Pontardawe A v Bryn Rovers B",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "AFC Pontardawe A (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20056",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Division 2",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1fb7ab9e1bc0",
+   "title": "Aberavon Green Stars v Tonna",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Aberavon Green Stars (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=21133",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Swansea District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "bd292be75bc7",
+   "title": "Baglan Dragons Reserves v Glyncorrwg",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Baglan Dragons Reserves (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20062",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Port Talbot & District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1fb7ab9e1bc0",
+   "title": "Bryncoch v Gorseinon",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Bryncoch (home ground)",
+   "town": "Bryncoch",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=21133",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Swansea District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "99eb2bbd0013",
+   "title": "Children's Christmas Party at Bar 98",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "BAR 98, 98 Herbert Street, Pontardawe, SA8 4ED",
+   "town": "Pontardawe",
+   "url": "https://www.eventbrite.co.uk/e/childrens-christmas-party-at-bar-98-tickets-2002623636205",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "eventbrite",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f01449643e13",
+   "title": "Cilfrew Rovers v Giants Grave Reserves",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Cilfrew Rovers (home ground)",
+   "town": "Cilfrew",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20055",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Division 1",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1f010faf9793",
+   "title": "Cimla Reserves v Rhos II",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Cimla Reserves (home ground)",
+   "town": "Cimla",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20409",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Open Trophy",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "bd292be75bc7",
+   "title": "Croeserw Athletic v Kenfig Hill",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Croeserw Athletic (home ground)",
+   "town": "Croeserw",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20062",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Port Talbot & District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "bd292be75bc7",
+   "title": "Cwmafan Reserves v Port Talbot Town Res",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Cwmafan Reserves (home ground)",
+   "town": "Cwmafan",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20062",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Port Talbot & District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2a32d3a9416a",
+   "title": "Cwrt Herbert Colts 3rds v Tonna B",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Cwrt Herbert Colts 3rds (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20297",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Division 4",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1f010faf9793",
+   "title": "Cwrt Herbert Colts Res v Skewen C",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Cwrt Herbert Colts Res (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20409",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Open Trophy",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "adce40bc29ed",
+   "title": "DJ Holmes",
+   "dates": [
+    "2026-12-12",
+    "2026-12-19"
+   ],
+   "time": null,
+   "venue": "Pig Iron Tavern",
+   "town": "Port Talbot",
+   "url": "https://www.useyourlocal.com/pubs/pig-iron-tavern-port-talbot-46758/offers-events/dj-holmes-607539/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "useyourlocal",
+   "source_kind": "venue"
+  },
+  {
+   "id": "2a32d3a9416a",
+   "title": "Giants Grave III v Godrergraig Ath III",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Giants Grave III (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20297",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Division 4",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4e15e7fd6dd7",
+   "title": "Glynneath Town C v Coed Darcy 3rds",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Glynneath Town C (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20220",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Division 3",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f923fa255854",
+   "title": "Glynneath Town v AFC Glais Reserves",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Glynneath Town (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20408",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Open Cup",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f923fa255854",
+   "title": "Godre'r Graig v Clydach Sports",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Godre'r Graig (home ground)",
+   "town": "Godre'r-graig",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20408",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Open Cup",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2a32d3a9416a",
+   "title": "Longford 3rds v Clydach Sports Res",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Longford 3rds (home ground)",
+   "town": "Longford",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20297",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Division 4",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f923fa255854",
+   "title": "Longford v Llandarcy Reserves",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Longford (home ground)",
+   "town": "Longford",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20408",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Open Cup",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "bd292be75bc7",
+   "title": "Margam YC Reserves v Gwynfi United",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Margam YC Reserves (home ground)",
+   "town": "Margam",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20062",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Port Talbot & District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ddeaa776be9f",
+   "title": "Port Talbot Town v Morriston Town",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Port Talbot Town (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20150",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Ardal Leagues: South West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f01449643e13",
+   "title": "Resolven v Tonna",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Resolven (home ground)",
+   "town": "Resolven",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20055",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Division 1",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "e1515c384804",
+   "title": "Santa Deer Feeds",
+   "dates": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "time": null,
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60252",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "6da9c1285626",
+   "title": "Santa Deer Feeds",
+   "dates": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "time": null,
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.margamcountrypark.co.uk/whats-on/event/?id=60252",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "margam",
+   "source_kind": "venue"
+  },
+  {
+   "id": "f923fa255854",
+   "title": "Seven Sisters Onllwyn Res v Cwrt Herbert Colts",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Seven Sisters Onllwyn Res (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20408",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Open Cup",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1fb7ab9e1bc0",
+   "title": "Skewen v Morriston",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Skewen (home ground)",
+   "town": "Skewen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=21133",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Swansea District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ea194d8a7019",
+   "title": "Skewen v Ystradgynlais",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Skewen (home ground)",
+   "town": "Skewen",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20054",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Premier Division",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8b92f9d3fb91",
+   "title": "Taibach v Maesteg (U18)",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Taibach (home ground)",
+   "town": "Taibach",
+   "url": "https://allwalessport.co.uk/youth-rugby.aspx?cid=21141",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: youth rugby, U18 Ospreys Region: Trophy - Group 2",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1fb7ab9e1bc0",
+   "title": "Trebanos v Ystradgynlais",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Trebanos (home ground)",
+   "town": "Trebanos",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=21133",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Swansea District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1f010faf9793",
+   "title": "Ynysmeudwy Reserves v Coed Darcy Reserves",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Ynysmeudwy Reserves (home ground)",
+   "town": "Ynysmeudwy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20409",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Neath & District: Open Trophy",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ddeaa776be9f",
+   "title": "Ynysygerwn v Clydach",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": null,
+   "venue": "Ynysygerwn (home ground)",
+   "town": "Ynysygerwn",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20150",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Ardal Leagues: South West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "19a3f0dccbd1",
+   "title": "Saturday Kids Club",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "10:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=55989",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "fd32b22c696b",
+   "title": "Saturday Lego and Colouring Club",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "10:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=59565",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "2112e4cd45d6",
+   "title": "Christmas Storytime and Colouring Session",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "10:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60959",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "f233e04e070d",
+   "title": "Pokemon Club",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53987",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "7ddf6021ae91",
+   "title": "Run 4 All Neath - Santa Run",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "10:30",
+   "venue": "Aberavon Seafront",
+   "town": "Aberavon",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60237",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "af2f7d7cdf5f",
+   "title": "Aberavon Quins v Ystradgynlais",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Quins (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "41d5cafec6e1",
+   "title": "Aberavon v Cardiff",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19909",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Super Rygbi Cymru: SRC Trophy",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f517cdc12fce",
+   "title": "Baglan v Cwmgors",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Baglan (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f517cdc12fce",
+   "title": "Banwen v Cwmgwrach",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Banwen (home ground)",
+   "town": "Banwen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "003c0c1be1bb",
+   "title": "Bryncoch v Maesteg Quins",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Bryncoch (home ground)",
+   "town": "Bryncoch",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "003c0c1be1bb",
+   "title": "Cwmafan v Pencoed",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan (home ground)",
+   "town": "Cwmafan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "88006311d736",
+   "title": "Cwmllynfell v Bridgend Sports",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Cwmllynfell (home ground)",
+   "town": "Cwmllynfell",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "56fbce04e399",
+   "title": "Glynneath v Kenfig Hill",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Glynneath (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f159e3fbf9a2",
+   "title": "Lego Club",
+   "dates": [
+    "2026-12-12",
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53703",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "f517cdc12fce",
+   "title": "Pontardawe v Nantymoel",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "0064290041f4",
+   "title": "Reindeer Cookie Decorating and crafts @ Port Talbot Library (Booking Essential)",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=40036",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "970d859edbc5",
+   "title": "Resolven v Birchgrove",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Resolven (home ground)",
+   "town": "Resolven",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "af2f7d7cdf5f",
+   "title": "Skewen v Heol y Cyw",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Skewen (home ground)",
+   "town": "Skewen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "88006311d736",
+   "title": "Taibach v Dunvant Athletic",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Taibach (home ground)",
+   "town": "Taibach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "56fbce04e399",
+   "title": "Tata Steel v Newcastle Emlyn",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Tata Steel (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "970d859edbc5",
+   "title": "Tonmawr v Maesteg Celtic",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Tonmawr (home ground)",
+   "town": "Tonmawr",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "af2f7d7cdf5f",
+   "title": "Ystalyfera v Neath Athletic",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "14:30",
+   "venue": "Ystalyfera (home ground)",
+   "town": "Ystalyfera",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "a56fc86e355f",
+   "title": "Off The Record Christmas Join a Party at The Orangery",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "19:00",
+   "venue": "The Orangery",
+   "town": "Margam",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173676824/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173676824/events/428798671",
+   "price": null,
+   "category": "Christmas at The Orangery",
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "731bc2240c50",
+   "title": "Off The Record Christmas Join a Party at The Orangery",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "19:00",
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60363",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "9ed4fa191223",
+   "title": "Off The Record Christmas Join a Party at The Orangery",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "19:00",
+   "venue": "The Orangery",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60364",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "81687e0c005f",
+   "title": "Off The Record Christmas Join a Party at The Orangery",
+   "dates": [
+    "2026-12-12"
+   ],
+   "time": "19:00",
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.margamcountrypark.co.uk/whats-on/event/?id=60363",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "margam",
+   "source_kind": "venue"
+  },
+  {
+   "id": "169305d02f0e",
+   "title": "Children`s Artwork Display",
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "time": null,
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60836",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "2d77c0ad235e",
+   "title": "Christmas Song & Rhyme @ Port Talbot library (Booking Essential)",
+   "dates": [
+    "2026-12-14",
+    "2026-12-16",
+    "2026-12-18"
+   ],
+   "time": "10:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=50418",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "24e354f7d77c",
+   "title": "Family History Help Sessions",
+   "dates": [
+    "2026-12-14"
+   ],
+   "time": "14:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60413",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "106c04ba2091",
+   "title": "Welsh Coffee Afternoon",
+   "dates": [
+    "2026-12-14",
+    "2027-01-11",
+    "2027-02-08",
+    "2027-03-08"
+   ],
+   "time": "14:30",
+   "venue": "Skewen Library",
+   "town": "Skewen",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60283",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "2ca0c644a9f8",
+   "title": "Christmas Song & Rhyme",
+   "dates": [
+    "2026-12-15"
+   ],
+   "time": "10:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53350",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "0c3c5ab8e722",
+   "title": "Christmas Song & Rhyme @ Cwmafan Library. Booking essential.",
+   "dates": [
+    "2026-12-16"
+   ],
+   "time": "10:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53235",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "3d754914d00c",
+   "title": "Chair Yoga @ Cwmafan Library (Booking Essential)",
+   "dates": [
+    "2026-12-16"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60799",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "6008037886ac",
+   "title": "Christmas Coffee Afternoon",
+   "dates": [
+    "2026-12-17"
+   ],
+   "time": "13:30",
+   "venue": "Port Talbot Library",
+   "town": "Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=53244",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "773af6c69aea",
+   "title": "Creative Writing Group",
+   "dates": [
+    "2026-12-17",
+    "2027-01-14",
+    "2027-01-28",
+    "2027-02-11",
+    "2027-02-25",
+    "2027-03-11",
+    "2027-03-25"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=59868",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "1dfe256bd526",
+   "title": "Afan Lido v Carmarthen Town",
+   "dates": [
+    "2026-12-18"
+   ],
+   "time": null,
+   "venue": "Afan Lido (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20146",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Leagues: Cymru South",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1dfe256bd526",
+   "title": "Baglan Dragons v Cardiff Draconians",
+   "dates": [
+    "2026-12-18"
+   ],
+   "time": null,
+   "venue": "Baglan Dragons (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20146",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Leagues: Cymru South",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "303a7bd2d783",
+   "title": "Briton Ferry Llansawel v Caernarfon Town",
+   "dates": [
+    "2026-12-18"
+   ],
+   "time": null,
+   "venue": "Briton Ferry Llansawel (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20052",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Premier: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "a0940edf032d",
+   "title": "Rendezvous",
+   "dates": [
+    "2026-12-18"
+   ],
+   "time": null,
+   "venue": "Pig Iron Tavern",
+   "town": "Port Talbot",
+   "url": "https://www.useyourlocal.com/pubs/pig-iron-tavern-port-talbot-46758/offers-events/rendezvous-586566/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "useyourlocal",
+   "source_kind": "venue"
+  },
+  {
+   "id": "6b7dc2cba4d4",
+   "title": "Seven Sisters Onllwyn v Ynysygerwn",
+   "dates": [
+    "2026-12-18"
+   ],
+   "time": null,
+   "venue": "Seven Sisters Onllwyn (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20150",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Ardal Leagues: South West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "cb6cd3a5a9f0",
+   "title": "Visible Services and Streetscene Scrutiny Committee",
+   "dates": [
+    "2026-12-18"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=558&MId=12963",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "c465b7c53052",
+   "title": "Song & Rhyme",
+   "dates": [
+    "2026-12-18"
+   ],
+   "time": "10:30",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60494",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "c756697c6ddc",
+   "title": "Bryncoch v Porthcawl (U18)",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": null,
+   "venue": "Bryncoch (home ground)",
+   "town": "Bryncoch",
+   "url": "https://allwalessport.co.uk/youth-rugby.aspx?cid=20605",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: youth rugby, U18 Ospreys Region: Trophy - Group 1",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "421002765c07",
+   "title": "Llandarcy v Rockspur",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ec51dced9be5",
+   "title": "Pontardawe Town v Aberystwyth Town",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": null,
+   "venue": "Pontardawe Town (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20146",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Leagues: Cymru South",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "bf9702540cff",
+   "title": "Christmas Craft Bauble Painting @ Cwmafan Library. ( Booking Essential)",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "10:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60965",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "433d0ea34ea4",
+   "title": "Lego Club",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "10:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60960",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "a68984ac3fd1",
+   "title": "Lego Club @ Cwmafan Library.",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "10:30",
+   "venue": "Cwmafan Library",
+   "town": "Cwmafan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=56765",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "efa002c00bc7",
+   "title": "Christmas Quiz",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "11:00",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60833",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "9f3a6ce6a543",
+   "title": "Aberavon Green Stars v Aberavon Quins",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Green Stars (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "dd5b4d81a4a9",
+   "title": "Aberavon v Swansea",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19909",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Super Rygbi Cymru: SRC Trophy",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "6d931f907be6",
+   "title": "Briton Ferry v Baglan",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Briton Ferry (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "6d931f907be6",
+   "title": "Crynant v Banwen",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Crynant (home ground)",
+   "town": "Crynant",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "6d931f907be6",
+   "title": "Cwmgors v Penlan",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgors (home ground)",
+   "town": "Cwmgors",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "6d931f907be6",
+   "title": "Cwmgwrach v Pontardawe",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgwrach (home ground)",
+   "town": "Cwmgwrach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "22dccba33a18",
+   "title": "Glyncorrwg v Glais",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Glyncorrwg (home ground)",
+   "town": "Glyncorrwg",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9f3a6ce6a543",
+   "title": "Neath Athletic v Skewen",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Neath Athletic (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "22dccba33a18",
+   "title": "Pontrhydyfen v Taibach",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Pontrhydyfen (home ground)",
+   "town": "Pontrhydyfen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4ed3c7503790",
+   "title": "Seven Sisters v Resolven",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Seven Sisters (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4ed3c7503790",
+   "title": "Tonna v Tonmawr",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "14:30",
+   "venue": "Tonna (home ground)",
+   "town": "Tonna",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "cc9b23b98e46",
+   "title": "Through The Decades Join a Party at The Orangery",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "19:00",
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60365",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "a05bc582a1d4",
+   "title": "Through The Decades Join a Party at The Orangery",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "19:00",
+   "venue": "The Orangery",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60366",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "e9a8bb7a354c",
+   "title": "Through The Decades Join a Party at The Orangery",
+   "dates": [
+    "2026-12-19"
+   ],
+   "time": "19:00",
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.margamcountrypark.co.uk/whats-on/event/?id=60365",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "margam",
+   "source_kind": "venue"
+  },
+  {
+   "id": "a45f2bf1100e",
+   "title": "Colouring & Craft",
+   "dates": [
+    "2026-12-21"
+   ],
+   "time": "11:00",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60834",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "aab3f7ca825b",
+   "title": "Christmas Crafts",
+   "dates": [
+    "2026-12-21"
+   ],
+   "time": "14:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60966",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "e7a1891d3ce4",
+   "title": "Board Games and Colouring Fun",
+   "dates": [
+    "2026-12-21",
+    "2026-12-23"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60961",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "068cfa13497b",
+   "title": "Free Help with NHS Hearing Aids",
+   "dates": [
+    "2026-12-21"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=59521",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "f7d1c4298543",
+   "title": "Christmas Lego & Colouring",
+   "dates": [
+    "2026-12-21"
+   ],
+   "time": "15:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60979",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "aacc250a5220",
+   "title": "Christmas Lego & Colouring club",
+   "dates": [
+    "2026-12-21"
+   ],
+   "time": "15:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54259",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "16f1c30c89a9",
+   "title": "Quiet Lego",
+   "dates": [
+    "2026-12-22"
+   ],
+   "time": "10:30",
+   "venue": "Pontardawe Library",
+   "town": "Pontardawe",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60963",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "b5fa076b4b31",
+   "title": "Christmas Colouring Club",
+   "dates": [
+    "2026-12-22"
+   ],
+   "time": "14:00",
+   "venue": "Sandfields Library",
+   "town": "Sandfields",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60967",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "bdb72f88e491",
+   "title": "Christmas Card Making",
+   "dates": [
+    "2026-12-22"
+   ],
+   "time": "15:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60980",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "b1a7812fd432",
+   "title": "Christmas Card Making @ Baglan Library.",
+   "dates": [
+    "2026-12-22"
+   ],
+   "time": "15:00",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=17274",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "4f5a96ab9a20",
+   "title": "Christmas Storytelling",
+   "dates": [
+    "2026-12-22"
+   ],
+   "time": "15:00",
+   "venue": "Glynneath Library",
+   "town": "Glynneath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60835",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "bf08bb5de87e",
+   "title": "Ystalyfera Christmas Day Parkrun",
+   "dates": [
+    "2026-12-25"
+   ],
+   "time": "09:00",
+   "venue": "Cycle Route 43",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60711",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "cfc9d29aab4f",
+   "title": "Afan Lido v Baglan Dragons",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": null,
+   "venue": "Afan Lido (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20146",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Leagues: Cymru South",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "d6920ed5beab",
+   "title": "Paul Evans",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": null,
+   "venue": "Pig Iron Tavern",
+   "town": "Port Talbot",
+   "url": "https://www.useyourlocal.com/pubs/pig-iron-tavern-port-talbot-46758/offers-events/paul-evans-597523/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "useyourlocal",
+   "source_kind": "venue"
+  },
+  {
+   "id": "174b797ce670",
+   "title": "Trefelin BGC v Briton Ferry Llansawel",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": null,
+   "venue": "Trefelin BGC (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20052",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Premier: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "71de4f7c95a4",
+   "title": "Neath v Bonymaen",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": "14:30",
+   "venue": "The Gnoll",
+   "town": "Neath",
+   "url": "https://neathrfc.com/event/neath-v-bonymaen-2/",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Community Premiership",
+   "source": "neathrfc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "8005e217d2dd",
+   "title": "Neath v Bonymaen",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": "14:30",
+   "venue": "Neath (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19813",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Premiership: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ea572bd9e7c8",
+   "title": "3 Man Jam",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": null,
+   "venue": "Pig Iron Tavern",
+   "town": "Port Talbot",
+   "url": "https://www.useyourlocal.com/pubs/pig-iron-tavern-port-talbot-46758/offers-events/3-man-jam-597524/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "useyourlocal",
+   "source_kind": "venue"
+  },
+  {
+   "id": "caf1298aed99",
+   "title": "Briton Ferry Llansawel v Haverfordwest County",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": null,
+   "venue": "Briton Ferry Llansawel (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20052",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Premier: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "afec900d33a6",
+   "title": "Ystalyfera New Year's Day Parkrun",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "09:00",
+   "venue": "Cycle Route 43",
+   "town": "Neath Port Talbot",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60780",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "c792e8015420",
+   "title": "Baglan Dragons v Llantwit Major",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": null,
+   "venue": "Baglan Dragons (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20146",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Leagues: Cymru South",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "12ee6cf34c73",
+   "title": "Giants Grave v C K Swiss Valley",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": null,
+   "venue": "Giants Grave (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2bfb0c17d384",
+   "title": "Goytre United v Cardiff Corinthians",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": null,
+   "venue": "Goytre United (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20150",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Ardal Leagues: South West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "12ee6cf34c73",
+   "title": "Llandarcy v Llangennech",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c792e8015420",
+   "title": "Pontardawe Town v Llanelli Town",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": null,
+   "venue": "Pontardawe Town (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20146",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Novira Cymru Leagues: Cymru South",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "7a6167ef94cd",
+   "title": "Port Talbot Town v Blaenavon Blues",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": null,
+   "venue": "Port Talbot Town (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20480",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, Ardal League Cups: South Cup",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "7caf9d2d2866",
+   "title": "Trebanos v Morriston",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": null,
+   "venue": "Trebanos (home ground)",
+   "town": "Trebanos",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=21133",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Swansea District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c32d2e383f03",
+   "title": "Aberavon Green Stars v Builth Wells",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Green Stars (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b686b4bba9f2",
+   "title": "Glyncorrwg v Glais",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": "14:30",
+   "venue": "Glyncorrwg (home ground)",
+   "town": "Glyncorrwg",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c32d2e383f03",
+   "title": "Neath Athletic v Aberavon Quins",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": "14:30",
+   "venue": "Neath Athletic (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "127e0b8a98c8",
+   "title": "Resolven v Bryncethin",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": "14:30",
+   "venue": "Resolven (home ground)",
+   "town": "Resolven",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "127e0b8a98c8",
+   "title": "Seven Sisters v Maesteg",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": "14:30",
+   "venue": "Seven Sisters (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c32d2e383f03",
+   "title": "Skewen v Ystalyfera",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": "14:30",
+   "venue": "Skewen (home ground)",
+   "town": "Skewen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "420232e523c7",
+   "title": "Lego Club",
+   "dates": [
+    "2027-01-04",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-11",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-18",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-25",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-02-01",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-08",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-15",
+    "2027-02-19",
+    "2027-02-20",
+    "2027-02-22",
+    "2027-02-26",
+    "2027-02-27",
+    "2027-03-01",
+    "2027-03-05",
+    "2027-03-06",
+    "2027-03-08",
+    "2027-03-12",
+    "2027-03-13",
+    "2027-03-15",
+    "2027-03-19",
+    "2027-03-20",
+    "2027-03-22",
+    "2027-03-26",
+    "2027-03-27",
+    "2027-03-29",
+    "2027-04-02",
+    "2027-04-03",
+    "2027-04-05"
+   ],
+   "time": null,
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=54212",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "471104c295f9",
+   "title": "Cabinet",
+   "dates": [
+    "2027-01-07"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=158&MId=12593",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "a6261670387d",
+   "title": "Llandarcy v Seaside",
+   "dates": [
+    "2027-01-08"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "099a93fc1c6f",
+   "title": "Education Scrutiny Committee",
+   "dates": [
+    "2027-01-08"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=557&MId=12595",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "f94a454f034d",
+   "title": "Giants Grave v Rockspur",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": null,
+   "venue": "Giants Grave (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "7a357bae0bae",
+   "title": "Valleys Xtreme January 2027",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": null,
+   "venue": "Walter's Arena, Inter-Valley Road, Neath, SA11 5TU",
+   "town": "Neath",
+   "url": "https://www.eventbrite.com/e/valleys-xtreme-january-2027-tickets-1980726481225",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport",
+   "source": "eventbrite",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "40746950a38e",
+   "title": "Visible Services and Streetscene Scrutiny Committee",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=558&MId=12596",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "2fad29e40cba",
+   "title": "Aberavon Quins v Skewen",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Quins (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1eb550a782b8",
+   "title": "Baglan v Crynant",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Baglan (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1eb550a782b8",
+   "title": "Banwen v Briton Ferry",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Banwen (home ground)",
+   "town": "Banwen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "6ba316dcf1d8",
+   "title": "Bryncoch v Vardre",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Bryncoch (home ground)",
+   "town": "Bryncoch",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "6ba316dcf1d8",
+   "title": "Cwmafan v Morriston",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan (home ground)",
+   "town": "Cwmafan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1eb550a782b8",
+   "title": "Cwmgwrach v Nantymoel",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgwrach (home ground)",
+   "town": "Cwmgwrach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "21d48e0958ff",
+   "title": "Cwmllynfell v Glyncorrwg",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Cwmllynfell (home ground)",
+   "town": "Cwmllynfell",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2b075ccf6713",
+   "title": "Glynneath v Dunvant",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Glynneath (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1c0d497435c5",
+   "title": "Neath v Cross Keys",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "The Gnoll",
+   "town": "Neath",
+   "url": "https://neathrfc.com/event/neath-v-cross-keys-10/",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Community Premiership",
+   "source": "neathrfc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "2b0ca53c88a3",
+   "title": "Neath v Cross Keys",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Neath (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19813",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Premiership: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1eb550a782b8",
+   "title": "Pontardawe v Cwmgors",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "21d48e0958ff",
+   "title": "Taibach v Bridgend Sports",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Taibach (home ground)",
+   "town": "Taibach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2b075ccf6713",
+   "title": "Tata Steel v Gowerton",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Tata Steel (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "29fe3784b45d",
+   "title": "Tonmawr v Seven Sisters",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Tonmawr (home ground)",
+   "town": "Tonmawr",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "29fe3784b45d",
+   "title": "Tonna v Maesteg Celtic",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Tonna (home ground)",
+   "town": "Tonna",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2b075ccf6713",
+   "title": "Trebanos v Aberystwyth",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Trebanos (home ground)",
+   "town": "Trebanos",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2fad29e40cba",
+   "title": "Ystalyfera v Heol y Cyw",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:30",
+   "venue": "Ystalyfera (home ground)",
+   "town": "Ystalyfera",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "204b84b30e9f",
+   "title": "Seven Sisters v Pontyclun (women)",
+   "dates": [
+    "2027-01-10"
+   ],
+   "time": null,
+   "venue": "Seven Sisters (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19854",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Womens Rugby: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "d61b5d69d2c0",
+   "title": "WRU Referee Level 1 (OSPREYS - Aberavon Green Stars)",
+   "dates": [
+    "2027-01-10"
+   ],
+   "time": null,
+   "venue": "Aberavon Green Stars Rugby Football Club, Darwin Road, Port Talbot, SA12 6BS",
+   "town": "Aberavon",
+   "url": "https://www.eventbrite.co.uk/e/wru-referee-level-1-ospreys-aberavon-green-stars-registration-2002939393644",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport",
+   "source": "eventbrite",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "36870582580c",
+   "title": "Macmillan Coffee Morning",
+   "dates": [
+    "2027-01-11",
+    "2027-02-08"
+   ],
+   "time": "10:30",
+   "venue": "Baglan Library",
+   "town": "Baglan",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=61432",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "5e65238597ad",
+   "title": "Statutory Licensing Sub-Committee",
+   "dates": [
+    "2027-01-12"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=572&MId=12833",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "4855a12d4482",
+   "title": "Budget Special, Margam Crematorium Joint Committee",
+   "dates": [
+    "2027-01-12"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=147&MId=12387",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "641b0d7bf4ee",
+   "title": "Swansea Bay City Region Joint Scrutiny Committee",
+   "dates": [
+    "2027-01-13"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=417&MId=12535",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "b392b594dd90",
+   "title": "Cabinet",
+   "dates": [
+    "2027-01-15"
+   ],
+   "time": "09:30",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=158&MId=12858",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "bd6668a3472d",
+   "title": "Performance and Resources Scrutiny Committee",
+   "dates": [
+    "2027-01-15"
+   ],
+   "time": "13:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=555&MId=12272",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "20792ee4e827",
+   "title": "South West Wales Corporate Joint Committee",
+   "dates": [
+    "2027-01-15"
+   ],
+   "time": "15:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=491&MId=12855",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "d9cb46fb1fd9",
+   "title": "Tonna v Bryncoch",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": null,
+   "venue": "Tonna (home ground)",
+   "town": "Tonna",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=21133",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Swansea District: League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "7fb77129a8da",
+   "title": "Baglan v Cefn Cribwr",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Baglan (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "7fb77129a8da",
+   "title": "Briton Ferry v Cwmgwrach",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Briton Ferry (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "7fb77129a8da",
+   "title": "Crynant v Nantymoel",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Crynant (home ground)",
+   "town": "Crynant",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "7fb77129a8da",
+   "title": "Cwmgors v Banwen",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgors (home ground)",
+   "town": "Cwmgors",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "41bafc2e31f4",
+   "title": "Cwmllynfell v Burry Port Athletic",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Cwmllynfell (home ground)",
+   "town": "Cwmllynfell",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "41bafc2e31f4",
+   "title": "Glyncorrwg v Dunvant Athletic",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Glyncorrwg (home ground)",
+   "town": "Glyncorrwg",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "a7a5fc5bea3f",
+   "title": "Neath Athletic v Builth Wells",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Neath Athletic (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4ed48f3b3675",
+   "title": "Resolven v Tonmawr",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Resolven (home ground)",
+   "town": "Resolven",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4ed48f3b3675",
+   "title": "Seven Sisters v Bonymaen Athletic",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Seven Sisters (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "a7a5fc5bea3f",
+   "title": "Skewen v Waunarlwydd",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Skewen (home ground)",
+   "town": "Skewen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "a7a5fc5bea3f",
+   "title": "Ystalyfera v Aberavon Quins",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "14:30",
+   "venue": "Ystalyfera (home ground)",
+   "town": "Ystalyfera",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2da440ba53f1",
+   "title": "General Licensing Committee",
+   "dates": [
+    "2027-01-19"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=571&MId=12642",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "6959f997eca6",
+   "title": "Governance and Audit Committee",
+   "dates": [
+    "2027-01-20"
+   ],
+   "time": "10:30",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=480&MId=12629",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "7772549d51d5",
+   "title": "Planning Committee",
+   "dates": [
+    "2027-01-20"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=254&MId=12358",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "4a5bdac0ea86",
+   "title": "Llandarcy v Cwmamman United",
+   "dates": [
+    "2027-01-22"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b68aba70e26a",
+   "title": "Social Services Scrutiny Committee",
+   "dates": [
+    "2027-01-22"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=556&MId=12282",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "a39feaeceab8",
+   "title": "Culture, Connection and Place Scrutiny Committee",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=559&MId=12597",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "fb0ce9ef193e",
+   "title": "Aberavon Green Stars v Ystradgynlais",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Green Stars (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "fb0ce9ef193e",
+   "title": "Aberavon Quins v Heol y Cyw",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Quins (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1becd0af910e",
+   "title": "Aberavon v Bridgend",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19919",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Super Rygbi Cymru: SRC Cup - Pool B",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b6962cebee84",
+   "title": "Banwen v Penlan",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Banwen (home ground)",
+   "town": "Banwen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "35a9ddf77ee5",
+   "title": "Bryncoch v Mumbles",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Bryncoch (home ground)",
+   "town": "Bryncoch",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "35a9ddf77ee5",
+   "title": "Cwmafan v Brynamman",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan (home ground)",
+   "town": "Cwmafan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b6962cebee84",
+   "title": "Cwmgwrach v Cwmgors",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgwrach (home ground)",
+   "town": "Cwmgwrach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "3af4df23de9b",
+   "title": "Glynneath v Newcastle Emlyn",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Glynneath (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "adfc35309c23",
+   "title": "Neath v Pontypridd",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "The Gnoll",
+   "town": "Neath",
+   "url": "https://neathrfc.com/event/neath-v-pontypridd-6/",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Community Premiership",
+   "source": "neathrfc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "0d001036a165",
+   "title": "Neath v Pontypridd",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Neath (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19813",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Premiership: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b6962cebee84",
+   "title": "Pontardawe v Baglan",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "57e057fee98c",
+   "title": "Pontrhydyfen v Bridgend Sports",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Pontrhydyfen (home ground)",
+   "town": "Pontrhydyfen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "57e057fee98c",
+   "title": "Taibach v Cwmllynfell",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Taibach (home ground)",
+   "town": "Taibach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "3af4df23de9b",
+   "title": "Tata Steel v Ammanford",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Tata Steel (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9ce5c0b8da79",
+   "title": "Tonmawr v Bryncethin",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Tonmawr (home ground)",
+   "town": "Tonmawr",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9ce5c0b8da79",
+   "title": "Tonna v Seven Sisters",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Tonna (home ground)",
+   "town": "Tonna",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "3af4df23de9b",
+   "title": "Trebanos v Gowerton",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "14:30",
+   "venue": "Trebanos (home ground)",
+   "town": "Trebanos",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "75d3f2c11f68",
+   "title": "Seven Sisters v Ynysddu (women)",
+   "dates": [
+    "2027-01-24"
+   ],
+   "time": null,
+   "venue": "Seven Sisters (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19854",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Womens Rugby: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "cb5be48c2aa7",
+   "title": "Sesiwn Canu (Menter Iaith)/Singing Session",
+   "dates": [
+    "2027-01-25",
+    "2027-02-22",
+    "2027-03-29"
+   ],
+   "time": "14:30",
+   "venue": "Skewen Library",
+   "town": "Skewen",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60300",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "f2dcf72ddb24",
+   "title": "General Licensing Committee",
+   "dates": [
+    "2027-01-26"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=571&MId=12860",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "ed802cac3980",
+   "title": "South West Wales Corporate Joint Committee",
+   "dates": [
+    "2027-01-27"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=491&MId=12542",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "14b2ca696129",
+   "title": "Council",
+   "dates": [
+    "2027-01-28"
+   ],
+   "time": "13:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=159&MId=12594",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "cc0a93300a19",
+   "title": "Llandarcy v Pontarddulais Town",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "e4df81ba530c",
+   "title": "Shared Lives at Neath Library",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "10:30",
+   "venue": "Neath Library",
+   "town": "Neath",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60971",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "0096dc8ff987",
+   "title": "Aberavon Quins v Waunarlwydd",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Quins (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4b11261c5464",
+   "title": "Baglan v Banwen",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Baglan (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "121fc81026ac",
+   "title": "Bryncoch v Cwmafan",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Bryncoch (home ground)",
+   "town": "Bryncoch",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4b11261c5464",
+   "title": "Crynant v Briton Ferry",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Crynant (home ground)",
+   "town": "Crynant",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4b11261c5464",
+   "title": "Cwmgors v Nantymoel",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgors (home ground)",
+   "town": "Cwmgors",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b6ffb27536f7",
+   "title": "Cwmllynfell v Glais",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Cwmllynfell (home ground)",
+   "town": "Cwmllynfell",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b6ffb27536f7",
+   "title": "Glyncorrwg v Cwmtwrch",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Glyncorrwg (home ground)",
+   "town": "Glyncorrwg",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "0096dc8ff987",
+   "title": "Neath Athletic v Aberavon Green Stars",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Neath Athletic (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9d31a1641cc5",
+   "title": "Resolven v Tonna",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Resolven (home ground)",
+   "town": "Resolven",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9d31a1641cc5",
+   "title": "Seven Sisters v Maesteg Celtic",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Seven Sisters (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "0096dc8ff987",
+   "title": "Skewen v Nantyffyllon",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Skewen (home ground)",
+   "town": "Skewen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9d31a1641cc5",
+   "title": "Tonmawr v Maesteg",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Tonmawr (home ground)",
+   "town": "Tonmawr",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "0096dc8ff987",
+   "title": "Ystalyfera v Builth Wells",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "14:30",
+   "venue": "Ystalyfera (home ground)",
+   "town": "Ystalyfera",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "af8a2cf8e6ec",
+   "title": "Cabinet",
+   "dates": [
+    "2027-02-04"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=158&MId=12600",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "9d62b7128fad",
+   "title": "LF, Appeals Panel",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "09:30",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=150&MId=12827",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "6faebef6e9c3",
+   "title": "Bruno's Book Nook comes to the Park",
+   "dates": [
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "11:00",
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/event-details/?id=60831",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "npt-council",
+   "source_kind": "council"
+  },
+  {
+   "id": "30018f532576",
+   "title": "Bruno's Book Nook comes to the Park",
+   "dates": [
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "11:00",
+   "venue": "Margam Country Park",
+   "town": "Margam",
+   "url": "https://www.margamcountrypark.co.uk/whats-on/event/?id=60831",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "margam",
+   "source_kind": "venue"
+  },
+  {
+   "id": "866fa96fc639",
+   "title": "Aberavon v Ebbw Vale",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19919",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Super Rygbi Cymru: SRC Cup - Pool B",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "82c66fe77424",
+   "title": "Planning Committee",
+   "dates": [
+    "2027-02-10"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=254&MId=12359",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "d40b8f75e443",
+   "title": "Llandarcy v Llangennech",
+   "dates": [
+    "2027-02-12"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8fc31d39d98f",
+   "title": "Giants Grave v Penlan AFC",
+   "dates": [
+    "2027-02-13"
+   ],
+   "time": null,
+   "venue": "Giants Grave (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f98686f28350",
+   "title": "Seven Sisters v Cymry Caerdydd (women)",
+   "dates": [
+    "2027-02-14"
+   ],
+   "time": null,
+   "venue": "Seven Sisters (home ground)",
+   "town": "Seven Sisters",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19854",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Womens Rugby: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "913f59333c6d",
+   "title": "General Licensing Committee",
+   "dates": [
+    "2027-02-16"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=571&MId=12643",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "5428512ecd64",
+   "title": "Standards Committee",
+   "dates": [
+    "2027-02-16"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=177&MId=12399",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "bffa62448d74",
+   "title": "Llandarcy v Ynystawe Athletic",
+   "dates": [
+    "2027-02-19"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "50602e56224e",
+   "title": "The Spy Songbook at The Orangery",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": "19:00",
+   "venue": "The Orangery",
+   "town": "Margam",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173678188/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173678188/events/428810396",
+   "price": null,
+   "category": null,
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "295ddee3a9d6",
+   "title": "Council",
+   "dates": [
+    "2027-02-26"
+   ],
+   "time": "10:30",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=159&MId=12897",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "3c948c549c1d",
+   "title": "Performance and Resources Scrutiny Committee",
+   "dates": [
+    "2027-02-26"
+   ],
+   "time": "13:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=555&MId=12601",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "0afb259f6cbb",
+   "title": "Aberavon Green Stars v Skewen",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Green Stars (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8560328f3747",
+   "title": "Banwen v Cefn Cribwr",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Banwen (home ground)",
+   "town": "Banwen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8560328f3747",
+   "title": "Briton Ferry v Cwmgors",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Briton Ferry (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c4343f05d474",
+   "title": "Cwmafan v Mumbles",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan (home ground)",
+   "town": "Cwmafan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8560328f3747",
+   "title": "Cwmgwrach v Baglan",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgwrach (home ground)",
+   "town": "Cwmgwrach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1a63d95a6b9b",
+   "title": "Glynneath v Aberystwyth",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Glynneath (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c79a2efc361a",
+   "title": "Neath v Llangennech",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "The Gnoll",
+   "town": "Neath",
+   "url": "https://neathrfc.com/event/neath-v-llangennech-rfc-4/",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Community Premiership",
+   "source": "neathrfc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "f67c6bf280cb",
+   "title": "Neath v Llangennech",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Neath (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19813",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Premiership: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8560328f3747",
+   "title": "Pontardawe v Crynant",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "49a7601b637e",
+   "title": "Pontrhydyfen v Cwmllynfell",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Pontrhydyfen (home ground)",
+   "town": "Pontrhydyfen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "49a7601b637e",
+   "title": "Taibach v Glyncorrwg",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Taibach (home ground)",
+   "town": "Taibach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1a63d95a6b9b",
+   "title": "Tata Steel v Brecon",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Tata Steel (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "d6731c372331",
+   "title": "Tonmawr v Birchgrove",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Tonmawr (home ground)",
+   "town": "Tonmawr",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "d6731c372331",
+   "title": "Tonna v Bryncethin",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Tonna (home ground)",
+   "town": "Tonna",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1a63d95a6b9b",
+   "title": "Trebanos v Ammanford",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "14:30",
+   "venue": "Trebanos (home ground)",
+   "town": "Trebanos",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "536be3ab1836",
+   "title": "Paul Potts - 20th Anniversary Homecoming Concert",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "19:30",
+   "venue": "Yr Aelwyd",
+   "town": "Port Talbot",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173676980/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173676980/events/428799402/seats",
+   "price": null,
+   "category": "Music",
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "6df0803aa0f7",
+   "title": "General Licensing Committee",
+   "dates": [
+    "2027-03-02"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=571&MId=12880",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "2b41489f7774",
+   "title": "Planning Committee",
+   "dates": [
+    "2027-03-03"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=254&MId=12360",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "5b036fa1666a",
+   "title": "Cabinet",
+   "dates": [
+    "2027-03-04"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=158&MId=12605",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "5dfb56c5a65b",
+   "title": "An Evening with Shane, Lee & Hookie",
+   "dates": [
+    "2027-03-04"
+   ],
+   "time": "19:30",
+   "venue": "Yr Aelwyd",
+   "town": "Port Talbot",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173678153/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173678153/events/428810257/seats",
+   "price": null,
+   "category": "Guest Speaker",
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "a2fd5e1d7116",
+   "title": "Council",
+   "dates": [
+    "2027-03-05"
+   ],
+   "time": "13:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=159&MId=12606",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "a48897473b29",
+   "title": "Culture, Connection and Place Scrutiny Committee",
+   "dates": [
+    "2027-03-06"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=559&MId=12608",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "505e07cde4c0",
+   "title": "Priscilla, Queen of the Desert",
+   "dates": [
+    "2027-03-09",
+    "2027-03-10",
+    "2027-03-11",
+    "2027-03-12",
+    "2027-03-13"
+   ],
+   "time": null,
+   "venue": "Yr Aelwyd",
+   "town": "Port Talbot",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173675635/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173675635/events/428791622/seats",
+   "price": null,
+   "category": "Musical",
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "e68c75c9b437",
+   "title": "General Licensing Committee",
+   "dates": [
+    "2027-03-09"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=571&MId=12881",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "7a92d33710d3",
+   "title": "Llandarcy v AFC Glais",
+   "dates": [
+    "2027-03-12"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "855b20e52b8b",
+   "title": "Cabinet",
+   "dates": [
+    "2027-03-12"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=158&MId=12861",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "49ed73dc517c",
+   "title": "Neath v Bargoed",
+   "dates": [
+    "2027-03-12"
+   ],
+   "time": "19:30",
+   "venue": "The Gnoll",
+   "town": "Neath",
+   "url": "https://neathrfc.com/event/neath-v-bargoed-10/",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Community Premiership",
+   "source": "neathrfc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "0843680cafca",
+   "title": "Neath v Bargoed",
+   "dates": [
+    "2027-03-12"
+   ],
+   "time": "19:30",
+   "venue": "Neath (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19813",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Premiership: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2c8994dfa379",
+   "title": "Giants Grave v Seaside",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": null,
+   "venue": "Giants Grave (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "0194465de8ab",
+   "title": "Visible Services and Streetscene Scrutiny Committee",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=558&MId=12893",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "ba4fde82872c",
+   "title": "Education Scrutiny Committee",
+   "dates": [
+    "2027-03-17"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=557&MId=12865",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "e65741a7d740",
+   "title": "The Mab",
+   "dates": [
+    "2027-03-17",
+    "2027-03-18"
+   ],
+   "time": "18:30",
+   "venue": "Yr Aelwyd",
+   "town": "Port Talbot",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173678181/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173678181/events/428810337/seats",
+   "price": null,
+   "category": null,
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "69fdf067f34d",
+   "title": "Special, Cabinet",
+   "dates": [
+    "2027-03-18"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=158&MId=12894",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "171138ce2c7c",
+   "title": "Single Cabinet Member Decisions - Education and Early Years",
+   "dates": [
+    "2027-03-19"
+   ],
+   "time": "09:30",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=580&MId=13251",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "212ffe1da9af",
+   "title": "Social Services Scrutiny Committee",
+   "dates": [
+    "2027-03-19"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=556&MId=12874",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "5893285a23c6",
+   "title": "Giants Grave v Ynystawe Athletic",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": null,
+   "venue": "Giants Grave (home ground)",
+   "town": "Briton Ferry",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9b1e8fe91951",
+   "title": "Aberavon Quins v Nantyffyllon",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Quins (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ed3929534d14",
+   "title": "Baglan v Nantymoel",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Baglan (home ground)",
+   "town": "Baglan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b2d3a03b53c9",
+   "title": "Bryncoch v South Gower",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Bryncoch (home ground)",
+   "town": "Bryncoch",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ed3929534d14",
+   "title": "Crynant v Cwmgors",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Crynant (home ground)",
+   "town": "Crynant",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b2d3a03b53c9",
+   "title": "Cwmafan v Porthcawl",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Cwmafan (home ground)",
+   "town": "Cwmafan",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19793",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 2 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "28789718b567",
+   "title": "Cwmllynfell v Dunvant Athletic",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Cwmllynfell (home ground)",
+   "town": "Cwmllynfell",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1aeab855f411",
+   "title": "Glynneath v Newcastle Emlyn",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Glynneath (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "4dc890cfc935",
+   "title": "Neath v Newbridge",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "The Gnoll",
+   "town": "Neath",
+   "url": "https://neathrfc.com/event/neath-v-newbridge-rfc-3/",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Community Premiership",
+   "source": "neathrfc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "d7ac873ec406",
+   "title": "Neath v Newbridge",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Neath (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19813",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Premiership: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ed3929534d14",
+   "title": "Pontardawe v Banwen",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Pontardawe (home ground)",
+   "town": "Pontardawe",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c0d1e041e6ba",
+   "title": "Resolven v Rhigos",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Resolven (home ground)",
+   "town": "Resolven",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9b1e8fe91951",
+   "title": "Skewen v Ystradgynlais",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Skewen (home ground)",
+   "town": "Skewen",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "28789718b567",
+   "title": "Taibach v Glais",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Taibach (home ground)",
+   "town": "Taibach",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19812",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 5 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1aeab855f411",
+   "title": "Tata Steel v Glynneath",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Tata Steel (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "c0d1e041e6ba",
+   "title": "Tonmawr v Bonymaen Athletic",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Tonmawr (home ground)",
+   "town": "Tonmawr",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "9b1e8fe91951",
+   "title": "Ystalyfera v Aberavon Green Stars",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "14:30",
+   "venue": "Ystalyfera (home ground)",
+   "town": "Ystalyfera",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8311e421c611",
+   "title": "Planning Committee",
+   "dates": [
+    "2027-03-24"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=254&MId=12974",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "1f44e768ca97",
+   "title": "South West Wales Corporate Joint Committee",
+   "dates": [
+    "2027-03-24"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=491&MId=12543",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "028cf69824ec",
+   "title": "Governance and Audit Committee",
+   "dates": [
+    "2027-03-24"
+   ],
+   "time": "14:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=480&MId=12367",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "59e678fde1f2",
+   "title": "Aberavon Green Stars v Heol y Cyw",
+   "dates": [
+    "2027-03-27"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Green Stars (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "2285fb55fabe",
+   "title": "Aberavon v RGC",
+   "dates": [
+    "2027-03-27"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19909",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Super Rygbi Cymru: SRC Trophy",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8bdce6479199",
+   "title": "Cwmgors v Cefn Cribwr",
+   "dates": [
+    "2027-03-27"
+   ],
+   "time": "14:30",
+   "venue": "Cwmgors (home ground)",
+   "town": "Cwmgors",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19811",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 4 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "e3133f06abc3",
+   "title": "Glynneath v Burry Port",
+   "dates": [
+    "2027-03-27"
+   ],
+   "time": "14:30",
+   "venue": "Glynneath (home ground)",
+   "town": "Glynneath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "e3133f06abc3",
+   "title": "Trebanos v Brecon",
+   "dates": [
+    "2027-03-27"
+   ],
+   "time": "14:30",
+   "venue": "Trebanos (home ground)",
+   "town": "Trebanos",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "358bc692f3ce",
+   "title": "The Beat",
+   "dates": [
+    "2027-03-27"
+   ],
+   "time": "20:00",
+   "venue": "Yr Aelwyd",
+   "town": "Port Talbot",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173677037/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173677037/events/428799537",
+   "price": null,
+   "category": "Music",
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "ad2e6b36c268",
+   "title": "General Licensing Committee",
+   "dates": [
+    "2027-03-30"
+   ],
+   "time": "10:00",
+   "venue": null,
+   "town": null,
+   "url": "https://democracy.npt.gov.uk/ieListDocuments.aspx?CId=571&MId=13197",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "npt-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "37e4b07bcdb8",
+   "title": "Dinosaur Adventure Live",
+   "dates": [
+    "2027-03-30"
+   ],
+   "time": "14:00",
+   "venue": "Yr Aelwyd",
+   "town": "Port Talbot",
+   "url": "https://porttalbottheatre.ticketsolve.com/shows/1173674659/events",
+   "booking_url": "https://porttalbottheatre.ticketsolve.com/shows/1173674659/events/428791637/seats",
+   "price": null,
+   "category": "Family Event",
+   "source": "porttalbot",
+   "source_kind": "venue"
+  },
+  {
+   "id": "495b34358905",
+   "title": "Llandarcy v Giants Grave",
+   "dates": [
+    "2027-04-02"
+   ],
+   "time": null,
+   "venue": "Llandarcy (home ground)",
+   "town": "Llandarcy",
+   "url": "https://allwalessport.co.uk/football.aspx?cid=20144",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: football, West Wales Premier: W Wales League",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "dc5c867a10ca",
+   "title": "Aberavon Green Stars v Ystalyfera",
+   "dates": [
+    "2027-04-03"
+   ],
+   "time": "14:30",
+   "venue": "Aberavon Green Stars (home ground)",
+   "town": "Aberavon",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "dc5c867a10ca",
+   "title": "Neath Athletic v Ystradgynlais",
+   "dates": [
+    "2027-04-03"
+   ],
+   "time": "14:30",
+   "venue": "Neath Athletic (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19792",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 1 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "ec5b1715650e",
+   "title": "Neath v Merthyr",
+   "dates": [
+    "2027-04-03"
+   ],
+   "time": "14:30",
+   "venue": "The Gnoll",
+   "town": "Neath",
+   "url": "https://neathrfc.com/event/neath-v-merthyr-5/",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, Community Premiership",
+   "source": "neathrfc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "fc18d2f120b6",
+   "title": "Neath v Merthyr",
+   "dates": [
+    "2027-04-03"
+   ],
+   "time": "14:30",
+   "venue": "Neath (home ground)",
+   "town": "Neath",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19813",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Premiership: Premiership",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "b7c7a9fd6e8d",
+   "title": "Tata Steel v Trebanos",
+   "dates": [
+    "2027-04-03"
+   ],
+   "time": "14:30",
+   "venue": "Tata Steel (home ground)",
+   "town": "Port Talbot",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19901",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU Championship: Championship - West",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "d242c1edb14e",
+   "title": "Tonna v Resolven",
+   "dates": [
+    "2027-04-03"
+   ],
+   "time": "14:30",
+   "venue": "Tonna (home ground)",
+   "town": "Tonna",
+   "url": "https://allwalessport.co.uk/rugby-union.aspx?cid=19794",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport: rugby union, WRU West Central: 3 West Central",
+   "source": "allwalessport",
+   "source_kind": "aggregator"
+  }
+ ]
+}
