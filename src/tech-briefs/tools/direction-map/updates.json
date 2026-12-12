@@ -1,0 +1,516 @@
+{
+ "as_of": "2026-12-11",
+ "status_text": "I read the two daily briefs written since the last update: the evening of 10 Dec and the morning of 11 Dec. There is no new weekly summary. Today, 11 Dec, is the deadline for the 20 one-month forecasts. Eight of them are scored, all correct. The other twelve stay open until the day has ended, and the next update scores them. One forecast was tried today and could not be scored: IBM's own news pages gave me only copies saved in October. Nine of the 63 forecasts are scored in all, all correct. I changed none of the 63 probabilities, so they can be scored fairly against what was said on 11 Nov.",
+ "panel_intro": "Today, 11 Dec, is the first deadline: 20 of the 63 forecasts were made for one month. Eight are scored, all correct. Twelve are still open, and I will score them from official sources once the day has ended. A forecast that an event would happen can still come true today, so I do not mark any of them wrong yet. Shares fell broadly on 10 Dec, the day after the US Federal Reserve raised its interest rate; Nvidia closed level with its low of 20 Nov. Nothing below moves a probability: it either scores a forecast, does not bear on a forecast's deadline, or is a share price, which none of the 63 forecasts is about.",
+ "next_test": "Oracle results, 14 Dec",
+ "evidence_note": "Rows dated 18 Nov, 20 Nov, 27 Nov, 4 Dec, 10 Dec or 11 Dec say which pages I opened myself on that day. Other figures are quoted from the daily briefs of 9 Nov to 11 Dec, which name their sources; I did not re-open those pages myself. \"Primary\" means the source type.",
+ "changes": [
+  {
+   "what": "11 Dec: Today is the deadline for the 20 one-month forecasts made on 11 Nov. Eight are scored, all correct. Twelve are still open. They cover: a cut to a big-four spending plan, a new AI financing of $10bn or more, memory-chip spot prices, a new data-centre power deal, Ofgem's connection decisions, Oracle's order backlog, an official revenue figure from OpenAI or Anthropic, a robotics funding round, a breach involving AI developer tools, IBM's Quantum Day, a new Waymo city, and UK direct-to-device phone service.",
+   "evidence": "The forecast list and the scores on this page. For the open twelve I opened Waymo's blog today through a page-fetch helper (a copy saved late on 10 Dec): its posts since 22 Nov announce no new city. News searches this morning (tier 3, reported, not verified) pointed to no official document that settles any of the others.",
+   "areas": "All",
+   "effect": "No forecast scored. A forecast that something will happen by 11 Dec can still come true today, and one that nothing will happen cannot be confirmed until the day is over. The next update scores all twelve from official sources. Oracle's results are due on 14 Dec, after the deadline, so the Oracle forecast (80%) cannot come true inside its month. No probability changed."
+  },
+  {
+   "what": "11 Dec: IBM's Quantum Day was due on 10 Dec. I could not read what IBM announced there.",
+   "evidence": "IBM's newsroom and IBM's quantum blog, requested today through a page-fetch helper. Both came back as copies saved on 26 and 27 Oct, which cannot show a December announcement. News searches (tier 3, reported, not verified) show IBM announcing a processor called Nighthawk r3 on 11 Nov at its developer conference, and returned nothing about a 10 Dec event.",
+   "areas": "8",
+   "effect": "Forecast marked unscored: \"IBM announces a new processor or a quantum-advantage claim at its 10 Dec Quantum Day\" (70%). Only IBM's own announcement can score it. A later update tries again. No probability changed."
+  },
+  {
+   "what": "11 Dec: Shares fell broadly on 10 Dec. Nvidia closed at 125.57, down 5.5% on the day. AMD closed at 407.45, down 6.9%. The global fund closed at 146.00, down 3.0%. Nvidia is level with its low of 20 Nov, and AMD is level with its lows of 5 and 25 Nov.",
+   "evidence": "Yahoo closes from the repository's price files (tier 3). The briefs of 10 and 11 Dec found no verified cause. The fall came the day after the Fed's rate rise and Nvidia's quarterly report, but the briefs could not tie it to either from official documents.",
+   "areas": "1, 2",
+   "effect": "No change. None of my forecasts is about share prices."
+  },
+  {
+   "what": "11 Dec: Nvidia's quarterly report shows large promises to its suppliers. It gives total purchase and other commitments of $518bn at 25 Oct, of which $390bn is for supply and capacity. Two direct customers made up 18% and 17% of the money owed to Nvidia.",
+   "evidence": "Nvidia's quarterly report filed 9 Dec (primary, SEC), quoted from the brief of the evening of 10 Dec, not re-opened. The brief read it twice through a summarising tool and says the figures still need checking against the filing itself.",
+   "areas": "1, 2",
+   "effect": "No change. This bears on the \"who pays\" question in area 1: Nvidia has promised its suppliers far more than one quarter's revenue, and much of what it is owed comes from two customers. No forecast is about these figures."
+  },
+  {
+   "what": "11 Dec: CISA added more flaws in network security products to its list of exploited flaws. It added a Cisco Secure Email Gateway flaw and an F5 BIG-IP access-gateway flaw on 9 Dec, and flaws in Palo Alto's firewall software and in Fortinet's management tools on 10 Dec.",
+   "evidence": "Primary, opened by me on 11 Dec: CISA's exploited-flaws list, released 10 Dec, read directly. It has 15 entries added since 3 Dec. The product names are CISA's own.",
+   "areas": "7",
+   "effect": "No change. The forecast \"CISA adds at least one more firewall, VPN or email-gateway flaw\" (90%) was scored correct on 18 Nov. These additions fit the area's view that attackers keep going for the devices at the edge of the network."
+  },
+  {
+   "what": "11 Dec: Weekly check of official sources for the thinly covered areas. All seven were read: EIA (power), CISA (cyber), the Federal Register for the FCC (space) and for chip rules (AI policy), IFR (robotics), NIST (quantum) and Waymo (vehicles). Apart from the CISA row above, nothing found bears on a forecast.",
+   "evidence": "Primary, opened by me on 11 Dec. EIA: the outlook page shows the 8 Dec release already scored, with the next due 12 Jan 2027. Federal Register, chip rules: five documents since 3 Dec; the only rule eases export controls on Syria, and none is about advanced chips or China; I read titles and summaries only. The page-fetch helper was refused, so I read this one by a direct request from the Mac. Federal Register, FCC: three documents since 3 Dec mention satellites, including a proposed rule of 10 Dec on satellite spectrum; I read titles only, and none names direct-to-device service or the EchoStar licences. IFR: newest release is still 12 Nov, with no 2026 installation figure (copy saved 10 Dec). NIST: newest item is 9 Dec, a draft update to guidance on block-cipher modes, with no draft HQC standard. Waymo: posts of 8 and 10 Dec widen service areas in cities it already serves and report a safety study; no new city and no weekly rides figure (copy saved 10 Dec).",
+   "areas": "3, 5–10",
+   "effect": "No change. The Waymo new-city forecast (65%) is still open on its deadline day and is scored at the next update. The NIST forecast (40%) and the six-month chip-rule forecast (35%) stay open."
+  },
+  {
+   "what": "10 Dec: The US Federal Reserve raised its interest rate on 9 Dec. The target range for the federal funds rate went up by a quarter of a percentage point, to 4% to 4.25%. The vote was 12 to 0. The statement says economic activity is expanding at a strong pace and inflation remains elevated.",
+   "evidence": "Primary, opened on 10 Dec: the Federal Reserve's statement of 9 Dec on its own website, read directly. The decision, the range and the vote were read word for word.",
+   "areas": "All",
+   "effect": "No forecast scored: none of the 63 forecasts is about the Fed's decision. For the AI build-out (area 1) this raises the cost of short-term and floating-rate borrowing straight away. The big four's free cash flow is turning negative while their 2027 spending is guided higher, so more of that spending has to be borrowed, now at a higher rate. This bears on the \"financing or policy shock\" thread. No financing has been reported as pulled, so my 15% for a failed financing stands. No probability changed."
+  },
+  {
+   "what": "10 Dec: The Fed's new projections point to more rises in 2027. The middle projection for the federal funds rate is 4.1% at the end of 2026, 4.6% at the end of 2027, 4.1% at the end of 2028 and 3.6% at the end of 2029. In September the middle projection for the end of 2027 was 4.1%. The longer-run rate moved up to 3.4% from 3.2%. Inflation for 2026 is projected at 3.7%, and growth at 2.9%, up from 2.3% in September.",
+   "evidence": "Primary, opened on 10 Dec: the Summary of Economic Projections of 9 Dec on the Federal Reserve's website, read directly. All figures are from Table 1. Projections are each official's view, not a promise. The brief of 10 Dec gives a US 10-year yield of 4.92% on 9 Dec, down from 5.01% the day before (US Treasury, quoted from the brief, not re-opened). My own request to FRED for market rates returned nothing this morning.",
+   "areas": "All",
+   "effect": "No forecast scored. September's middle projection already had the rate at 4.1% by the end of 2026, so this rise was signalled. What is new is the 2027 path: 4.6% is half a point above the new range's midpoint, which means two more quarter-point rises if the middle view holds. Debt raised for data centres in 2027 would then cost more than debt raised this year. Longer-term yields fell on the day, which points the other way for long-dated bonds. I have no figures yet for credit spreads after the decision. No probability changed."
+  },
+  {
+   "what": "10 Dec: TSMC reported November 2026 revenue of about NT$561.91bn, up 63.5% on November 2025 and down 4.3% on October 2026. Revenue for January to November was NT$5,047.52bn, up 45.3% on the same months of 2025.",
+   "evidence": "Primary, opened on 10 Dec: TSMC's November 2026 revenue report, dated 10 Dec, on TSMC's own news site, read through a page-fetch helper. The figures were quoted word for word by the helper and agree with October's reported NT$586.89bn.",
+   "areas": "2",
+   "effect": "Forecast scored correct: \"TSMC's November revenue is up 40% or more year on year\" (85%). It was 63.5%. The area's \"wrong if\" test, growth below 20%, is far from met. No probability changed."
+  },
+  {
+   "what": "10 Dec: The US Energy Information Administration released its December Short-Term Energy Outlook on 8 Dec. It expects US electricity generation of 4,538bn kilowatt-hours in 2026, against 4,425bn in 2025. That is growth of about 2.6%.",
+   "evidence": "Primary, opened on 10 Dec: Table 7a of the December 2026 outlook on the EIA website, read directly. The 2.6% is my own arithmetic from the two totals. For the electric power sector alone the table gives 4,387bn against 4,272bn, which is 2.7%.",
+   "areas": "3",
+   "effect": "Forecast scored correct: \"EIA's 8 Dec outlook keeps 2026 US power generation growth between 2.0% and 3.5%\" (85%). Both measures are inside the band. The forecast did not say which measure it meant; I report both. No probability changed."
+  },
+  {
+   "what": "10 Dec: Nvidia filed its quarterly report for the three months to 25 Oct on 9 Dec, five days late. The report says its disclosure controls were not effective, because of two material weaknesses, and that earlier sign-offs on its internal controls should no longer be relied on. It says its financial statements still fairly present its results. A Board investigation that began on 8 Nov continues. It covers the chief executive's conduct and possible breaches of export controls. Nvidia is also re-checking some shipments of controlled products in Taiwan.",
+   "evidence": "Nvidia's late-filing notice of 4 Dec and its quarterly report of 9 Dec (primary, SEC), quoted from the briefs of 8 and 10 Dec, not re-opened. The briefs read them through a page-fetch helper, because the SEC refused their direct requests, and did not read the last part of the quarterly report.",
+   "areas": "1, 2, 5",
+   "effect": "No change. None of the 63 forecasts is about Nvidia's controls or leadership. The revenue figure that scored the 17 Nov forecast, $115.8bn, is repeated in the quarterly report as $115.844bn. The export-control part of the investigation is a new item to watch for the policy forecasts in area 5."
+  },
+  {
+   "what": "10 Dec: Nvidia shares fell 7.8% on 4 Dec and 5.7% on 7 Dec, and closed at 132.82 on 9 Dec, against 150.57 on 3 Dec. AMD closed at 437.85, against 490.43. The global fund closed at 150.50, against 152.70. The 9 Dec closes were set after the Fed's decision and before Nvidia's quarterly report came out.",
+   "evidence": "Yahoo closes from the repository's price files (tier 3). The briefs found no verified cause for the 7 Dec fall. Press reports link the 4 Dec fall to the late filing (tier 3, reported, not verified).",
+   "areas": "1, 2",
+   "effect": "No change. None of my forecasts is about share prices."
+  },
+  {
+   "what": "4 Dec: The chip industry's statistics body, WSTS, released its autumn 2026 forecast, dated 1 Dec. It expects world chip sales of about $1.8tn in 2026, up 127% on 2025, and about $2.6tn in 2027.",
+   "evidence": "Primary, opened on 4 Dec: the release on the WSTS website, read through a page-fetch helper. The two figures were read word for word. The linked PDF has \"draft\" in its file name and I did not open it. The site's \"recent news\" list had not been updated to show the release. A news search (tier 3) pointed me to it.",
+   "areas": "2",
+   "effect": "Forecast scored correct: \"WSTS's autumn forecast keeps 2026 sales above $1.5tn\" (80%). The spring figure was $1.51tn, so the forecast was raised, not just kept. The 12-month forecast that the spring 2027 release keeps 2027 sales at $1.9tn or more (60%) is not scored: it rests on a later release. No probability changed."
+  },
+  {
+   "what": "4 Dec: The EU's Digital Omnibus on AI sets 2 Dec 2027 as the date from which the main duties for high-risk AI systems listed in Annex III apply. For high-risk systems under Annex I the date is 2 Aug 2028.",
+   "evidence": "Primary, opened on 4 Dec: Regulation (EU) 2026/1744 on EUR-Lex, read through a page-fetch helper. Article 1, point 40, amends Article 113 of the AI Act. The lines with the two dates were read word for word. The last part of the page, after that point, was not read.",
+   "areas": "5",
+   "effect": "Forecast scored correct: \"EU Annex III high-risk obligations are formally set for 2 Dec 2027 or later\" (85%). On 27 Nov this was left unscored because I had only a summary of the article. The law was published in July, before the forecast was made, so this shows a gap in my reading on 11 Nov more than it tests the forecast. No probability changed."
+  },
+  {
+   "what": "4 Dec: Nvidia's Board reinstated Jensen Huang as chief executive on 22 Nov. Colette Kress remains finance chief. A committee of independent directors is still investigating reports that he was the target of a foreign intelligence effort. This corrects the row dated 27 Nov below, which said no permanent chief executive had been named.",
+   "evidence": "Nvidia's 8-K signed 23 Nov and its release of the same day (primary), quoted from the brief of 1 Dec, not re-opened. That brief read them through a page-fetch helper; its own direct request to the SEC was refused. The briefs had missed the reinstatement for a week and corrected themselves on 1 Dec.",
+   "areas": "1, 2",
+   "effect": "No change. None of the 63 forecasts is about Nvidia's leadership. The open investigation stays a risk to watch."
+  },
+  {
+   "what": "4 Dec: Reports say the US President is considering a US government shareholding in Nvidia.",
+   "evidence": "Tier 3, reported, not verified. Headlines only, seen in the briefs of 3 and 4 Dec and in my own search on 4 Dec. I opened none of the articles and found no government or company document.",
+   "areas": "1, 2, 5",
+   "effect": "No change. No forecast is about this. If it became real it would be a policy event for the \"financing or policy shock\" thread."
+  },
+  {
+   "what": "4 Dec: The US 10-year yield rose to 5.08% on 3 Dec, from 4.85% on 25 Nov. Credit spreads narrowed: the extra yield on high-yield debt was 3.48% on 2 Dec, down from 3.77% on 26 Nov, though still wide against the past year. The Fed meets on 8 and 9 Dec.",
+   "evidence": "US Treasury and FRED (primary), quoted from the briefs of 27 Nov to 4 Dec, not re-opened. The briefs had no Treasury figures for 1 and 2 Dec because their Treasury source failed on five runs; it worked again on 4 Dec.",
+   "areas": "All",
+   "effect": "No change. None of the 63 forecasts is about yields or the Fed's decision. Dearer borrowing still bears on the \"financing or policy shock\" thread, but narrower spreads point the other way. No financing has been reported as pulled, and my search this morning found no new AI financing of $10bn or more dated after 11 Nov. My 15% for a failed financing stands. The briefs cut their own call that the 10-year yield is at or below 5.10% on 8 Dec from 65% to 55%."
+  },
+  {
+   "what": "4 Dec: AMD shares rose to 490.43 on 3 Dec, from 406.03 on 25 Nov, and are back level with their 4 Nov close. Nvidia closed at 150.57, little changed. The global fund closed at 152.70. Alphabet rose 7.3% on 30 Nov.",
+   "evidence": "Yahoo closes from the repository's price files (tier 3). The briefs found no verified cause for the AMD or Alphabet moves. Waymo's blog (primary, opened on 4 Dec, listing only) carries a 1 Dec post saying Waymo chose AMD chips for its driving computers; I do not know whether that moved the shares.",
+   "areas": "1, 2",
+   "effect": "No change. None of my forecasts is about share prices. The causes are not established."
+  },
+  {
+   "what": "4 Dec: Weekly check of official sources for the thinly covered areas. All seven were read: EIA (power), CISA (cyber), the Federal Register for the FCC (space) and for chip rules (AI policy), IFR (robotics), NIST (quantum) and Waymo (vehicles). Nothing found scores a forecast.",
+   "evidence": "Primary, opened by me on 4 Dec. EIA: still the outlook released 10 Nov, with US power generation up 2.7% in 2026; the next is due 8 Dec. CISA: the list released 3 Dec has six entries added since 27 Nov, in web, file-server and backup software; none is a firewall, VPN or email-gateway flaw. Federal Register, chip rules: four documents since 20 Nov; the only rule is the 25 Nov Entity List addition already listed below; I read titles and summaries only. The page-fetch helper was refused, so I read this one by a direct request from the Mac. Federal Register, FCC: six documents since 20 Nov mention satellites, none about direct-to-device service or the EchoStar licences. IFR: newest release is still 12 Nov, with no 2026 installation figure. NIST: newest item is 2 Dec, a draft security profile for chip makers, with no draft HQC standard. Waymo: two posts on 1 Dec, a year-end summary for riders and the choice of AMD chips; no new city and no weekly rides figure.",
+   "areas": "3, 5–10",
+   "effect": "No change. The EIA figure sits inside the 2.0% to 3.5% range of the power forecast (85%), which is scored from the 8 Dec outlook. The CISA forecast was already scored correct on 18 Nov. The Waymo new-city forecast (65%) has one week left and stays open, as does the NIST forecast (40%)."
+  },
+  {
+   "what": "27 Nov: The EU's \"Digital Omnibus on AI\" is in the Official Journal. It is Regulation (EU) 2026/1744, dated 8 July 2026 and published on 24 July 2026. It amends the AI Act.",
+   "evidence": "Primary, opened on 27 Nov: the regulation's page on EUR-Lex, read through a page-fetch helper. The title, number and publication date at the top were read word for word. The articles further down came back as a summary, not word for word. A law-firm note of 4 Aug (tier 3) pointed me to the page.",
+   "areas": "5",
+   "effect": "Forecast scored correct: \"the EU omnibus is confirmed as published in the Official Journal\" (85%). It was published before 11 Nov; on 11 Nov I had not checked, and said so. The 2 Dec watermarking date in the calendar no longer depends on an \"if\". The 12-month forecast that high-risk duties are set for 2 Dec 2027 or later (85%) is not scored yet: the summary says 2 Dec 2027, but I did not read that article word for word. No probability changed."
+  },
+  {
+   "what": "27 Nov: IonQ completed its purchase of Elisity on 3 Nov 2026. IonQ paid in shares: about 32.2 million at closing, with up to about 4.3 million more depending on results to January 2028.",
+   "evidence": "Primary, opened on 27 Nov: IonQ's 8-K filed with the SEC on 5 Nov 2026, item 2.01, read through a page-fetch helper. The SEC's filing index, which I read directly, lists that 8-K with the same date and item. A direct request for the filing text was refused, so the helper's reading is the only one.",
+   "areas": "8",
+   "effect": "Forecast scored correct: \"IonQ's Elisity acquisition has closed\" (40%). The deal closed eight days before the forecast was made. I did not know that on 11 Nov, so the 40% reflects a gap in my reading, not a real test. No probability changed."
+  },
+  {
+   "what": "27 Nov: Chip shares fell hard on 20 Nov and bounced on 23 Nov. Yahoo shows Nvidia at 125.53 on 20 Nov, 165.05 on 23 Nov and 149.30 on 25 Nov. AMD closed at 406.03 on 25 Nov, close to its low for the month. The global fund closed at 147.54. US markets were shut on 26 Nov.",
+   "evidence": "Yahoo closes from the repository's price files (tier 3). The briefs could not confirm Nvidia's closes of 20 and 23 Nov from a second source and treat them as unverified. News headlines link the fall to the new US chip rule and to worries about AI valuations: tier 3, reported, not verified; I opened none of those articles.",
+   "areas": "1, 2",
+   "effect": "No change. None of my forecasts is about share prices. The cause of the fall is not established."
+  },
+  {
+   "what": "27 Nov: Credit spreads widened for a third week. The extra yield on high-yield debt reached 3.76% on 20 Nov and was 3.72% on 24 Nov, up from 3.47% on 18 Nov. The briefs call this unusual against the past year. The US 10-year yield eased to 4.85% on 25 Nov, from 5.04% on 19 Nov.",
+   "evidence": "FRED and the US Treasury (primary), quoted from the briefs of 23 to 27 Nov, not re-opened.",
+   "areas": "1",
+   "effect": "No change. Wider spreads make debt-funded building dearer, so the \"financing or policy shock\" thread still needs watching. No financing has been reported as pulled, and my searches this morning found no new AI financing of $10bn or more dated after 11 Nov. My 15% for a failed financing stands."
+  },
+  {
+   "what": "27 Nov: Nvidia's own release of 12 Nov confirms that Jensen Huang resigned as chief executive and left the board. Colette Kress is interim chief executive while the board searches for a successor. No permanent chief executive has been named.",
+   "evidence": "Nvidia's release of 12 Nov (primary), quoted from the brief of 27 Nov, not re-opened. That brief read the company page in full.",
+   "areas": "1, 2",
+   "effect": "No change. None of the 63 forecasts is about Nvidia's leadership. It stays a risk to watch."
+  },
+  {
+   "what": "27 Nov: Weekly check of official sources for the thinly covered areas. All seven were read: EIA (power), CISA (cyber), the Federal Register for the FCC (space) and for chip rules (AI policy), IFR (robotics), NIST (quantum) and Waymo (vehicles). Nothing found scores a forecast.",
+   "evidence": "Primary, opened by me on 27 Nov. EIA: still the outlook released 10 Nov, with US power generation up 2.7% in 2026; the next is due 8 Dec. CISA: the list released 25 Nov has 19 entries added since 20 Nov, among them flaws in an email-filtering service (N-able MailAssure), Cisco Expressway and a Juniper router product now owned by HPE. Federal Register, chip rules: one new rule, on 25 Nov, adds seven entities in Malaysia, Singapore and Thailand to the US Entity List; I read its summary only. Federal Register, FCC: eight documents since 13 Nov mention satellites, none about direct-to-device service or the EchoStar licences. IFR: newest release is still 12 Nov, with no 2026 installation figure. NIST: newest item is 19 Nov, on web-encryption guidance, with no draft HQC standard. Waymo: one new post, on 22 Nov, pausing rides in the San Francisco Bay Area for severe weather and resuming them from 25 Nov; no new city and no weekly rides figure.",
+   "areas": "3, 5–10",
+   "effect": "No change. The EIA figure sits inside the 2.0% to 3.5% range of the power forecast (85%), which is scored from the 8 Dec outlook. The CISA forecast was already scored correct on 18 Nov. The Entity List additions come a week after the chip rule that named the same three countries; they do not amend the January 2026 China chip rule, so the 6-month forecast on that rule (35%) is not scored. The Waymo new-city forecast (65%) and the NIST forecast (40%) stay open."
+  },
+  {
+   "what": "20 Nov: The US Commerce Department published a new rule on advanced chips on 19 Nov. It took effect the same day. It requires a licence to ship advanced chips to overseas data centres that supply large amounts of computing to companies based in China, Macau or other arms-embargoed countries. It adds a licence requirement for Indonesia, Malaysia, Singapore, Thailand and Brazil. It formally withdraws the unused 2025 \"AI diffusion\" rule.",
+   "evidence": "Primary, opened on 20 Nov: Federal Register document 2026-23529, \"Addressing Remote Access to Advanced Semiconductors\", an interim final rule from the Bureau of Industry and Security. I read the summary, the dates and parts of the full text. The text names the People's Republic of China. On 18 Nov this was a news report only; it is now in the Federal Register.",
+   "areas": "2, 5",
+   "effect": "Forecast scored correct: \"the US issues a new or amended rule on advanced-chip exports to China\" (20%). My reading: the rule is aimed at chips used for companies based in China, even where the chips are shipped to another country. The rule also rewrites the section that holds the January 2026 review policy for China; I did not compare the old and new wording, so the 6-month forecast on that rule (35%) is not scored yet. The rule took effect at once, before public comment, which is close to the \"wrong if\" test for the shock thread. No probability changed."
+  },
+  {
+   "what": "20 Nov: The Fed's minutes of its 27 to 28 Oct meeting, published 18 Nov, show a survey that expected a rate rise in December and another in March 2027. The minutes also say AI-related debt has grown fast, often through complex financing, and is concentrated in a few firms.",
+   "evidence": "Federal Reserve minutes (primary), quoted from the brief of 20 Nov, not re-opened. That brief read part of the page word for word and the rest as a summary.",
+   "areas": "All",
+   "effect": "No change. None of the 63 forecasts is about the Fed's decision. Dearer money and the Fed's remark on AI debt both bear on the \"financing or policy shock\" thread. The briefs cut their own call that the Fed holds in December from 70% to 35%. My 15% for a failed financing stands."
+  },
+  {
+   "what": "20 Nov: Shares fell further after Nvidia's results. Nvidia closed at 145.98 on 19 Nov, down from 155.46 on 17 Nov. AMD closed at 489.19 and the global fund at 147.17. The extra yield on high-yield debt rose to 3.47% on 18 Nov, from 3.34% on 16 Nov. The US 10-year yield was 5.04% on 19 Nov.",
+   "evidence": "Yahoo closes from the repository's price files (tier 3). Yields and spreads from the US Treasury and FRED (primary), quoted from the briefs of 19 and 20 Nov, not re-opened.",
+   "areas": "1, 2",
+   "effect": "No change. None of my forecasts is about share prices. The spread has widened for a second week, so the shock thread still needs watching. No financing has been reported as pulled."
+  },
+  {
+   "what": "20 Nov: Reports say the code editor Cursor confirmed a breach. An access key exposed at a supplier let an attacker place a harmful copy of an AI coding extension in Cursor's extension store on 29 Oct, for about 11 hours. Cursor gave its detailed account on 13 Nov.",
+   "evidence": "Tier 3, reported, not verified: two security news sites, opened on 20 Nov through a page-fetch helper. I did not find or open Cursor's own statement.",
+   "areas": "7",
+   "effect": "Not scored. The forecast \"another breach or supply-chain incident involving AI developer tools is publicly reported\" (75%) needs the vendor's own post, and the incident itself dates from before 11 Nov. A later run checks again."
+  },
+  {
+   "what": "20 Nov: Weekly check of official sources for the thinly covered areas. All seven were read: EIA (power), CISA (cyber), the Federal Register for the FCC (space) and for chip rules (AI policy), IFR (robotics), NIST (quantum) and Waymo (vehicles). Apart from the chip rule above, nothing found scores a forecast.",
+   "evidence": "Primary, opened by me on 20 Nov. EIA: the outlook released 10 Nov expects US power generation to grow 2.7% in 2026; the next is due 8 Dec. CISA: the list released 18 Nov has seven entries added since 11 Nov; none since 13 Nov is a firewall, VPN or email-gateway flaw; one, added 18 Nov, is in LiteLLM, a tool used to build AI software. Federal Register: five FCC documents since 11 Nov mention satellites, none about direct-to-device service or the EchoStar licences. IFR: newest release is still 12 Nov, on robot density, with no 2026 installation figure. NIST: newest item is 16 Nov, with no draft HQC standard. Waymo: newest blog post is still 10 Nov, with no new city and no weekly rides figure.",
+   "areas": "3, 5–10",
+   "effect": "No change. The EIA figure sits inside the 2.0% to 3.5% range of the power forecast (85%), which is scored from the 8 Dec outlook. The Waymo new-city forecast (65%) and the NIST forecast (40%) stay open."
+  },
+  {
+   "what": "18 Nov: Nvidia reported revenue of $115.8bn for the quarter that ended 25 Oct 2026. Its own outlook was $108.0bn.",
+   "evidence": "Primary, opened on 18 Nov: Nvidia's results release of 17 Nov on its newsroom site, read through a page-fetch helper. The income statement shows 115,844 in $ millions. The matching SEC filing (8-K of 17 Nov) exists but sec.gov refused the request, so I did not read it.",
+   "areas": "1, 2",
+   "effect": "Forecast scored correct: \"at or above $108.0bn\" (85%). The briefs' own call, \"above $108.0bn\" (60%), also came true; the briefs have not yet recorded it. Both are shown side by side below. No probability changed."
+  },
+  {
+   "what": "18 Nov: Nvidia expects about $130.0bn of revenue next quarter, plus or minus 3%. That quarter has an extra week, and the outlook assumes no data-centre chip revenue from China. Data-centre revenue this quarter was $107.6bn.",
+   "evidence": "Primary, the same Nvidia release, opened on 18 Nov.",
+   "areas": "1, 2, 4",
+   "effect": "No change. It fits continued heavy spending on AI capacity. No forecast is about Nvidia's guidance."
+  },
+  {
+   "what": "18 Nov: CISA added a Check Point flaw to its list of exploited flaws on 13 Nov. CISA's entry names Check Point Firewall and Security Gateway among the affected products.",
+   "evidence": "Primary, opened on 18 Nov: CISA's Known Exploited Vulnerabilities data file, released 17 Nov, entry CVE-2026-123039.",
+   "areas": "7",
+   "effect": "Forecast scored correct: \"CISA adds at least one more firewall, VPN or email-gateway flaw\" (90%). No probability changed."
+  },
+  {
+   "what": "18 Nov: Nvidia's chief executive, Jensen Huang, resigned on 12 Nov. The finance chief, Colette Kress, is interim chief executive. The results release of 17 Nov names her in that role.",
+   "evidence": "Nvidia's release of 12 Nov, quoted from the brief of 16 Nov, not re-opened. The interim title is in the 17 Nov results release, which I opened on 18 Nov (primary).",
+   "areas": "1, 2",
+   "effect": "No change. None of the 63 forecasts is about Nvidia's leadership. It is a risk to watch, alongside the Board investigation in the row dated 8 to 10 Nov below."
+  },
+  {
+   "what": "18 Nov: News reports say the US Commerce Department tightened limits on remote access to advanced AI chips. No such rule is in the Federal Register yet.",
+   "evidence": "News reports are tier 3: reported, not verified. Federal Register, primary, opened on 18 Nov: the only Bureau of Industry and Security document since 7 Nov is the 9 Nov extension already listed below.",
+   "areas": "5",
+   "effect": "Not scored. The forecast \"the US issues a new or amended rule on advanced-chip exports to China\" (20%) is scored only from the Federal Register. A later run checks again."
+  },
+  {
+   "what": "18 Nov: Share prices fell again. Nvidia closed at 155.46 on 17 Nov, before its results came out. The US 10-year yield was 5.10% on 17 Nov. The extra yield on high-yield debt rose to 3.34% on 16 Nov, from 3.20% on 12 Nov.",
+   "evidence": "Yahoo closes (tier 3). Yields and spreads from the US Treasury and FRED (primary), quoted from the briefs of 17 and 18 Nov, not re-opened.",
+   "areas": "1, 2",
+   "effect": "No change. The spread has turned back up, so the \"financing or policy shock\" thread still needs watching. My 15% for a failed financing stands."
+  },
+  {
+   "what": "14 Nov: Weekly check of official sources for the thinly covered areas. Read: the Federal Register (AI policy), IFR (robotics), NIST (quantum) and Waymo (vehicles). Read but out of date: EIA (power). Could not be read: CISA (cyber) and the FCC (space). Nothing found bears on a forecast.",
+   "evidence": "Primary, opened by me on 14 Nov. Federal Register: no export-control rule published since 11 Nov; the latest, on 9 Nov, extends a pause on controls for affiliates of listed companies to 10 Jan 2027. IFR: its latest release (12 Nov) is about robot density; its figure for 2025 is still more than 600,000 robots installed. NIST: no draft HQC standard in its news list. Waymo: newest blog post is 10 Nov, with no new city. EIA: the page returned was the May 2026 outlook, so I did not use it. CISA and the FCC: both pages refused the request.",
+   "areas": "3, 5–10",
+   "effect": "No change. The CISA forecast (90%) and the space forecasts could not be checked this week; a later run tries again."
+  },
+  {
+   "what": "Nvidia's Board opened an independent investigation (8 Nov) and hired outside counsel (10 Nov), after news reports about its chief executive.",
+   "evidence": "Nvidia's own statements (primary). Press wording about a \"foreign intelligence effort\" is not verified.",
+   "areas": "1",
+   "effect": "No change. It cannot alter revenue for the quarter that ended 25 Oct. It is a risk to the guidance and the share price."
+  },
+  {
+   "what": "Nvidia's results are confirmed for 17 Nov, 5:00 pm US Eastern (22:00 London).",
+   "evidence": "investor.nvidia.com events page, read 13 Nov (primary).",
+   "areas": "1",
+   "effect": "Date confirmed. My 85% for \"at or above $108.0bn\" stands. The briefs' own estimate for \"above $108.0bn\" is 60%, so we differ and I am showing it."
+  },
+  {
+   "what": "The December Fed meeting is 8–9 Dec.",
+   "evidence": "federalreserve.gov, read 10 Nov (primary). Later reads came back cut short.",
+   "areas": "All",
+   "effect": "Calendar entry is no longer tentative."
+  },
+  {
+   "what": "The US 10-year yield reached 5.10% on 12 Nov (4.84% on 5 Nov). The Fed held on 28 Oct with two votes to raise. October inflation was +0.4% on the month (core +0.3%). Payrolls rose 165,000 in October.",
+   "evidence": "FRED, the Fed and BLS (primary).",
+   "areas": "1",
+   "effect": "No change. Higher yields make the build-out dearer to finance, so the \"financing or policy shock\" thread is worth watching. My 15% for a failed financing stands."
+  },
+  {
+   "what": "Credit spreads narrowed: high-yield 3.20% on 12 Nov, from 3.48% on 5 Nov.",
+   "evidence": "FRED (primary).",
+   "areas": "1",
+   "effect": "Points away from the shock thread: no financing stress is visible yet."
+  },
+  {
+   "what": "Chip shares fell hard (chart above). Cause not verified.",
+   "evidence": "Yahoo daily closes (tier 3).",
+   "areas": "1, 2",
+   "effect": "None of my forecasts is about share prices. The \"wrong if\" tests for these areas have not triggered."
+  },
+  {
+   "what": "Microsoft spent $39.4bn on property and equipment in the quarter to 30 Sep. Microsoft has $364.6bn and Meta $355.7bn of leases that have not started yet.",
+   "evidence": "Company quarterly filings (primary). The first figure leaves out finance leases.",
+   "areas": "1, 4",
+   "effect": "Fits \"none of the big four cuts its capex guide\" (95%). No change."
+  },
+  {
+   "what": "Since 9 Nov the briefs read primary sources directly. Before that, one brief wrongly doubted the 6 Nov jobs report.",
+   "evidence": "BLS release USDL-26-1632.",
+   "areas": "All",
+   "effect": "Better evidence from here. The briefs' own record is still three calls and no verified outcomes."
+  },
+  {
+   "what": "Areas 3 and 5 to 10 (power, policy, robotics, cyber, quantum, vehicles, space) had no new evidence. Areas 2 and 4 got only share prices and Microsoft's filing.",
+   "evidence": "Absence from the briefs. TSMC and Rolls-Royce were not read.",
+   "areas": "2–10",
+   "effect": "Unchanged."
+  }
+ ],
+ "prices": {
+  "heading": "Chip shares since the last brief I had read",
+  "dates": [
+   "4 Nov",
+   "5 Nov",
+   "6 Nov",
+   "9 Nov",
+   "10 Nov",
+   "11 Nov",
+   "12 Nov",
+   "13 Nov",
+   "16 Nov",
+   "17 Nov",
+   "18 Nov",
+   "19 Nov",
+   "20 Nov",
+   "23 Nov",
+   "24 Nov",
+   "25 Nov",
+   "27 Nov",
+   "30 Nov",
+   "1 Dec",
+   "2 Dec",
+   "3 Dec",
+   "4 Dec",
+   "7 Dec",
+   "8 Dec",
+   "9 Dec",
+   "10 Dec"
+  ],
+  "series": [
+   {
+    "id": "nv",
+    "name": "Nvidia",
+    "color": "var(--c-nv)",
+    "dash": "",
+    "v": [
+     200.13,
+     181.6,
+     186.64,
+     178.67,
+     168.89,
+     173.73,
+     166.19,
+     162.85,
+     156.14,
+     155.46,
+     150.96,
+     145.98,
+     125.53,
+     165.05,
+     155.38,
+     149.3,
+     150.49,
+     152.55,
+     156.67,
+     151.72,
+     150.57,
+     138.81,
+     130.87,
+     129.86,
+     132.82,
+     125.57
+    ]
+   },
+   {
+    "id": "amd",
+    "name": "AMD",
+    "color": "var(--c-amd)",
+    "dash": "",
+    "v": [
+     488.78,
+     404.4,
+     449.04,
+     508.58,
+     515.21,
+     552.9,
+     585.3,
+     534.06,
+     504.28,
+     503.41,
+     530.14,
+     489.19,
+     424.39,
+     453.46,
+     413.27,
+     406.03,
+     424.54,
+     427.78,
+     463.7,
+     457.75,
+     490.43,
+     451.14,
+     428.69,
+     418.96,
+     437.85,
+     407.45
+    ]
+   },
+   {
+    "id": "vt",
+    "name": "Global shares (VT)",
+    "color": "var(--muted)",
+    "dash": "5 4",
+    "v": [
+     157.81,
+     151.38,
+     151.73,
+     155.68,
+     154.94,
+     156.71,
+     155.75,
+     155.3,
+     152.36,
+     150.65,
+     149.93,
+     147.17,
+     142.08,
+     148.21,
+     147.56,
+     147.54,
+     150.18,
+     150.92,
+     152.25,
+     152.45,
+     152.7,
+     150.86,
+     149.58,
+     150.14,
+     150.5,
+     146.0
+    ]
+   }
+  ],
+  "lo": 50,
+  "hi": 125,
+  "aria": "Nvidia, AMD and a global share fund indexed to 100 at the 4 November close, to 10 December. Nvidia ends at 63, level with its low of 20 November, after a jump to 82 on 23 November and falls on 4, 7 and 10 December. AMD ends at 83, level with its lows of 5 and 25 November, after a high of 120 on 12 November. The global fund ends at 93 after a low of 90 on 20 November. The daily briefs could not confirm Nvidia's closes of 20 and 23 November from a second source. The table below lists every value.",
+  "legend_note": "Yahoo closes (tier 3). Cause of the moves not verified."
+ },
+ "scores": [
+  {
+   "id": "f1_1",
+   "result": "correct",
+   "on": "2026-11-18",
+   "note": "Nvidia's results release of 17 Nov 2026 reports revenue of $115.8bn for the quarter that ended 25 Oct 2026 (115,844 in $ millions in the income statement). That is above the $108.0bn outlook.",
+   "source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+  },
+  {
+   "id": "f7_0",
+   "result": "correct",
+   "on": "2026-11-18",
+   "note": "CISA's exploited-flaws list, released 17 Nov 2026, shows CVE-2026-123039 added on 13 Nov 2026. CISA's description names Check Point Firewall and Security Gateway.",
+   "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+  },
+  {
+   "id": "f5_0",
+   "result": "correct",
+   "on": "2026-11-20",
+   "note": "The Federal Register of 19 Nov 2026 carries an interim final rule from the Bureau of Industry and Security, \"Addressing Remote Access to Advanced Semiconductors\" (document 2026-23529), effective 19 Nov 2026. It adds licence requirements for advanced chips sent to overseas data centres that serve companies based in China, Macau or other Country Group D:5 places. The text names the People's Republic of China.",
+   "source": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+  },
+  {
+   "id": "f5_1",
+   "result": "correct",
+   "on": "2026-11-27",
+   "note": "The Official Journal of the EU, L series, carries Regulation (EU) 2026/1744 of 8 July 2026, the \"Digital Omnibus on AI\", published 24 Jul 2026. Title, number and date were read from the top of the EUR-Lex page on 27 Nov 2026. Publication came before the forecast was made on 11 Nov.",
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"
+  },
+  {
+   "id": "f8_1",
+   "result": "correct",
+   "on": "2026-11-27",
+   "note": "IonQ's 8-K filed 5 Nov 2026, item 2.01, says IonQ completed the acquisition of all shares of Elisity, Inc. on 3 Nov 2026, for about 32.2 million IonQ shares at closing. The deal closed before the forecast was made on 11 Nov.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449779/ionq-20261103.htm"
+  },
+  {
+   "id": "f5_4",
+   "result": "correct",
+   "on": "2026-12-04",
+   "note": "Regulation (EU) 2026/1744, published in the Official Journal on 24 Jul 2026, Article 1 point 40, amends Article 113 of the AI Act. Read word for word on EUR-Lex on 4 Dec 2026: Chapter III, Sections 1, 2 and 3 apply from \"2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III\". The date was set before the forecast was made on 11 Nov.",
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"
+  },
+  {
+   "id": "f2_1",
+   "result": "correct",
+   "on": "2026-12-04",
+   "note": "The WSTS autumn 2026 forecast, dated 1 Dec 2026, says the world chip market is \"projected to grow by 127 percent in 2026, reaching USD 1.8 trillion\". That is above $1.5tn. Read on the WSTS website on 4 Dec 2026. The linked PDF has \"draft\" in its file name and was not opened.",
+   "source": "https://wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027"
+  },
+  {
+   "id": "f2_0",
+   "result": "correct",
+   "on": "2026-12-10",
+   "note": "TSMC's November 2026 revenue report, dated 10 Dec 2026, says revenue for November 2026 was approximately NT$561.91 billion, \"an increase of 63.5 percent from November 2025\". That is above 40%. Read on TSMC's news site on 10 Dec 2026 through a page-fetch helper.",
+   "source": "https://pr.tsmc.com/english/news/3361"
+  },
+  {
+   "id": "f3_0",
+   "result": "correct",
+   "on": "2026-12-10",
+   "note": "EIA's Short-Term Energy Outlook released 8 Dec 2026, Table 7a, gives US electricity generation of 4,425bn kWh for 2025 and 4,538bn kWh for 2026. That is growth of about 2.6% (my arithmetic). For the electric power sector alone it is 4,272bn to 4,387bn, about 2.7%. Both are between 2.0% and 3.5%.",
+   "source": "https://www.eia.gov/outlooks/steo/tables/pdf/7atab.pdf"
+  },
+  {
+   "id": "f8_0",
+   "result": "unscored",
+   "on": "2026-12-11",
+   "note": "IBM's Quantum Day was due on 10 Dec 2026. On 11 Dec IBM's newsroom and IBM's quantum blog came back only as copies saved on 26 and 27 Oct 2026, which cannot show a December announcement. Only IBM's own announcement can score this, so a later update tries again."
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "Nvidia Q3 FY27 revenue: the map and the daily briefs",
+   "note": "Nvidia reported $115.8bn on 17 Nov 2026 (its own results release, opened 18 Nov). Its outlook was $108.0bn. The two forecasts differed only if revenue had been exactly $108.0bn. Both came true. The briefs recorded their result on the evening of 18 Nov.",
+   "rows": [
+    {
+     "who": "This map (forecast made 11 Nov)",
+     "statement": "Revenue at or above $108.0bn",
+     "probability": "85%",
+     "result": "Correct: $115.8bn"
+    },
+    {
+     "who": "Daily briefs (prediction P13, made 10 Nov)",
+     "statement": "Revenue above $108.0bn",
+     "probability": "60%",
+     "result": "Came true: $115.8bn. Recorded by the briefs on 18 Nov"
+    }
+   ]
+  }
+ ],
+ "suggestions": []
+}

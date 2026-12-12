@@ -1,0 +1,108 @@
+{
+ "pulled": "3 Nov 2026",
+ "window": "last 12 weeks",
+ "counts": {"posts": 942, "platforms": 5},
+ "summary": "We looked at what people in Neath Port Talbot have been posting about the area over the last few weeks. Margam Country Park comes up more than anywhere else, and its Halloween Scream Time nights got the best reviews of anything we found. Aberavon Beach is the place people are fondest of. The main grumbles are about the state of both town centres and the cost of parking at Margam.",
+ "themes": [
+  {
+   "title": "Scream Time at Margam was the best-reviewed event of the autumn",
+   "towns": ["Margam", "Port Talbot"],
+   "text": "Four different people posted about it within eight days and every one of them recommended it. \"Honestly 10/10\", \"it's my favourite event\", and one who had taken the children two years running called it a tradition.",
+   "links": [
+    {"t": "\"Honestly 10/10\" (TikTok)", "u": "https://www.tiktok.com/@charlyannec/video/7698471118021152003"},
+    {"t": "A spooky trail at a real haunted house (TikTok)", "u": "https://www.tiktok.com/@indigojonesjournalist/video/7697191904374557974"}
+   ]
+  },
+  {
+   "title": "Aberavon Beach is the place people are fondest of",
+   "towns": ["Aberavon", "Port Talbot"],
+   "text": "It won a Seaside Award this year, and it is far and away the most photographed spot in the county borough — sunsets, dog walks and paintings of the prom. One post remembered catching the 151 bus down from Neath in the hot summer of 1976. Parking is £2 for the day.",
+   "links": [
+    {"t": "Aberavon Beach wins 2026 Seaside Award", "u": "https://www.facebook.com/NeathPortTalbotCBC/posts/aberavon-beach-wins-2026-seaside-award-%EF%B8%8F-aberavon-beach-has-been-named-as-one-of/1386354153520941/"},
+    {"t": "Coffee and tea at Memo Cafe (Threads)", "u": "https://www.threads.com/@alwynhockin/post/DdjOgqwCNXt"}
+   ]
+  },
+  {
+   "title": "Pontardawe Arts Centre is the busiest venue in the area",
+   "towns": ["Pontardawe"],
+   "text": "It puts on more than anywhere else nearby — live music, plays, comedy, children's shows and a 74-seat cinema that has just had its first birthday. Half term was full, and Dickens' The Chimes is on this month.",
+   "links": [
+    {"t": "Pontardawe Arts Centre on Facebook", "u": "https://www.facebook.com/PontardaweArtsCentre/"},
+    {"t": "A year of the Pontardawe cinema", "u": "https://www.facebook.com/PontardaweArtsCentre/videos/what-a-difference-a-year-of-cinema-makes-to-celebrate-pontardawe-cinemas-first-b/2167980467488684/"}
+   ]
+  },
+  {
+   "title": "Resolven market is worth the trip, but only on a Saturday",
+   "towns": ["Glynneath", "Neath"],
+   "text": "People travel in for it and have done for years. The one thing everybody says is that it should open on Sundays too — \"I work most Saturdays so never get a chance\". Treat it as a car boot rather than a smart market and you will enjoy it more.",
+   "links": [
+    {"t": "Is this the best car boot in South Wales? (TikTok)", "u": "https://www.tiktok.com/@christopherlevans/video/7677558340578315542"}
+   ]
+  },
+  {
+   "title": "Neath talks about food more than anything else",
+   "towns": ["Neath", "Skewen", "Briton Ferry"],
+   "text": "One question about the best Chinese in Neath brought dozens of recommendations with real names and streets. Chopsticks got the most votes, with Tonna Chinese praised for its salt and pepper chips and Fortune House in Skewen close behind. Breakfast is the other favourite subject.",
+   "links": [
+    {"t": "The best Chinese in Neath, and the answers (TikTok)", "u": "https://www.tiktok.com/@worcesterslife/video/7561393316600892694"},
+    {"t": "Where to try next in Neath for food (Facebook)", "u": "https://www.facebook.com/61581913513878/posts/belted-up-recommendations-where-to-try-next-in-neath-neathporttalbot-fearnysfind/122144045235063783/"}
+   ]
+  },
+  {
+   "title": "Waterfalls and country parks are the reliable free day out",
+   "towns": ["Neath", "Pontardawe", "Glynneath"],
+   "text": "The Gnoll is the answer people give most often when somebody asks what there is to do for nothing. Melincourt, the falls above Pontardawe and the walk up Cwm Du Glen all come up regularly. Wear proper shoes — several posts say the paths get slippery.",
+   "links": [
+    {"t": "Free things to do, including the Gnoll (Facebook)", "u": "https://www.facebook.com/groups/neathtowntalk/posts/27028562913484628/"},
+    {"t": "The falls above Pontardawe (Reddit)", "u": "https://www.reddit.com/r/Wales/comments/o2xyy8/henryd_falls_near_pontardawe_has_an_astonishingly/"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "Margam Country Park & Castle", "town": "Margam", "why": "The most talked-about place in the county borough. 800 acres free to walk; you pay to park and for special events.", "link": "https://www.facebook.com/MargamCountryPark/"},
+  {"name": "Aberavon Beach & Seafront", "town": "Aberavon", "why": "Three miles of sand, a Seaside Award this year, £2 to park all day. Cafes and toilets on the prom.", "link": "https://www.facebook.com/aberavonbeachcommunity/"},
+  {"name": "Pontardawe Arts Centre", "town": "Pontardawe", "why": "Music, plays, comedy, children's shows and a small cinema. The fullest programme in the area.", "link": "https://www.facebook.com/PontardaweArtsCentre/"},
+  {"name": "Gnoll Country Park", "town": "Neath", "why": "The usual answer to \"what can we do that's free?\" — lake, woods and plenty of paths.", "link": "https://www.facebook.com/groups/563855813990883/posts/3026986757677764/"},
+  {"name": "The Arch", "town": "Neath", "why": "Where the gigs are. Ten minutes' walk from Neath station, with the Castle and Bluebell hotels close by.", "link": "https://www.facebook.com/groups/1719701018281009/"},
+  {"name": "Resolven Market", "town": "Glynneath", "why": "Big Saturday car boot and market. Bargains if you are willing to hunt. Saturdays only.", "link": "https://www.tiktok.com/@christopherlevans/video/7677558340578315542"},
+  {"name": "Pentwyn Petting Farm", "town": "Skewen", "why": "A good few hours with children. Had an indoor pumpkin patch over half term.", "link": "https://www.tiktok.com/@jodyleighm/video/7700974960025586966"},
+  {"name": "Cwm Du Glen & The Plantation", "town": "Pontardawe", "why": "A short walk to waterfalls and some surprising redwood trees. Pay and display at the bypass car park.", "link": "https://www.tiktok.com/@fearnstar/video/7671201874699210006"}
+ ],
+ "complaints": [
+  {
+   "title": "Both town centres",
+   "towns": ["Neath", "Port Talbot", "Briton Ferry"],
+   "text": "The most common complaint by far, and it comes from people who live here rather than visitors. \"Neath town centre has taken a nosedive in the last ten years.\" A video of Briton Ferry noted \"not a lot of open shops though\"."
+  },
+  {
+   "title": "Parking at Margam",
+   "towns": ["Margam"],
+   "text": "The one grumble attached to the area's favourite place. Several people said the all-day charge feels steep if you arrive in the afternoon. Entry to the park itself is free except on special event weekends."
+  },
+  {
+   "title": "Drink and antisocial behaviour in Port Talbot",
+   "towns": ["Port Talbot"],
+   "text": "A photograph of the locked alcohol aisle in Morrisons drew a lot of comment. One resident wrote that they will not go into town or along Station Road after lunchtime any more."
+  },
+  {
+   "title": "Who the Plaza will and will not book",
+   "towns": ["Port Talbot"],
+   "text": "The newly refurbished theatre turned down a booking from the comedian Roy 'Chubby' Brown, and the comments ran about four to one against the decision. Worth knowing if the subject comes up."
+  },
+  {
+   "title": "Sand on Aberavon prom, and swimming safety",
+   "towns": ["Aberavon", "Port Talbot"],
+   "text": "The council has reported a lot of blown sand on the seafront after the recent storms. A man died after going into the water during the June heatwave, so take care about swimming."
+  }
+ ],
+ "posts": [
+  {"title": "A night out at The Arch in Neath", "url": "https://www.tiktok.com/@emilywoodfin/video/7672067033713986838", "n": "361k", "unit": "views", "platform": "TikTok", "towns": ["Neath"]},
+  {"title": "Scream Time at Margam Park — \"honestly 10/10\"", "url": "https://www.tiktok.com/@charlyannec/video/7698471118021152003", "n": "109k", "unit": "views", "platform": "TikTok", "towns": ["Margam", "Port Talbot"]},
+  {"title": "Haunted Margam Castle", "url": "https://www.youtube.com/watch?v=a2Lo-GfYeL0", "n": "903k", "unit": "views", "platform": "YouTube", "towns": ["Margam", "Port Talbot"]},
+  {"title": "The Chubby Brown booking turned down by the Plaza", "url": "https://www.tiktok.com/@walesonline/video/7702182700068769057", "n": "215", "unit": "comments", "platform": "TikTok", "towns": ["Port Talbot"]},
+  {"title": "The Richard Burton 10k", "url": "https://www.tiktok.com/@liamevansx/video/7703269213628009750", "n": "12k", "unit": "views", "platform": "TikTok", "towns": ["Port Talbot"]},
+  {"title": "Neath Fair and market this year", "url": "https://www.tiktok.com/@kelsey.mw/video/7683876586310978819", "n": "10k", "unit": "views", "platform": "TikTok", "towns": ["Neath"]},
+  {"title": "Margam Castle, shared well beyond Wales", "url": "https://www.reddit.com/r/castles/comments/1swcgba/margam_castle_neath_port_talbot_wales/", "n": "744", "unit": "upvotes", "platform": "Reddit", "towns": ["Margam"]},
+  {"title": "Discover the heart of Neath Port Talbot", "url": "https://www.youtube.com/watch?v=5DfMOcYnVfE", "n": "253k", "unit": "views", "platform": "YouTube", "towns": []}
+ ]
+}

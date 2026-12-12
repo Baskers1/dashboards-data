@@ -1,0 +1,111 @@
+{
+ "pulled": "7 Dec 2026",
+ "window": "last 8 weeks",
+ "counts": {"posts": 650, "platforms": 6},
+ "summary": "We looked at what people in Leeds have been posting about the city over the last few weeks. The Christmas Market in City Square is the biggest topic: people like the local food on it, but grumble about prices and an AI-art stall. The Myrtle Tavern in Meanwood is the most-shared pub, the Northern Lights trail at Temple Newsam is back, and it has been a busy month for gigs at the arena and the O2 Academy.",
+ "themes": [
+  {
+   "title": "The Christmas Market is the biggest topic, and it splits opinion",
+   "towns": ["City centre"],
+   "text": "It opened in City Square on 19 November with over 60 stalls and two new bars, and was billed as \"more local than ever\" because so many Leeds restaurants have stalls. People like the food; the grumbles are about prices and an AI-art stall.",
+   "links": [
+    {"t": "A look round on opening day (TikTok)", "u": "https://www.tiktok.com/@thehootleeds/video/7709962115355823382"},
+    {"t": "\"More local than ever\" (TikTok)", "u": "https://www.tiktok.com/@the.yorkshireman/video/7709975096852499745"},
+    {"t": "A review with prices (YouTube)", "u": "https://www.youtube.com/watch?v=dXoN9lcwn2M"}
+   ]
+  },
+  {
+   "title": "Festive light trails at Temple Newsam and Harewood",
+   "towns": ["East Leeds", "Outer towns"],
+   "text": "Northern Lights is back at Temple Newsam for its third year: a mile-long trail with a Christmas village at the end. Magic at the Mansion at Harewood House was called one of the best things to do in Leeds this Christmas.",
+   "links": [
+    {"t": "Northern Lights at Temple Newsam (TikTok)", "u": "https://www.tiktok.com/@leedsplussocial/video/7710318350030720259"},
+    {"t": "Magic at the Mansion, Harewood (TikTok, paid post)", "u": "https://www.tiktok.com/@erinrivers_/video/7705486595855617302"}
+   ]
+  },
+  {
+   "title": "A busy gig season",
+   "towns": ["City centre", "Headingley & Kirkstall"],
+   "text": "Fontaines D.C., Jungle and Blossoms at the first direct bank arena, the Sex Pistols with Frank Carter at the O2 Academy, and the Brudenell keeps adding new shows. People are already talking about Leeds Festival 2027.",
+   "links": [
+    {"t": "Fontaines D.C. at the arena (Instagram)", "u": "https://www.instagram.com/reel/DgJLJ12IH9I/"},
+    {"t": "New Brudenell shows (Threads)", "u": "https://www.threads.com/@nath_brudenell/post/DgVGlqcoMJL"}
+   ]
+  },
+  {
+   "title": "Pubs: a Narnia pub in Meanwood and new bars in town",
+   "towns": ["North Leeds", "City centre"],
+   "text": "The Myrtle Tavern in Meanwood has been turned into Narnia, with about 1,000 hours of handmade decorations. Three new bars with live music have opened in the city centre, and a new Irish pub, Galway Girl, opened in November.",
+   "links": [
+    {"t": "The Myrtle Tavern as Narnia (Instagram)", "u": "https://www.instagram.com/reel/Df4hd5aITmc/"},
+    {"t": "A crawl of three new bars (Instagram)", "u": "https://www.instagram.com/reel/Dfui4ZvI7tq/"},
+    {"t": "Pub tips from locals (Reddit)", "u": "https://www.reddit.com/r/Leeds/comments/1xaii2k/pubs_in_leeds/"}
+   ]
+  },
+  {
+   "title": "Kirkgate Market: loved for the building and the cheap food",
+   "towns": ["City centre"],
+   "text": "Videos of the 1904 market hall do well, and locals send people there for good, cheap lunches: West African and Tunisian stalls are among those named.",
+   "links": [
+    {"t": "Kirkgate Market from the air (TikTok)", "u": "https://www.tiktok.com/@droneguyleeds/video/7699497811682987286"},
+    {"t": "Where locals eat (Reddit)", "u": "https://www.reddit.com/r/Leeds/comments/1xtz3pe/what_are_the_locals_favourite_eating_experience/"}
+   ]
+  },
+  {
+   "title": "Christmas theatre",
+   "towns": ["City centre"],
+   "text": "How the Grinch Stole Christmas! at Leeds Playhouse has a row of four- and five-star reviews. Leeds Grand Theatre is getting ready for its 150th birthday in 2028.",
+   "links": [
+    {"t": "The Grinch at Leeds Playhouse (Instagram)", "u": "https://www.instagram.com/reel/DgX6JiFIbH0/"},
+    {"t": "Inside the Grand Theatre (Threads)", "u": "https://www.threads.com/@yorkshire_brew/post/DgaruTUESiu"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "The Myrtle Tavern", "town": "North Leeds", "why": "Called the most Christmassy pub in Leeds. Dressed as Narnia this year, through a giant wardrobe.", "link": "https://www.instagram.com/reel/Df4hd5aITmc/"},
+  {"name": "Kirkgate Market", "town": "City centre", "why": "\"A gem of Leeds.\" Locals' first choice for a cheap, good lunch.", "link": "https://www.reddit.com/r/Leeds/comments/1x298eq/what_it_takes_to_survive_in_kirkgate_market/"},
+  {"name": "Northern Lights, Temple Newsam", "town": "East Leeds", "why": "A mile-long Christmas light trail with a food village at the end. Third year.", "link": "https://www.tiktok.com/@leedsplussocial/video/7710318350030720259"},
+  {"name": "Harewood House", "town": "Outer towns", "why": "Magic at the Mansion: Christmas decorations, workshops and a Christmas market.", "link": "https://www.tiktok.com/@erinrivers_/video/7705486595855617302"},
+  {"name": "Brudenell Social Club", "town": "Headingley & Kirkstall", "why": "The locals' gig venue. \"No attitude, good fun, modestly priced booze.\"", "link": "https://www.reddit.com/r/Leeds/comments/1ycz962/new_years_eve_events/"},
+  {"name": "Meanwood Valley Urban Farm", "town": "North Leeds", "why": "A working farm ten minutes from the city centre. \"What a wholesome thing to do.\"", "link": "https://www.tiktok.com/@erinrivers_/video/7702106342269455638"},
+  {"name": "Cinnammmm", "town": "North Leeds", "why": "A pink café in Chapel Allerton known for its cinnamon buns.", "link": "https://www.tiktok.com/@leeds.life/video/7697550875753024790"},
+  {"name": "Distrikt", "town": "City centre", "why": "The club most often recommended on r/Leeds: \"always a great shout and it's free\".", "link": "https://www.reddit.com/r/Leeds/comments/1xhzglv/best_place_to_go_clubbing/"}
+ ],
+ "complaints": [
+  {
+   "title": "An AI-art stall at the Christmas Market",
+   "towns": ["City centre"],
+   "text": "The most-upvoted r/Leeds post we found this time. \"There's an entire university dedicated to the arts in the city and they still get people selling slop like this.\""
+  },
+  {
+   "title": "Christmas Market prices",
+   "towns": ["City centre"],
+   "text": "The top comment on the market's most-viewed video: \"Gonna have to take out another mortgage to afford all that.\""
+  },
+  {
+   "title": "Late nights on Lower Briggate",
+   "towns": ["City centre"],
+   "text": "The McDonald's on Briggate is known as \"Fight Club\" after midnight. The top r/Leeds tip for a night out is to avoid it between midnight and 2am. Midweek, most places are quiet."
+  },
+  {
+   "title": "Kirkgate Market turning into a food hall",
+   "towns": ["City centre"],
+   "text": "\"Was the best market in Europe. Now its just a glorified food hall\" — the top comment under a popular video of the market."
+  },
+  {
+   "title": "Tired district centres and little green space in town",
+   "towns": ["East Leeds", "North Leeds", "City centre"],
+   "text": "People say Cross Gates \"used to be brilliant back in the day\", and doubt the £230,000 makeover of the Mustard Pot in Chapel Allerton. In the city centre, the most-liked idea is a park where The Core was demolished."
+  }
+ ],
+ "posts": [
+  {"title": "The famous McDonald's on a night out", "url": "https://www.tiktok.com/@padz.music/video/7714826932378176770", "n": "154k", "unit": "views", "platform": "TikTok", "towns": ["City centre"]},
+  {"title": "Christmas Market \"more local than ever\"", "url": "https://www.tiktok.com/@the.yorkshireman/video/7709975096852499745", "n": "129k", "unit": "views", "platform": "TikTok", "towns": ["City centre"]},
+  {"title": "The Myrtle Tavern turned into Narnia", "url": "https://www.instagram.com/reel/Df4hd5aITmc/", "n": "85k", "unit": "views", "platform": "Instagram", "towns": ["North Leeds"]},
+  {"title": "Christmas Market opening day in City Square", "url": "https://www.tiktok.com/@thehootleeds/video/7709962115355823382", "n": "85k", "unit": "views", "platform": "TikTok", "towns": ["City centre"]},
+  {"title": "Northern Lights at Temple Newsam", "url": "https://www.tiktok.com/@leedsplussocial/video/7710318350030720259", "n": "50k", "unit": "views", "platform": "TikTok", "towns": ["East Leeds"]},
+  {"title": "Kirkgate Market from the air", "url": "https://www.tiktok.com/@droneguyleeds/video/7699497811682987286", "n": "39k", "unit": "views", "platform": "TikTok", "towns": ["City centre"]},
+  {"title": "Fontaines D.C. at the first direct bank arena", "url": "https://www.instagram.com/reel/DgJLJ12IH9I/", "n": "24k", "unit": "views", "platform": "Instagram", "towns": ["City centre"]},
+  {"title": "A crawl of three new city-centre bars", "url": "https://www.instagram.com/reel/Dfui4ZvI7tq/", "n": "28k", "unit": "views", "platform": "Instagram", "towns": ["City centre"]}
+ ]
+}

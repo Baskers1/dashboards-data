@@ -1,0 +1,101 @@
+{
+ "pushed_at": "2026-12-12T21:42:11+00:00",
+ "files": {
+  "ammanford.json": {
+   "bytes": 2209279,
+   "sha256": "809399f25ea787534c87398f54bbaf7886347b807bf5e86e954d5f08c3aac3cf",
+   "fetched_at": "2026-12-12T21:31:47.524372+00:00",
+   "mac_mtime": "2026-12-12T21:31:47+00:00"
+  },
+  "east-kent-civic.json": {
+   "bytes": 197698,
+   "sha256": "426f5af829248bbddb2fda26e4f57f06c50d7b877f128fa5680cf8399bf18271",
+   "fetched_at": "2026-12-07T06:47:19Z",
+   "mac_mtime": "2026-12-07T06:47:19+00:00"
+  },
+  "east-kent.json": {
+   "bytes": 787616,
+   "sha256": "bc4ce1530508517e65b2fcdcc2f3a1a15535084e6ebad66d13b09844c6cb2444",
+   "fetched_at": "2026-12-12T21:40:52.395888+00:00",
+   "mac_mtime": "2026-12-12T21:40:52+00:00"
+  },
+  "harrogate-events.json": {
+   "bytes": 95284,
+   "sha256": "218a3c76581a3c893f8f4afe162d049c009139b3ee3fce06a3e7eab59dcfb46e",
+   "fetched_at": null,
+   "mac_mtime": "2026-12-12T06:38:42+00:00"
+  },
+  "harrogate.json": {
+   "bytes": 472445,
+   "sha256": "c5d2214e83e010f649be6f7c5aedbba816df6c2c96aef822621ba3159ea62a8a",
+   "fetched_at": "2026-12-12T18:29:42.997435+00:00",
+   "mac_mtime": "2026-12-12T18:29:43+00:00"
+  },
+  "leeds-events.json": {
+   "bytes": 338171,
+   "sha256": "fc5f0ec60cf7e760eb35477165b541a881b48c547d587de95fa885b2ba3d033d",
+   "fetched_at": null,
+   "mac_mtime": "2026-12-12T06:45:59+00:00"
+  },
+  "leeds.json": {
+   "bytes": 454394,
+   "sha256": "7471d852323e3e253871c7f2a58f70fe3afbca962fa83aa21aff3a05512a81a3",
+   "fetched_at": "2026-12-12T18:27:33.010838+00:00",
+   "mac_mtime": "2026-12-12T18:27:33+00:00"
+  },
+  "neath-port-talbot-civic.json": {
+   "bytes": 112407,
+   "sha256": "7cd58bcf04a7fc37320d915494ef3beb8c00e0326c6c565559ff4fb6922cbaa7",
+   "fetched_at": "2026-12-07T06:44:44Z",
+   "mac_mtime": "2026-12-07T06:44:44+00:00"
+  },
+  "neath-port-talbot-events.json": {
+   "bytes": 173011,
+   "sha256": "c193c0e5f065af004388a7905b00c5647026b4274bc3ba2c6db6c0f9947ab1cb",
+   "fetched_at": null,
+   "mac_mtime": "2026-12-12T07:01:45+00:00"
+  },
+  "neath-port-talbot.json": {
+   "bytes": 610435,
+   "sha256": "149250b98de794754ba8941c70b2760e418dd85de7a7d162e2378857c9eb2500",
+   "fetched_at": "2026-12-12T21:12:35.767138+00:00",
+   "mac_mtime": "2026-12-12T21:12:35+00:00"
+  },
+  "plymouth-civic.json": {
+   "bytes": 93734,
+   "sha256": "e11405226a542f9938c4e6205ba8bfd1fa3a8fdf5ab3dff73f454f4b6ebddafb",
+   "fetched_at": "2026-12-07T06:41:34Z",
+   "mac_mtime": "2026-12-07T06:41:34+00:00"
+  },
+  "plymouth-ivybridge.json": {
+   "bytes": 604044,
+   "sha256": "bf30abcac3faf2b0e94a18a79f223723d22b66288b1cf235afbc78e4ea3fe961",
+   "fetched_at": "2026-12-12T21:42:03.447051+00:00",
+   "mac_mtime": "2026-12-12T21:42:03+00:00"
+  },
+  "tayside-civic.json": {
+   "bytes": 193839,
+   "sha256": "f14ac9ef0f0ee748766771c85d2d81d5ec3afe29342095479a7abb0a95ea3de6",
+   "fetched_at": "2026-12-07T06:51:25Z",
+   "mac_mtime": "2026-12-07T06:51:25+00:00"
+  },
+  "tayside.json": {
+   "bytes": 221070,
+   "sha256": "a6fd151968f4f7490cfe3dfe8be0d88632d2f89d0832b53e18a73dd899f49949",
+   "fetched_at": "2026-12-12T20:45:19.836460+00:00",
+   "mac_mtime": "2026-12-12T20:45:19+00:00"
+  },
+  "west-herts-civic.json": {
+   "bytes": 184744,
+   "sha256": "4646daecf0c79d2142cf0433b2fb04981f9ac46b888dfe2aea882ea221d4bfcb",
+   "fetched_at": "2026-12-07T06:55:23Z",
+   "mac_mtime": "2026-12-07T06:55:23+00:00"
+  },
+  "west-herts.json": {
+   "bytes": 715092,
+   "sha256": "f498ff9c759613e4d7e0d86c27eb52f42a2a80cd17565ce98d13adfe067ed25a",
+   "fetched_at": "2026-12-12T20:46:17.935391+00:00",
+   "mac_mtime": "2026-12-12T20:46:17+00:00"
+  }
+ }
+}
