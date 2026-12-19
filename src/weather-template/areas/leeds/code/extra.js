@@ -1,0 +1,7 @@
+var METW={{BLOCK:METW}};
+function moLink(u){return /^https:\/\/www\.metoffice\.gov\.uk\//.test(String(u||""))?String(u):"https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings"}
+function renderMetw(){var el=$("metw");if(!el)return;var M=METW||{},it=M.items||[],old=M.asofMs&&Date.now()-M.asofMs>108e5;
+ if(!M.asofMs){el.innerHTML='<p class="small">Met Office warnings have not been fetched for this copy of the page. See <a href="https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings" target="_blank" rel="noopener">Met Office weather warnings</a>.</p>';return}
+ el.innerHTML=(it.length?'<ul class="wq" style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px">'+it.map(function(x){return '<li><span><b><a href="'+he(moLink(x.l))+'" target="_blank" rel="noopener">'+he(x.t)+'</a></b>'+(x.d?'<br><span class="small">'+he(x.d)+'</span>':'')+'</span></li>'}).join("")+'</ul>':'<b>No Met Office weather warnings are in force for Yorkshire &amp; Humber</b>')+
+ '<p class="small" style="margin:6px 0 0">Source: Met Office, Yorkshire &amp; Humber warnings feed, checked '+fmMs(M.asofMs)+(old?' <b>and now out of date, so check the Met Office</b>':'')+'. &copy; Crown copyright. <a href="https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings" target="_blank" rel="noopener">All Met Office warnings</a>.</p>'}
+var setTab_lh=setTab;setTab=function(){setTab_lh.apply(this,arguments);try{renderMetw()}catch(e){}};

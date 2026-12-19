@@ -1,0 +1,85 @@
+{
+ "pulled": "8 Dec 2026",
+ "window": "last 14 days",
+ "counts": {"posts": 89, "platforms": 5},
+ "summary": "We looked at what people posted about Harrogate, Knaresborough, Ripon, Pateley Bridge and Nidderdale in the last two weeks. Christmas is almost everything: markets in every town, festive afternoon teas and carols. A new Japanese-Brazilian steakhouse opened in Harrogate. Walkers enjoyed Pateley Bridge and the paths around Ripon. The few grumbles were about roadworks and a newspaper article about Harrogate.",
+ "themes": [
+  {
+   "title": "Christmas markets in every town",
+   "towns": ["Harrogate", "Knaresborough", "Ripon", "Pateley Bridge"],
+   "text": "About a dozen posts cover the markets. Knaresborough's market ran on Sunday 6 December from 10am to 4.30pm with fireworks at the end, and stallholders said they almost sold out. Harrogate's market runs over three weekends from 5 and 6 December. Pateley Bridge held its Christmas festival on the same weekend.",
+   "links": [
+    {"t": "Knaresborough Christmas Market, 6 December (Instagram)", "u": "https://www.instagram.com/reel/DglIlpcBUjv/"},
+    {"t": "Ripon Christmas Market and Cathedral (YouTube)", "u": "https://www.youtube.com/watch?v=jut_pH8FH2g"}
+   ]
+  },
+  {
+   "title": "Festive afternoon teas in Harrogate",
+   "towns": ["Harrogate"],
+   "text": "Five posts are about Christmas afternoon tea and festive days out, led by Mama Doreen's Emporium. The most-watched post of the fortnight, with 46,509 views, is about its Winter Wonderland afternoon tea.",
+   "links": [
+    {"t": "Christmas afternoon tea at Mama Doreen's (TikTok)", "u": "https://www.tiktok.com/@the.yorkshireman/video/7712179697953656103"},
+    {"t": "Your table is waiting (Instagram)", "u": "https://www.instagram.com/reel/Dgfsu1lOgpR/"}
+   ]
+  },
+  {
+   "title": "New places and Christmas experiences",
+   "towns": ["Harrogate"],
+   "text": "NIPO, a Japanese-Brazilian steakhouse, opened on Parliament Street on 3 December. Two new Santa's grotto experiences also opened in and near Harrogate. Some of these posts are paid adverts.",
+   "links": [
+    {"t": "NIPO opens on Parliament Street (TikTok)", "u": "https://www.tiktok.com/@chelseainharrogate/video/7715039330447723798"},
+    {"t": "A new festive experience in Harrogate (Instagram)", "u": "https://www.instagram.com/reel/DgetO96CnPG/"}
+   ]
+  },
+  {
+   "title": "Carols and Christmas music",
+   "towns": ["Harrogate", "Ripon"],
+   "text": "BBC Radio 3's Carols Across the Country featured the Harrogate Brass Band in the cellarium of Fountains Abbey, and a Ripon folk song once sung by children in the streets at Christmas. Ripon Cathedral posted its Advent carol service.",
+   "links": [
+    {"t": "Harrogate Brass Band at Fountains Abbey (Instagram)", "u": "https://www.instagram.com/reel/DgmxjiQKD6h/"},
+    {"t": "Early Pearly, a Ripon Christmas song (Instagram)", "u": "https://www.instagram.com/reel/DgnJPK6qVBr/"}
+   ]
+  },
+  {
+   "title": "Ripon Tinsel Tractor Run",
+   "towns": ["Ripon"],
+   "text": "Two posts show the annual Tinsel Tractor Run, with tractors covered in lights driving through Ripon's streets.",
+   "links": [
+    {"t": "Ripon Tinsel Tractor Run (Instagram)", "u": "https://www.instagram.com/reel/Dgm1fxdgkd5/"}
+   ]
+  },
+  {
+   "title": "Winter walks",
+   "towns": ["Pateley Bridge", "Nidderdale", "Ripon"],
+   "text": "Nine posts are walks: Yorke's Folly and other routes around Pateley Bridge, and a 10-mile loop from Ripon Cathedral to Studley Royal.",
+   "links": [
+    {"t": "Ripon to Studley Royal walk (TikTok)", "u": "https://www.tiktok.com/@paulbealwalks/video/7713249654284029206"},
+    {"t": "Yorke's Folly near Pateley Bridge (TikTok)", "u": "https://www.tiktok.com/@yorkshireactive/video/7716305528841932054"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "Mama Doreen's Emporium", "town": "Harrogate", "why": "Its Christmas afternoon tea is the most-watched subject this fortnight: 46,509 views on one post, plus several more.", "link": "https://www.tiktok.com/@the.yorkshireman/video/7712179697953656103"},
+  {"name": "Upside Down Design", "town": "Harrogate", "why": "Called the cutest Christmas shop in Harrogate: 18,166 views.", "link": "https://www.tiktok.com/@maddybaxx/photo/7716168298655780118"},
+  {"name": "NIPO", "town": "Harrogate", "why": "New Japanese-Brazilian steakhouse on Parliament Street, opened 3 December: 16,470 views (a paid post).", "link": "https://www.tiktok.com/@chelseainharrogate/video/7715039330447723798"},
+  {"name": "Ripon Cathedral and Christmas market", "town": "Ripon", "why": "A market and cathedral visit drew 9,937 views; the cathedral also posted its Advent services.", "link": "https://www.youtube.com/watch?v=jut_pH8FH2g"},
+  {"name": "Shaun Rankin's soup kitchen", "town": "Harrogate", "why": "Sold soup at Harrogate Christmas Market to raise money for Harrogate Homeless Project: 1,839 views.", "link": "https://www.instagram.com/reel/Dgmrc4xoM2y/"},
+  {"name": "Knaresborough Christmas Market", "town": "Knaresborough", "why": "Busy market weekend; one stallholder said they almost sold out on both days.", "link": "https://www.instagram.com/reel/DgndlVioXbH/"},
+  {"name": "RHS Harlow Carr, Glow", "town": "Harrogate", "why": "The gardens lit up after dark; visitors were surprised by how good it was: 2,057 views.", "link": "https://www.tiktok.com/@littlevikingsyorkforkids/video/7713197574328536353"}
+ ],
+ "complaints": [
+  {"title": "Roadworks on Wetherby Road", "towns": ["Harrogate"], "text": "On a big shopping day, one post said it was \"impossible to get anywhere\" on the Wetherby Road side of town because of roadworks."},
+  {"title": "A newspaper called Harrogate dull", "towns": ["Harrogate"], "text": "Locals pushed back at a Daily Mail article that called the town snooty and socially dull."},
+  {"title": "Few places open early", "towns": ["Harrogate"], "text": "A local guide noted that many independents keep limited opening hours, and listed cafés that open from 7am."}
+ ],
+ "posts": [
+  {"title": "Christmas afternoon tea at Mama Doreen's", "url": "https://www.tiktok.com/@the.yorkshireman/video/7712179697953656103", "n": "47k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "Living with a Harrogate postcode", "url": "https://www.tiktok.com/@_lovefromjess_/video/7715467463210650913", "n": "23k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "The cutest Christmas shop in Harrogate", "url": "https://www.tiktok.com/@maddybaxx/photo/7716168298655780118", "n": "18k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "NIPO opens on Parliament Street", "url": "https://www.tiktok.com/@chelseainharrogate/video/7715039330447723798", "n": "16k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "A Christmas day out in Harrogate", "url": "https://www.instagram.com/reel/DgYMo6bx0j2/", "n": "12k", "unit": "views", "platform": "Instagram", "towns": ["Harrogate"]},
+  {"title": "Ripon Christmas Market and Cathedral", "url": "https://www.youtube.com/watch?v=jut_pH8FH2g", "n": "9.9k", "unit": "views", "platform": "YouTube", "towns": ["Ripon"]},
+  {"title": "Early openers in Harrogate", "url": "https://www.instagram.com/reel/DghF8Y0qLRn/", "n": "6.8k", "unit": "views", "platform": "Instagram", "towns": ["Harrogate"]},
+  {"title": "Fountains Abbey carols with Harrogate Brass Band", "url": "https://www.instagram.com/reel/DgmxjiQKD6h/", "n": "994", "unit": "views", "platform": "Instagram", "towns": ["Harrogate", "Ripon"]}
+ ]
+}

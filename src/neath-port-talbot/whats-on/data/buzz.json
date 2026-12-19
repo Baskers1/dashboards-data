@@ -1,0 +1,94 @@
+{
+ "pulled": "15 Dec 2026",
+ "window": "last 14 days",
+ "counts": {"posts": 1196, "platforms": 3},
+ "summary": "Christmas filled the fortnight in Neath Port Talbot. People shared street lights, parades and a tractor run in Neath, and talked a lot about festive food and new places to eat, from Saint Hugo Bakery in Neath to the new kitchen at the Rock and Fountain in Skewen. Shopping local was a big theme, helped by cheaper parking. Pubs in Neath reported packed Saturday nights.",
+ "themes": [
+  {
+   "title": "Christmas lights, parades and a tractor run",
+   "towns": ["Neath", "Port Talbot", "Briton Ferry"],
+   "text": "Seven posts showed off the lights and parades. A video of the lights on Burnside Street in Neath was watched about 58,000 times, and Vivian Park Drive in Port Talbot drew crowds too. Decorated tractors from Neath Young Farmers drove through Neath, and the Briton Ferry Christmas parade was widely shared.",
+   "links": [
+    {"t": "The Burnside Street lights in Neath (TikTok)", "u": "https://www.tiktok.com/@christopherlevans/video/7715883102991617302"},
+    {"t": "The Christmas tractor run (Facebook)", "u": "https://www.facebook.com/reel/4639947983000978/"}
+   ]
+  },
+  {
+   "title": "New places to eat and drink",
+   "towns": ["Neath", "Skewen", "Port Talbot"],
+   "text": "Saint Hugo Bakery posted its launch day in Neath on 2 December, and its two videos were watched nearly 58,000 times. The Rock and Fountain in Skewen now serves food from Friday to Sunday, and Bradley's Coffee has opened in Port Talbot. The Bagle Brook in Baglan is coming back, but no opening date has been given.",
+   "links": [
+    {"t": "Launch day at Saint Hugo Bakery (Facebook)", "u": "https://www.facebook.com/reel/1825420708728545/"},
+    {"t": "Food at the Rock and Fountain (TikTok)", "u": "https://www.tiktok.com/@where_the_wind_takes_me/video/7718145406680583446"}
+   ]
+  },
+  {
+   "title": "Christmas menus everywhere",
+   "towns": ["Neath", "Port Talbot"],
+   "text": "At least eight posts were about festive food. A review of the turkey, stuffing and cranberry sandwich at We Are Butty in Neath was watched 21,000 times. Booths by the Bridge has festive baguettes, including a new brie, bacon and cranberry one, and several pubs are taking bookings for Christmas dinners and brunches.",
+   "links": [
+    {"t": "Christmas sandwich at We Are Butty (Facebook)", "u": "https://www.facebook.com/reel/1513870593997634/"},
+    {"t": "Festive baguettes at Booths by the Bridge (Facebook)", "u": "https://www.facebook.com/reel/1854588209028820/"}
+   ]
+  },
+  {
+   "title": "Shop local, with cheaper parking",
+   "towns": ["Neath", "Port Talbot", "Pontardawe"],
+   "text": "Neath General Market's Christmas video was watched more than 30,000 times. The council offered £2 all-day parking for Small Business Saturday on 5 December. It says council-managed town centre car parks will be free from Sunday 20 to Thursday 24 December.",
+   "links": [
+    {"t": "Christmas at Neath General Market (Facebook)", "u": "https://www.facebook.com/reel/1679599753668030/"},
+    {"t": "Free Christmas parking (Facebook)", "u": "https://www.facebook.com/NeathPortTalbotCBC/posts/pfbid025DXz9sJHgTbsdDyXgXSfWyUjxzxzbLuH4TUtAHSQ5Hc3pSpjMsfpzfSLc5CwDA6kl"}
+   ]
+  },
+  {
+   "title": "Busy nights out in Neath",
+   "towns": ["Neath"],
+   "text": "The Castell-Nedd Arms says it had queues at the door and reached capacity several times on a Saturday night. The Arch has DJ Cammy and DJ Rankin on Friday 18 December, from 9pm to 3am. Mulligans says groups of more than five will be let in at the door staff's discretion.",
+   "links": [
+    {"t": "DJ Cammy and DJ Rankin at The Arch (Facebook)", "u": "https://www.facebook.com/reel/1625300432135906/"},
+    {"t": "A full Saturday at the Castell-Nedd Arms (Facebook)", "u": "https://www.facebook.com/reel/1889950455760935/"}
+   ]
+  },
+  {
+   "title": "Days out with the children",
+   "towns": ["Margam", "Aberavon"],
+   "text": "Families shared visits to the Luminate light trail at Margam Park and Santa's grotto at Aberafan Shopping Centre. Santa has also been visiting libraries across the county borough as part of the council's Festive Fun Trail.",
+   "links": [
+    {"t": "A visit to Luminate at Margam Park (TikTok)", "u": "https://www.tiktok.com/@laura_mumdiaries1/video/7716484247208398102"},
+    {"t": "Santa at your local library (Facebook)", "u": "https://www.facebook.com/NeathPortTalbotCBC/posts/pfbid0ifB4uZ4oWRg88KGriqZnhuCkEnkpmiAnqSDTBwEpwW1oaGhbGQv9dkEuWfoF2kjNl"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "Saint Hugo Bakery", "town": "Neath", "why": "Newly opened in Neath. Two videos were watched nearly 58,000 times, with more than 300 likes each.", "link": "https://www.facebook.com/reel/29336764189321669/"},
+  {"name": "Zafran Express", "town": "Neath", "why": "A review of its £30 'Slay the Dragon' box was watched about 35,000 times and liked more than 1,000 times.", "link": "https://www.tiktok.com/@mozamozaofficial/video/7717854792101530902"},
+  {"name": "Neath General Market", "town": "Neath", "why": "Its Christmas video was watched about 31,000 times and liked 561 times. Traders are asking people to shop local.", "link": "https://www.facebook.com/reel/1679599753668030/"},
+  {"name": "We Are Butty", "town": "Neath", "why": "The Christmas sandwich review was watched 21,000 times. The reviewer praised the reasonable prices and friendly service.", "link": "https://www.facebook.com/reel/1513870593997634/"},
+  {"name": "The Rock and Fountain", "town": "Skewen", "why": "Its new kitchen opens Friday to Sunday. One reviewer called it \"the new foodie spot\". Two posts were watched about 19,500 times between them.", "link": "https://www.facebook.com/reel/2199315177339292/"},
+  {"name": "Booths by the Bridge", "town": "Neath", "why": "Festive baguettes watched 17,000 times, and it now takes group bookings for festive get-togethers.", "link": "https://www.facebook.com/reel/1854588209028820/"},
+  {"name": "Castell-Nedd Arms", "town": "Neath", "why": "Karaoke and live music on Saturday nights. It says it hit capacity several times on a recent Saturday night.", "link": "https://www.tiktok.com/@castellneddarms/video/7718757304195206422"},
+  {"name": "Bradley's Coffee", "town": "Port Talbot", "why": "A new branch in Port Talbot. One video, watched 3,500 times, praised the friendly team.", "link": "https://www.tiktok.com/@scottjamesdale/video/7715009904204877078"}
+ ],
+ "complaints": [
+  {
+   "title": "139 new homes in Skewen approved despite objections",
+   "towns": ["Skewen"],
+   "text": "Councillors approved outline plans on 1 December for up to 139 homes north of Crymlyn Parc. There had been 217 objections."
+  },
+  {
+   "title": "Pop-In Café closed for repairs",
+   "towns": [],
+   "text": "The café is closed until Tuesday 5 January because of problems with a leaking roof."
+  }
+ ],
+ "posts": [
+  {"title": "The Christmas lights on Burnside Street, Neath", "url": "https://www.tiktok.com/@christopherlevans/video/7715883102991617302", "n": "58k", "unit": "views", "platform": "TikTok", "towns": ["Neath"]},
+  {"title": "The £30 'Slay the Dragon' box at Zafran Express", "url": "https://www.tiktok.com/@mozamozaofficial/video/7717854792101530902", "n": "35k", "unit": "views", "platform": "TikTok", "towns": ["Neath"]},
+  {"title": "Launch day at Saint Hugo Bakery", "url": "https://www.facebook.com/reel/1825420708728545/", "n": "34k", "unit": "views", "platform": "Facebook", "towns": ["Neath"]},
+  {"title": "Christmas at Neath General Market", "url": "https://www.facebook.com/reel/1679599753668030/", "n": "31k", "unit": "views", "platform": "Facebook", "towns": ["Neath"]},
+  {"title": "The Briton Ferry Christmas parade", "url": "https://www.facebook.com/reel/2405266023544984/", "n": "22k", "unit": "views", "platform": "Facebook", "towns": ["Briton Ferry"]},
+  {"title": "A Christmas ride past Aberavon Beach", "url": "https://www.facebook.com/reel/1226967366338702/", "n": "22k", "unit": "views", "platform": "Facebook", "towns": ["Aberavon"]},
+  {"title": "Christmas sandwich at We Are Butty", "url": "https://www.facebook.com/reel/1513870593997634/", "n": "21k", "unit": "views", "platform": "Facebook", "towns": ["Neath"]},
+  {"title": "Aberdulais Falls, just outside Neath", "url": "https://www.facebook.com/reel/1479750237608045/", "n": "17k", "unit": "views", "platform": "Facebook", "towns": ["Neath"]}
+ ]
+}

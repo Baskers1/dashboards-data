@@ -1,0 +1,6 @@
+{
+ "max_age_hours": 6,
+ "mode": "page_script",
+ "weather_module": "leeds-harrogate/weather/refresh_harrogate.py",
+ "seed": "fixtures/harrogate-2026-12-03T2253.json"
+}

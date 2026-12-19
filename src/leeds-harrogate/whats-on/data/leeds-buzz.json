@@ -1,0 +1,260 @@
+{
+ "pulled": "15 Dec 2026",
+ "window": "last 14 days",
+ "counts": {
+  "posts": 396,
+  "platforms": 4
+ },
+ "summary": "We looked at what people in Leeds posted about the city over the last two weeks. The Christmas Market in City Square is still a big topic, with new food stalls. Nights out in town, a new Irish pub and a busy run of gigs at the Brudenell, the O2 Academy and the arena come next. People are also waiting for the Leeds Festival 2027 line-up, and sharing new places to eat.",
+ "themes": [
+  {
+   "title": "The Christmas Market in City Square",
+   "towns": [
+    "City centre"
+   ],
+   "text": "New chai fries from doh'hut and Dishoom were the most-watched market video, at about 106k views. The council says the markets in City Square are open until 23 December, and Ice Cube until 31 December. One r/Leeds thread asking whether the market is worth a visit drew 63 comments.",
+   "links": [
+    {
+     "t": "Chai fries at the market (TikTok)",
+     "u": "https://www.tiktok.com/@leedsplussocial/video/7715503580979170583"
+    },
+    {
+     "t": "Leeds Council on the markets (TikTok)",
+     "u": "https://www.tiktok.com/@leedscouncil/video/7717655695771897121"
+    }
+   ]
+  },
+  {
+   "title": "Nights out in town",
+   "towns": [
+    "City centre"
+   ],
+   "text": "Club and bar videos had the most views of anything this fortnight. The new Irish pub Galway Girl posted several videos, one with about 101k views. The Backroom is selling New Year's Eve tickets, and Wax bar is marking 15 years in a new home.",
+   "links": [
+    {
+     "t": "Galway Girl Irish pub (TikTok)",
+     "u": "https://www.tiktok.com/@galway.girl.leeds/video/7716597186137558294"
+    },
+    {
+     "t": "Wax bar at 15 (Instagram)",
+     "u": "https://www.instagram.com/reel/Dg5GnL7J_ap/"
+    }
+   ]
+  },
+  {
+   "title": "A busy fortnight for gigs",
+   "towns": [
+    "Headingley & Kirkstall",
+    "City centre"
+   ],
+   "text": "Bleech 9:3 at the Brudenell drew at least six posts. The Pogues and a Shed Seven double bill played the O2 Academy, and Pete Tong's Ibiza Classics, Bryson Tiller and UB40 played the first direct bank arena. The Black Charade play the O2 Academy on 18 December.",
+   "links": [
+    {
+     "t": "Bleech 9:3 at the Brudenell (Instagram)",
+     "u": "https://www.instagram.com/reel/Dgz6Kxdt0ju/"
+    },
+    {
+     "t": "The Pogues at the O2 Academy (TikTok)",
+     "u": "https://www.tiktok.com/@o2academyleeds/video/7714667063675030806"
+    }
+   ]
+  },
+  {
+   "title": "Waiting for the Leeds Festival 2027 line-up",
+   "towns": [
+    "Outer towns"
+   ],
+   "text": "At least six posts are about the 2027 line-up, which has not been announced yet. One account expects it in mid-December. The Mint Festival line-up is out.",
+   "links": [
+    {
+     "t": "Release that line-up (TikTok)",
+     "u": "https://www.tiktok.com/@crowdnotes/video/7716988736847858947"
+    }
+   ]
+  },
+  {
+   "title": "Christmas and winter theatre",
+   "towns": [
+    "City centre"
+   ],
+   "text": "People are still posting about The Grinch at Leeds Playhouse. Northern Ballet's Cinderella is at Leeds Grand Theatre. Everybody's Talking About Jamie opens at the Grand Theatre, 15 to 23 January.",
+   "links": [
+    {
+     "t": "Jamie at the Grand Theatre (TikTok)",
+     "u": "https://www.tiktok.com/@welcometoleeds/video/7718831963938753814"
+    },
+    {
+     "t": "Cinderella, Northern Ballet (Instagram)",
+     "u": "https://www.instagram.com/reel/Dgsfw1rBbdt/"
+    }
+   ]
+  },
+  {
+   "title": "New and cheap places to eat",
+   "towns": [
+    "City centre",
+    "North Leeds",
+    "Headingley & Kirkstall"
+   ],
+   "text": "Food creators shared new spots: Urban burgers in the city centre, El Bareto tapas in Chapel Allerton and Only Bread bakery in Headingley. In Kirkgate Market, a sandwich shop selling fresh sandwiches for under £3 had about 24k views. Rico is back at Trinity Kitchen until 17 January.",
+   "links": [
+    {
+     "t": "Sandwiches under £3, Kirkgate Market (TikTok)",
+     "u": "https://www.tiktok.com/@naffsgaff/video/7717324228969630999"
+    },
+    {
+     "t": "El Bareto, Chapel Allerton (TikTok)",
+     "u": "https://www.tiktok.com/@el.bareto.leeds/video/7718455319998975235"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Galway Girl",
+   "town": "City centre",
+   "why": "A new Irish pub selling pints and pies. Its opening video had about 101k views.",
+   "link": "https://www.tiktok.com/@galway.girl.leeds/video/7716597186137558294"
+  },
+  {
+   "name": "Crown Vault",
+   "town": "West Leeds",
+   "why": "A large new Pokémon card shop in Armley, with some rare cards. About 157k views.",
+   "link": "https://www.tiktok.com/@leedsplussocial/video/7717277871374454019"
+  },
+  {
+   "name": "Kirkgate Market",
+   "town": "City centre",
+   "why": "Named for cheap lunches: a sandwich shop under £3 (about 24k views) and a gyoza stall (about 13k views).",
+   "link": "https://www.tiktok.com/@the.tight.englishman/video/7716979504505228566"
+  },
+  {
+   "name": "Brudenell Social Club",
+   "town": "Headingley & Kirkstall",
+   "why": "Bleech 9:3 and a sold-out hometown gig by The North. One post just says \"Brudenell I <3 u\".",
+   "link": "https://www.tiktok.com/@leedsgigs/video/7715793261302009110"
+  },
+  {
+   "name": "Harewood House",
+   "town": "Outer towns",
+   "why": "Shared as a filming location for Pride and Prejudice, and for its Christmas rooms. About 43k views.",
+   "link": "https://www.tiktok.com/@frankiebradbourne/video/7717661833166982422"
+  },
+  {
+   "name": "Northern Lights, Temple Newsam",
+   "town": "East Leeds",
+   "why": "A Christmas light trail through the woods, running until 31 December. \"Truly is a magical evening.\"",
+   "link": "https://www.tiktok.com/@jesskesteven/video/7717214800874458401"
+  },
+  {
+   "name": "Only Bread",
+   "town": "Headingley & Kirkstall",
+   "why": "A bakery near the stadium, called \"bit of a hidden gem\". About 17k views.",
+   "link": "https://www.tiktok.com/@erinrivers_/video/7718093048223124775"
+  },
+  {
+   "name": "The Christmas House, Trinity Leeds",
+   "town": "City centre",
+   "why": "New this year for festive food and drink, with live music on Fridays and Saturdays until 31 December. A paid post.",
+   "link": "https://www.tiktok.com/@erinrivers_/video/7718369700241083681"
+  }
+ ],
+ "complaints": [
+  {
+   "title": "Is the Christmas Market worth it?",
+   "towns": [
+    "City centre"
+   ],
+   "text": "One r/Leeds user remembered a past visit as \"rather poor\" and asked if it is better this year. The thread drew 63 comments."
+  },
+  {
+   "title": "A slow festival line-up",
+   "towns": [
+    "Outer towns"
+   ],
+   "text": "Fans say the Leeds Festival line-up is late this year, and ask why it is taking so long."
+  }
+ ],
+ "posts": [
+  {
+   "title": "The famous McDonald's on a night out",
+   "url": "https://www.tiktok.com/@padz.music/video/7714826932378176770",
+   "n": "160k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "A big new Pokémon shop in Armley",
+   "url": "https://www.tiktok.com/@leedsplussocial/video/7717277871374454019",
+   "n": "157k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "West Leeds"
+   ]
+  },
+  {
+   "title": "Chai fries at the Christmas Market",
+   "url": "https://www.tiktok.com/@leedsplussocial/video/7715503580979170583",
+   "n": "106k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "Galway Girl Irish pub",
+   "url": "https://www.tiktok.com/@galway.girl.leeds/video/7716597186137558294",
+   "n": "101k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "Cycling now banned on some shopping streets",
+   "url": "https://www.tiktok.com/@leedsplussocial/video/7719078705183640854",
+   "n": "59k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "Waiting for the festival line-up",
+   "url": "https://www.tiktok.com/@crowdnotes/video/7716988736847858947",
+   "n": "56k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "Outer towns"
+   ]
+  },
+  {
+   "title": "Plans for a new Eastgate Quarter",
+   "url": "https://www.tiktok.com/@leedsplussocial/video/7718367652741270787",
+   "n": "46k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "Harewood House, a Pride and Prejudice location",
+   "url": "https://www.tiktok.com/@frankiebradbourne/video/7717661833166982422",
+   "n": "43k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "Outer towns"
+   ]
+  }
+ ]
+}

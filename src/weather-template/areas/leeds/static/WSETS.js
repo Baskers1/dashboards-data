@@ -1,0 +1,1 @@
+{"cc": ["canal", "meanwood", "kirkforge", "roundhay", "templenewsam", "rothwell", "horsforth", "goldenacre"], "hd": ["meanwood", "goldenacre", "eccup", "kirkforge", "horsforth", "chevin", "roundhay", "canal"], "rh": ["roundhay", "templenewsam", "eccup", "harewood", "goldenacre", "meanwood"], "ks": ["kirkforge", "canal", "horsforth", "meanwood", "chevin", "goldenacre"]}
