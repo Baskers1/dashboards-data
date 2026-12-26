@@ -1,0 +1,86 @@
+{
+ "pulled": "21 Dec 2026",
+ "window": "last 14 days",
+ "counts": {"posts": 106, "platforms": 5},
+ "summary": "We looked at what people posted about Harrogate, Knaresborough, Ripon, Pateley Bridge and Nidderdale in the last two weeks. The biggest talking point was Polar Kingdom, a Christmas attraction at the Great Yorkshire Showground, which many families said was poor value. Otherwise people shared Christmas markets, the Harrogate Theatre pantomime, light trails after dark and festive visits to Bettys and Weetons. Mother Shipton's Cave in Knaresborough also drew a very large audience.",
+ "themes": [
+  {
+   "title": "Polar Kingdom at the Great Yorkshire Showground",
+   "towns": ["Harrogate"],
+   "text": "About eleven posts discuss this new Christmas attraction, including a national news video watched about 2.5 million times. Most visitors were disappointed, though one family said they had a lovely, quiet day.",
+   "links": [
+    {"t": "Families call Polar Kingdom a rip-off (TikTok)", "u": "https://www.tiktok.com/@dailymailuk/video/7719864946594467094"},
+    {"t": "An honest review of Polar Kingdom (TikTok)", "u": "https://www.tiktok.com/@thetinycaravanner/video/7718312897725631777"}
+   ]
+  },
+  {
+   "title": "Christmas in Harrogate town centre",
+   "towns": ["Harrogate"],
+   "text": "About eight posts show the town at Christmas: the market, fairground rides, curling and good food. One post says eight ice sculptures stood around the town centre on the Saturday before 14 December, put on by Harrogate BID. Some of these posts are paid adverts.",
+   "links": [
+    {"t": "Christmas in Harrogate (TikTok)", "u": "https://www.tiktok.com/@yourharrogate/video/7719185898868313366"},
+    {"t": "Exploring Harrogate this Christmas (TikTok)", "u": "https://www.tiktok.com/@erinrivers_/video/7717723328768789799"}
+   ]
+  },
+  {
+   "title": "Knaresborough at Christmas",
+   "towns": ["Knaresborough"],
+   "text": "About fifteen posts show Knaresborough: its Christmas market, river walks and the view of the viaduct. The Christmas Tree Festival at St John's Church, with more than 50 decorated trees, ran from 5 to 20 December and was warmly praised.",
+   "links": [
+    {"t": "Alternatives to a light trail (Instagram)", "u": "https://www.instagram.com/reel/Dg4m-w9Ie6P/"},
+    {"t": "Tree festival at St John's Church (TikTok)", "u": "https://www.tiktok.com/@adam.is.about/video/7719128862960946471"}
+   ]
+  },
+  {
+   "title": "Sleeping Beauty pantomime",
+   "towns": ["Harrogate"],
+   "text": "Five posts from Harrogate Theatre and a local news account cover this year's pantomime, Sleeping Beauty. One post says it runs until 17 January.",
+   "links": [
+    {"t": "Meet the Sleeping Beauty cast (TikTok)", "u": "https://www.tiktok.com/@yourharrogate/video/7719530943089822998"},
+    {"t": "Sleeping Beauty is a hit (TikTok)", "u": "https://www.tiktok.com/@harrogatetheatre/video/7716953088380292374"}
+   ]
+  },
+  {
+   "title": "Lights after dark",
+   "towns": ["Harrogate", "Pateley Bridge", "Ripon"],
+   "text": "Glow at RHS Harlow Carr is back for its tenth year, and a post says it runs until 30 December. Glow Wild at How Stean Gorge near Pateley Bridge was also enjoyed. Short films show Kirkgate Park in Ripon lit up at night.",
+   "links": [
+    {"t": "Glow at RHS Harlow Carr (TikTok)", "u": "https://www.tiktok.com/@allthingshistorical/video/7718466872437427478"},
+    {"t": "Glow Wild at How Stean Gorge (TikTok)", "u": "https://www.tiktok.com/@yorkshiregirlsolohiker/video/7721418584852892950"}
+   ]
+  },
+  {
+   "title": "Festive food and treats",
+   "towns": ["Harrogate", "Pateley Bridge"],
+   "text": "About eight posts are about Bettys tea rooms, the Christmas displays at Weetons food hall, and hotels offering winter breaks. The Pancake House in Pateley Bridge says it is closed from 24 to 26 December and from 31 December to 1 January.",
+   "links": [
+    {"t": "Bettys all to yourself (Instagram)", "u": "https://www.instagram.com/reel/DhCzsQaNoJQ/"},
+    {"t": "Christmas at Weetons (TikTok)", "u": "https://www.tiktok.com/@erinrivers_/video/7720732169965948193"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "Mother Shipton's Cave", "town": "Knaresborough", "why": "A film about the legend of Mother Shipton was the most-watched local post apart from the Polar Kingdom news: 413,306 views.", "link": "https://www.tiktok.com/@out.about.family/video/7716923615194746134"},
+  {"name": "Weetons", "town": "Harrogate", "why": "Called a favourite garden centre that puts you in the festive mood, and good for presents: 28,525 views.", "link": "https://www.tiktok.com/@erinrivers_/video/7720732169965948193"},
+  {"name": "St John's Church Christmas Tree Festival", "town": "Knaresborough", "why": "More than 50 trees decorated by local groups and schools; recommended in a post with 20,016 views. It ended on 20 December.", "link": "https://www.instagram.com/reel/Dg4m-w9Ie6P/"},
+  {"name": "RHS Harlow Carr, Glow", "town": "Harrogate", "why": "The light trail's tenth year, running until 30 December: 14,614 views.", "link": "https://www.tiktok.com/@allthingshistorical/video/7718466872437427478"},
+  {"name": "Bettys", "town": "Harrogate", "why": "Its own Christmas film drew 12,219 views, and several visitors posted their treats.", "link": "https://www.instagram.com/reel/DhCzsQaNoJQ/"},
+  {"name": "Harrogate Theatre", "town": "Harrogate", "why": "The pantomime Sleeping Beauty, running until 17 January: 8,748 views on one post.", "link": "https://www.tiktok.com/@yourharrogate/video/7719530943089822998"},
+  {"name": "How Stean Gorge, Glow Wild", "town": "Pateley Bridge", "why": "A visitor described a great evening at the light event and says it runs until March.", "link": "https://www.tiktok.com/@yorkshiregirlsolohiker/video/7721418584852892950"},
+  {"name": "Ripon Cathedral", "town": "Ripon", "why": "Posts its Sunday services and the Dean's Christmas message online; one service had 934 views.", "link": "https://www.youtube.com/watch?v=Al8GhnugoYE"}
+ ],
+ "complaints": [
+  {"title": "Polar Kingdom felt poor value", "towns": ["Harrogate"], "text": "Families who paid between £115 and £200 complained of long queues, short visits to Santa and many extras that cost more. Some said the adverts did not match what they found. One news post says the organisers apologised and offered free return visits."},
+  {"title": "Christmas market prices", "towns": ["Harrogate"], "text": "One video found it could not manage a day at Harrogate Christmas Market on just £20."}
+ ],
+ "posts": [
+  {"title": "Families call Polar Kingdom a rip-off", "url": "https://www.tiktok.com/@dailymailuk/video/7719864946594467094", "n": "2.5m", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "Mother Shipton's Cave and its legend", "url": "https://www.tiktok.com/@out.about.family/video/7716923615194746134", "n": "413k", "unit": "views", "platform": "TikTok", "towns": ["Knaresborough"]},
+  {"title": "An honest review of Polar Kingdom", "url": "https://www.tiktok.com/@thetinycaravanner/video/7718312897725631777", "n": "31k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "Christmas at Weetons", "url": "https://www.tiktok.com/@erinrivers_/video/7720732169965948193", "n": "29k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "Alternatives to a light trail", "url": "https://www.instagram.com/reel/Dg4m-w9Ie6P/", "n": "20k", "unit": "views", "platform": "Instagram", "towns": ["Harrogate", "Knaresborough"]},
+  {"title": "Glow at RHS Harlow Carr", "url": "https://www.tiktok.com/@allthingshistorical/video/7718466872437427478", "n": "15k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "Bettys all to yourself", "url": "https://www.instagram.com/reel/DhCzsQaNoJQ/", "n": "12k", "unit": "views", "platform": "Instagram", "towns": ["Harrogate"]},
+  {"title": "Meet the Sleeping Beauty cast", "url": "https://www.tiktok.com/@yourharrogate/video/7719530943089822998", "n": "8.7k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]}
+ ]
+}

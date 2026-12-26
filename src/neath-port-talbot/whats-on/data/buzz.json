@@ -1,0 +1,83 @@
+{
+ "pulled": "22 Dec 2026",
+ "window": "last 14 days",
+ "counts": {"posts": 1145, "platforms": 2},
+ "summary": "Christmas filled the fortnight in Neath Port Talbot. People shared street lights, a Santa parade and the tractor run in Neath, and talked a lot about festive food and new places to eat, from a new Indian takeaway in Briton Ferry to Casa Pizza in Port Talbot. Neath General Market and town shops asked people to shop local. Pubs and cafes in Neath held carols, quizzes and live music, and a video of the Afan Forest Park from the air was watched about 68,000 times.",
+ "themes": [
+  {
+   "title": "Christmas lights, parades and the tractor run",
+   "towns": ["Neath", "Port Talbot"],
+   "text": "Several posts showed off the lights and parades. A walk past the lights on Vivian Park Drive in Port Talbot was watched about 13,000 times. Booths by the Bridge said the tractor run by Neath Young Farmers was one of its favourite nights of the year, and a route was shared for a Santa parade in upper Cimla on Thursday 17 December.",
+   "links": [
+    {"t": "The Vivian Park Drive lights (TikTok)", "u": "https://www.tiktok.com/@christopherlevans/video/7717699787998498070"},
+    {"t": "The Christmas tractor run (Facebook)", "u": "https://www.facebook.com/reel/4639947983000978/"}
+   ]
+  },
+  {
+   "title": "Christmas menus everywhere",
+   "towns": ["Neath", "Port Talbot"],
+   "text": "At least eight posts were about festive food. A review of the turkey, stuffing and cranberry sandwich at We Are Butty in Neath was watched about 25,000 times, and the shop later said its turkey and beef had sold out. Sgwd Gwladys showed a pigs in blankets breakfast bap, and the Afan Tavern and the Old White Horse Inn showed Christmas dinners and festive burgers.",
+   "links": [
+    {"t": "Christmas sandwich at We Are Butty (Facebook)", "u": "https://www.facebook.com/reel/1513870593997634/"},
+    {"t": "Festive breakfast bap at Sgwd Gwladys (Facebook)", "u": "https://www.facebook.com/sgwdgwladys/posts/pfbid034AP2fW9Lm5ogCEgVPrtPyTzkK3V8HdQmzsXrLQ2uXss3oTDubzLDXZpWChWjZ4MXl"}
+   ]
+  },
+  {
+   "title": "New places to eat and drink",
+   "towns": ["Briton Ferry", "Neath", "Skewen", "Port Talbot"],
+   "text": "Tikka Wala, a new Indian takeaway in Briton Ferry, was reviewed in a video watched about 13,000 times. Busk and Brew has moved into The Spud Hub in Neath, and the Rock and Fountain in Skewen now serves food from Friday to Sunday. The Bagle Brook in Baglan is coming back, but no opening date has been given.",
+   "links": [
+    {"t": "Tikka Wala in Briton Ferry (Facebook)", "u": "https://www.facebook.com/reel/1592802885941298/"},
+    {"t": "The Bagle Brook is coming back (Facebook)", "u": "https://www.facebook.com/swanseabaynews/posts/pfbid02p7LkSeAHwU7jv8hcVkXRefWbzEJLj3j1YPoMeuGuw2X6pDn9B85H2s3JgRwQA5KCl"}
+   ]
+  },
+  {
+   "title": "Shopping local at Christmas",
+   "towns": ["Neath", "Pontardawe", "Port Talbot"],
+   "text": "Neath General Market passed Christmas cheer around its traders in a video watched about 35,000 times, and school pupils sang there. The council said parking would be free for five days before Christmas in its town centre car parks. Treats and Forty Six in Neath both said they came second for their Christmas windows.",
+   "links": [
+    {"t": "Christmas cheer at Neath General Market (Facebook)", "u": "https://www.facebook.com/reel/1679599753668030/"},
+    {"t": "Free Christmas parking (Facebook)", "u": "https://www.facebook.com/NeathPortTalbotCBC/posts/pfbid025DXz9sJHgTbsdDyXgXSfWyUjxzxzbLuH4TUtAHSQ5Hc3pSpjMsfpzfSLc5CwDA6kl"}
+   ]
+  },
+  {
+   "title": "Carols, quizzes and live music",
+   "towns": ["Neath"],
+   "text": "Pubs and cafes in Neath had a busy fortnight. The Castell Nedd Arms said it was full to the brim on a Saturday night, Arthur Chapman said its Keys and Chords night was a full house, and The Welsh House held a festive quiz with live music. Bryncoch Men's Choir sang at Cadno Lounge, and the Bryncoch Inn had Christmas songs live.",
+   "links": [
+    {"t": "A packed Saturday at the Castell Nedd Arms (TikTok)", "u": "https://www.tiktok.com/@castellneddarms/video/7718757304195206422"},
+    {"t": "Bryncoch Men's Choir at Cadno Lounge (Facebook)", "u": "https://www.facebook.com/reel/1164443133221471/"}
+   ]
+  },
+  {
+   "title": "Days out, parks and old photos",
+   "towns": ["Briton Ferry", "Margam"],
+   "text": "A video of the old coal tips in the Afan Forest Park from the air was watched about 68,000 times. The playground at Glyncorrwg has had a makeover, and a new playground at Victoria Park in Briton Ferry was opened. Families shared visits to Luminate at Margam Country Park, and old photos of Neath and Briton Ferry drew hundreds of likes.",
+   "links": [
+    {"t": "The Afan Forest Park from above (Facebook)", "u": "https://www.facebook.com/reel/1124826010538779/"},
+    {"t": "The new Victoria Park playground (Facebook)", "u": "https://www.facebook.com/NeathPortTalbotCBC/posts/pfbid028RQzbvccKq2ieaJEKzxamTLAV3vHrEeo6EVy6cnNzQUegqCPA57xmYmcgu9NFshQl"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "Zafran Express", "town": "Neath", "why": "Its £30 box in Cimla was called a hidden gem, in a video watched about 40,000 times with 1,276 likes.", "link": "https://www.tiktok.com/@mozamozaofficial/video/7717854792101530902"},
+  {"name": "The Front", "town": "Port Talbot", "why": "Its burger in a pan of hot cheese was watched about 35,000 times, and its new fish sandwich tower had 70 likes.", "link": "https://www.facebook.com/reel/1891355368580182/"},
+  {"name": "We Are Butty", "town": "Neath", "why": "Its Christmas sandwich was praised for fresh food and friendly service, in a video watched about 25,000 times.", "link": "https://www.facebook.com/reel/1513870593997634/"},
+  {"name": "Casa Pizza", "town": "Port Talbot", "why": "Two reviews praised the stone-baked pizza and seven-layer lasagne; one was watched about 14,000 times with 648 likes.", "link": "https://www.tiktok.com/@mozamozaofficial/video/7718964885807189270"},
+  {"name": "Tikka Wala", "town": "Briton Ferry", "why": "A new Indian takeaway with box meals, reviewed in a video watched about 13,000 times.", "link": "https://www.facebook.com/reel/1592802885941298/"},
+  {"name": "The Rock and Fountain", "town": "Skewen", "why": "Its new kitchen, open Friday to Sunday, was called a new spot for food; two videos were watched nearly 20,000 times.", "link": "https://www.tiktok.com/@where_the_wind_takes_me/video/7718145406680583446"},
+  {"name": "The Hideout Cafe", "town": "Port Talbot", "why": "Its large breakfast at £9.95 in the Aberafan Shopping Centre was reviewed in a video watched about 6,700 times.", "link": "https://www.tiktok.com/@scottjamesdale/video/7721775837871131926"},
+  {"name": "Cinnamon Kitchen", "town": "Aberavon", "why": "An Indian restaurant on Aberavon seafront, reviewed in two videos this week.", "link": "https://www.facebook.com/reel/1157837096835812/"}
+ ],
+ "complaints": [],
+ "posts": [
+  {"title": "The Afan Forest Park from above", "url": "https://www.facebook.com/reel/1124826010538779/", "n": "68k", "unit": "views", "platform": "Facebook", "towns": []},
+  {"title": "A £30 box at Zafran Express in Cimla", "url": "https://www.tiktok.com/@mozamozaofficial/video/7717854792101530902", "n": "40k", "unit": "views", "platform": "TikTok", "towns": ["Neath"]},
+  {"title": "Cheese-pan burger at The Front", "url": "https://www.facebook.com/reel/1891355368580182/", "n": "36k", "unit": "views", "platform": "Facebook", "towns": ["Port Talbot"]},
+  {"title": "Port Talbot: Coming Soon", "url": "https://www.tiktok.com/@1miliwn/video/7717385740165909799", "n": "35k", "unit": "views", "platform": "TikTok", "towns": ["Port Talbot"]},
+  {"title": "Christmas cheer at Neath General Market", "url": "https://www.facebook.com/reel/1679599753668030/", "n": "35k", "unit": "views", "platform": "Facebook", "towns": ["Neath"]},
+  {"title": "Christmas sandwich at We Are Butty", "url": "https://www.facebook.com/reel/1513870593997634/", "n": "25k", "unit": "views", "platform": "Facebook", "towns": ["Neath"]},
+  {"title": "Glyncorrwg playground's makeover", "url": "https://www.facebook.com/reel/1809490603461381/", "n": "16k", "unit": "views", "platform": "Facebook", "towns": []},
+  {"title": "New painting of Burton, Hopkins and Sheen", "url": "https://www.facebook.com/groups/1016434321744080/permalink/29507694308858034/", "n": "2.3k", "unit": "likes", "platform": "Facebook", "towns": []}
+ ]
+}

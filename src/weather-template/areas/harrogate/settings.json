@@ -1,0 +1,62 @@
+{
+ "title": "Harrogate · Weather",
+ "h1_html": "Harrogate · Weather",
+ "sections": [
+  "weather",
+  "air",
+  "rivers",
+  "floods",
+  "sewage",
+  "walks"
+ ],
+ "parts": [
+  "00-style.css",
+  "01-style.css",
+  "02-clockcss.css",
+  "08-layout.css",
+  "03-script.js",
+  "app.js",
+  "05-script.js",
+  "06-viz-css.css",
+  "07-viz-js.js"
+ ],
+ "static_blocks": [
+  "TABS",
+  "AREAS",
+  "WALKS",
+  "WSETS",
+  "COUNTY",
+  "AIRLL",
+  "SITE"
+ ],
+ "data_blocks": [
+  "LOCS",
+  "AIR",
+  "RIVERS",
+  "FLOODS",
+  "SPILLS",
+  "METW",
+  "HARW"
+ ],
+ "about": {
+  "rivers": "<details class=\"about\"><summary>About this data</summary><p class=\"small\" style=\"margin:8px 0 0\">Readings every 15 minutes from the Environment Agency's flood monitoring service (Open Government Licence v3.0, beta service). Each station reports on its own scale in metres, so levels cannot be compared between stations. The shaded band on each chart is the Environment Agency's typical range for that station; the line is the last 24 hours. Knaresborough's own gauge on the Nidd is suspended by the Environment Agency, so it is not shown. The Crimple, the Skell and the Nidd at Pateley Bridge can rise quickly after heavy rain. This is a level reading, not a flood forecast. Check <a href=\"https://check-for-flooding.service.gov.uk/\" target=\"_blank\" rel=\"noopener\">GOV.UK Check for flooding</a> for official warnings.</p></details>",
+  "floods": "<details class=\"about\"><summary>About this data</summary><p class=\"small\" style=\"margin:8px 0 0\">Flood alerts and warnings published by the Environment Agency for places within 18 km of a point between Harrogate, Ripon and Pateley Bridge. Alerts and warnings change quickly, so check <a href=\"https://check-for-flooding.service.gov.uk/\" target=\"_blank\" rel=\"noopener\">GOV.UK Check for flooding</a> for the current position.</p><p class=\"small\" style=\"margin:8px 0 0\">Weather warnings: Met Office RSS feed for Yorkshire &amp; Humber, &copy; Crown copyright, Met Office. Each warning links to the Met Office page with its full detail and map. See <a href=\"https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings\" target=\"_blank\" rel=\"noopener\">Met Office weather warnings</a> for the whole UK.</p></details>",
+  "sewage": "<details class=\"about\"><summary>About this data</summary><p class=\"sans\" style=\"margin:0 0 10px\">Yorkshire Water publishes near-real-time data from the event duration monitors on its storm overflows through the Stream Water Data hub. This section lists the monitored overflows those in Yorkshire Water's near-real-time feed within a box around Harrogate, Knaresborough, Ripon and Pateley Bridge.</p>\n<div style=\"display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px\"><a class=\"btn\" style=\"text-decoration:none;background:var(--accent);color:var(--accent-fg);border-color:var(--accent)\" href=\"https://www.yorkshirewater.com/environment/storm-overflows/live-map/\" target=\"_blank\" rel=\"noopener\">Yorkshire Water live map</a><a class=\"btn\" style=\"text-decoration:none\" href=\"https://www.streamwaterdata.co.uk/pages/storm-overflows-data\" target=\"_blank\" rel=\"noopener\">Stream Water Data hub</a></div>\n<ul class=\"sans small\" style=\"margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:2px\">\n<li><b>Discharging:</b> the monitor reports that the overflow is operating now.</li>\n<li><b>Finished:</b> the monitor reported a discharge that has stopped. The list shows when it ended and how long it ran.</li>\n<li><b>Offline:</b> the monitor is not reporting, so its status is unknown.</li>\n</ul>\n<p class=\"small\" style=\"margin:8px 0 0\">A monitor reading indicates a discharge rather than confirming one. The data does not measure water quality or volume, and a record here is not a swim-safety rating.</p>\n</details>",
+  "walks": "<details class=\"about\"><summary>About these walks</summary><p class=\"small\">Walks are listed for the place you have chosen, nearest or easiest first. Distances and times come from the linked pages; times marked (estimate) are ours, at about 4 km an hour. The links go to other websites whose routes may differ a little from the ones described here, and some were written on a single day, so check conditions before setting off. Harrogate, Knaresborough and Ripon have railway or bus links; check Traveline for times. The small tiles beside each walk are simple illustrations of its type (waterside or parks and woods), not photographs of the route.</p></details>"
+ },
+ "photos": "files",
+ "null_blocks": [
+  "OUTLOOK"
+ ],
+ "code": {
+  "rivers": "code/rivers.js",
+  "sewage": "code/sewage.js",
+  "viz": "code/viz.js",
+  "vizcore": "parts/viz-core.js",
+  "vizcss": "parts/viz-core.css",
+  "extra": "code/extra.js"
+ },
+ "extra": {
+  "weather": " The hour-by-hour chart fills in through the day as each hourly refresh adds the next hours."
+ }
+}

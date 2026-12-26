@@ -1,0 +1,3719 @@
+{
+ "meta": {
+  "area": "harrogate",
+  "fetched_at": "2026-12-26T06:38:50Z",
+  "days": 120,
+  "sources_ok": [
+   "hcc",
+   "ripon-cathedral",
+   "ny-democracy",
+   "harrogate-theatre",
+   "pitcher-piano",
+   "blues-bar",
+   "skiddle",
+   "katies",
+   "harrogate-tc",
+   "pateley-tc",
+   "turfscout",
+   "harrogate-hockey",
+   "hhc-tournaments",
+   "harrogate-bowls"
+  ],
+  "sources_failed": [
+   {
+    "id": "knaresborough-tc",
+    "error": "RuntimeError: no events in the date window"
+   }
+  ],
+  "counts": {
+   "hcc": 34,
+   "ripon-cathedral": 6,
+   "ny-democracy": 9,
+   "harrogate-theatre": 12,
+   "pitcher-piano": 2,
+   "blues-bar": 46,
+   "skiddle": 13,
+   "katies": 24,
+   "harrogate-tc": 16,
+   "pateley-tc": 4,
+   "turfscout": 1,
+   "harrogate-hockey": 47,
+   "hhc-tournaments": 0,
+   "harrogate-bowls": 0
+  }
+ },
+ "events": [
+  {
+   "id": "d06492654d88",
+   "title": "Robbie James",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-02-05",
+    "2027-02-06"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/robbie-james-katie-obriens-harrogate-16222649",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "79242fd7d76a",
+   "title": "Sleeping Beauty – Harrogate Theatre’s Magical Family Pantomime",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17"
+   ],
+   "time": null,
+   "venue": "Harrogate Theatre",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/sleeping-beauty-magical-family-pantomime/",
+   "booking_url": null,
+   "price": null,
+   "category": "Pantomime/Christmas Show",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "1031437b9884",
+   "title": "Steve Walton",
+   "dates": [
+    "2026-12-26",
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-09"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/steve-walton-katie-obriens-harrogate-15986002",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "e30222407a69",
+   "title": "Harrogate Town v FC Halifax Town (Enterprise National League)",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": "15:00",
+   "venue": "Exercise Stadium",
+   "town": "Harrogate",
+   "url": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/harrogate-town/fc-halifax-town/572708",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, football",
+   "source": "turfscout",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "27157bb106fa",
+   "title": "SATURDAY SHAKEDOWN",
+   "dates": [
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06",
+    "2027-03-13",
+    "2027-03-20",
+    "2027-03-27",
+    "2027-04-03",
+    "2027-04-10",
+    "2027-04-17",
+    "2027-04-24"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/saturday-shakedown-15-2024-12-28-2025-12-27/2026-12-26/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "c3a5e5d65aec",
+   "title": "LUKE ADAM",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": "16:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/luke-adam-katie-obriens-harrogate-18016597",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "bc5a55e1606f",
+   "title": "Dylan Ward",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": "20:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/dylan-ward-katie-obriens-harrogate-16212179",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "847a42df21e4",
+   "title": "JED THOMAS",
+   "dates": [
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-13",
+    "2027-02-27",
+    "2027-03-06",
+    "2027-03-13",
+    "2027-03-20",
+    "2027-03-27",
+    "2027-04-03",
+    "2027-04-10",
+    "2027-04-17",
+    "2027-04-24"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/jed-thomas-4-2023-12-30-2024-12-28-2025-12-27-2026-12-26/2026-12-26/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "f4a2cd45869c",
+   "title": "Micky Johnson Music",
+   "dates": [
+    "2026-12-26"
+   ],
+   "time": "23:59",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/micky-johnson-music-katie-obriens-harrogate-16212183",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "62cacd3550d8",
+   "title": "Jack Neil",
+   "dates": [
+    "2026-12-27",
+    "2026-12-29"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/jack-neil-katie-obriens-harrogate-18137879",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "92cb70c13830",
+   "title": "Jason Walsh",
+   "dates": [
+    "2026-12-27",
+    "2027-01-22",
+    "2027-01-30",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-19",
+    "2027-03-06",
+    "2027-03-13",
+    "2027-03-26"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/jason-walsh-katie-obriens-harrogate-18177440",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "15bef3ce015f",
+   "title": "THE GOODES",
+   "dates": [
+    "2026-12-27"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/the-goodes/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "4f2a77b43e42",
+   "title": "Sunday Sessions",
+   "dates": [
+    "2026-12-27"
+   ],
+   "time": "16:00",
+   "venue": "Pitcher & Piano",
+   "town": "Harrogate",
+   "url": "https://www.pitcherandpianoharrogate.co.uk/whats-on",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "pitcher-piano",
+   "source_kind": "venue"
+  },
+  {
+   "id": "67cbadaa79c4",
+   "title": "PAUL WESTERMAN",
+   "dates": [
+    "2026-12-27"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/paul-westerman/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "7c3463f262f0",
+   "title": "OLDS COOL",
+   "dates": [
+    "2026-12-27"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/olds-cool/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "69df69122fca",
+   "title": "Tommy G - Solo/Duo/Trio",
+   "dates": [
+    "2026-12-27"
+   ],
+   "time": "22:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/tommy-g-soloduotrio-katie-obriens-harrogate-14981885",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "d44eb7004820",
+   "title": "Ryan Lauder",
+   "dates": [
+    "2026-12-28",
+    "2026-12-30"
+   ],
+   "time": "17:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/ryan-lauder-katie-obriens-harrogate-18010636",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "736c7ab54fb7",
+   "title": "Danny Clement",
+   "dates": [
+    "2026-12-28",
+    "2026-12-30"
+   ],
+   "time": "20:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/danny-clement-katie-obriens-harrogate-18177083",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "066033ec871d",
+   "title": "JAM NIGHT Hosted By Martin Rose",
+   "dates": [
+    "2026-12-28",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08",
+    "2027-03-15",
+    "2027-03-22",
+    "2027-03-29",
+    "2027-04-05",
+    "2027-04-12",
+    "2027-04-19"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/jam-night-hosted-by-martin-rose-11-2023-12-18-2024-12-30-2025-05-19-2025-12-29/2026-12-28/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "6c5453c85284",
+   "title": "Josh Ozturk",
+   "dates": [
+    "2026-12-29",
+    "2027-01-08",
+    "2027-01-16",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06",
+    "2027-03-20",
+    "2027-03-28"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/josh-ozturk-katie-obriens-harrogate-16270803",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "86f6dc3d7cd4",
+   "title": "ACOUSTIC SESSIONS Hosted by Martin Rose",
+   "dates": [
+    "2026-12-29",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16",
+    "2027-03-23",
+    "2027-03-30",
+    "2027-04-06",
+    "2027-04-13",
+    "2027-04-20"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/acoustic-sessions-hosted-by-martin-rose-9-2023-12-26-2024-12-17-2025-12-30-2026-12-29/2026-12-29/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "71f8b75d5d74",
+   "title": "MAURICE GRUMBLEWEED SINGS THE BLUES",
+   "dates": [
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-10",
+    "2027-02-17",
+    "2027-02-24",
+    "2027-03-03",
+    "2027-03-10",
+    "2027-03-17",
+    "2027-03-24",
+    "2027-03-31",
+    "2027-04-07",
+    "2027-04-14",
+    "2027-04-21"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/maurice-grumbleweed-sings-the-blues-4-2026-03-18-2026-12-30/2026-12-30/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "eb30795617cb",
+   "title": "Elliot Long",
+   "dates": [
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-29",
+    "2027-01-30",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-19",
+    "2027-02-20",
+    "2027-02-26",
+    "2027-02-27",
+    "2027-03-05",
+    "2027-03-06",
+    "2027-03-12",
+    "2027-03-13",
+    "2027-03-19",
+    "2027-03-20",
+    "2027-03-26",
+    "2027-03-27"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/elliot-long-katie-obriens-harrogate-16077051",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "76d1f28c84d7",
+   "title": "Tommie McCafferty",
+   "dates": [
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-23"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/tommie-mccafferty-katie-obriens-harrogate-18462263",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "b220a829af4b",
+   "title": "Matt Grant",
+   "dates": [
+    "2026-12-31"
+   ],
+   "time": "14:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/matt-grant-katie-obriens-harrogate-17532164",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3bb63722c471",
+   "title": "Oz Ward",
+   "dates": [
+    "2026-12-31"
+   ],
+   "time": "18:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/oz-ward-katie-obriens-harrogate-16125358",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "5914d7b58b23",
+   "title": "New Year's Eve: Decades of Dance",
+   "dates": [
+    "2026-12-31"
+   ],
+   "time": "19:00",
+   "venue": "Pitcher & Piano",
+   "town": "Harrogate",
+   "url": "https://www.pitcherandpianoharrogate.co.uk/whats-on",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "pitcher-piano",
+   "source_kind": "venue"
+  },
+  {
+   "id": "cf09ae42f59e",
+   "title": "New Years Celebration",
+   "dates": [
+    "2026-12-31"
+   ],
+   "time": "20:00",
+   "venue": "Foundry Project Harrogate",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Foundry-Project-Harrogate/New-Years-Celebration/43218545/",
+   "booking_url": null,
+   "price": null,
+   "category": "Club night, music",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "54debd26956a",
+   "title": "MFOR – £15PP ENTRY",
+   "dates": [
+    "2026-12-31"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/jed-thomas-4-2022-12-31-2024-12-31-2025-12-31/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "a5dc979e739a",
+   "title": "THE ECHOES",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/the-echoes-2025-09-06-2026-01-16-2026-07-24/2027-01-01/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "dd5b3fa140f3",
+   "title": "DJ Glen Blackburn",
+   "dates": [
+    "2027-01-01",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-02-19",
+    "2027-02-26",
+    "2027-03-05",
+    "2027-03-12",
+    "2027-03-19",
+    "2027-03-26",
+    "2027-04-02",
+    "2027-04-09",
+    "2027-04-16",
+    "2027-04-23"
+   ],
+   "time": "22:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/dj-glen-blackburn-katie-obriens-harrogate-17832242",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "012094260a96",
+   "title": "Northern Acoustic",
+   "dates": [
+    "2027-01-02",
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-29"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/northern-acoustic-katie-obriens-harrogate-14970983",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "4a646e5a76da",
+   "title": "Brad Mack",
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-22"
+   ],
+   "time": "20:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/brad-mack-katie-obriens-harrogate-18044442",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "73a39421e77b",
+   "title": "THE PETTY HEARTBREAKERS",
+   "dates": [
+    "2027-01-03"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/the-petty-heartbreakers-6-2023-05-14-2023-12-03-2024-04-28-2024-10-06-2025-02-02-2025-08-31-2026-02-22/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "80352cdfc36e",
+   "title": "MUTUAL SUBJECTS",
+   "dates": [
+    "2027-01-03",
+    "2027-02-07",
+    "2027-03-07",
+    "2027-04-04"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/mutual-subjects-2026-01-18-2026-02-01-2026-03-01-2026-05-03-2026-06-07-2026-07-05-2027-01-03/2027-01-03/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "0f15e26fb485",
+   "title": "ED BALLS BAND",
+   "dates": [
+    "2027-01-03",
+    "2027-02-07",
+    "2027-03-07",
+    "2027-04-04"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/eds-queen-tribute-2023-12-03-2024-12-01-2025-12-07-2026-12-06/2027-01-03/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "47d42370b30f",
+   "title": "Pateley Bridge Town Council: Full Council",
+   "dates": [
+    "2027-01-05"
+   ],
+   "time": "18:30",
+   "venue": null,
+   "town": "Pateley Bridge",
+   "url": "https://www.pateleybridgetowncouncil.gov.uk/the-council/meeting-calendar/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "pateley-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "fea02af8bdba",
+   "title": "Hilarity Bites Comedy Club ft. Danny Posthill & Louise Atkinson",
+   "dates": [
+    "2027-01-05"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Arts Hub",
+   "town": "Ripon",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Ripon-Arts-Hub/Hilarity-Bites-Comedy-Club-ft-Danny-Posthill--Louise-Atkinson/43246736/",
+   "booking_url": null,
+   "price": null,
+   "category": "Comedy",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "d8b71133abbd",
+   "title": "Harrogate Town Council: Full Council",
+   "dates": [
+    "2027-01-06"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/6th-january-2027/htc-agenda-papers-6th-january-2027/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "8118d58c4728",
+   "title": "Speed Dating in Harrogate @ The Barologist | 40s-50s",
+   "dates": [
+    "2027-01-06",
+    "2027-03-17"
+   ],
+   "time": "20:00",
+   "venue": "The Barologist",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/The-Barologist/Speed-Dating-in-Harrogate--The-Barologist--40s-50s/43046648/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "3326e24f872a",
+   "title": "Ripon Cathedral Thursday Lunchtime Concerts",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-18",
+    "2027-02-25",
+    "2027-03-04",
+    "2027-03-11",
+    "2027-03-18"
+   ],
+   "time": "12:30",
+   "venue": "Ripon Cathedral",
+   "town": "Ripon",
+   "url": "https://riponcathedral.org.uk/events/ripon-cathedral-thursday-lunchtime-concerts-2/",
+   "booking_url": null,
+   "price": null,
+   "category": "Concert",
+   "source": "ripon-cathedral",
+   "source_kind": "venue"
+  },
+  {
+   "id": "b8db1b41a2fb",
+   "title": "FAKEUS QUO",
+   "dates": [
+    "2027-01-07",
+    "2027-02-04",
+    "2027-03-04",
+    "2027-04-01"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/fakeus-quo/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "bf9cedcc775e",
+   "title": "PERFECT SHAMBLES",
+   "dates": [
+    "2027-01-08"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/perfect-shambles-3-2023-08-20-2024-01-21-2024-05-19-2024-09-01-2024-12-08-2025-04-20/2027-01-08/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "527b2073a9ca",
+   "title": "Harry Arnison",
+   "dates": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-02-13",
+    "2027-02-19",
+    "2027-02-20",
+    "2027-02-26",
+    "2027-02-27",
+    "2027-03-06",
+    "2027-03-26",
+    "2027-03-27"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/harry-arnison-katie-obriens-harrogate-18888952",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "b9377c831f3e",
+   "title": "SHANE",
+   "dates": [
+    "2027-01-09",
+    "2027-01-23",
+    "2027-02-13",
+    "2027-03-13",
+    "2027-04-10"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/shane-katie-obriens-harrogate-17987196",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "2b522f475125",
+   "title": "Harrogate W5 v Wakefield W4 (hockey, YNE Moor & Dale Women's Division 2)",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "2b522f475125",
+   "title": "Harrogate W6 v Ben Rhydding W6 (hockey, YNE Dale Women's Division 1)",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "2b522f475125",
+   "title": "Harrogate W2 v Lindum W2 (hockey, YNE Yorkshire Women's Division 1)",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "badb9b89310d",
+   "title": "The Snowman with Live Music from Ripon City Band",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "14:00",
+   "venue": "Ripon Cathedral",
+   "town": "Ripon",
+   "url": "https://riponcathedral.org.uk/events/the-snowman/",
+   "booking_url": null,
+   "price": null,
+   "category": "Concert",
+   "source": "ripon-cathedral",
+   "source_kind": "venue"
+  },
+  {
+   "id": "2b522f475125",
+   "title": "Harrogate M2 v Chapeltown M1 (hockey, YNE Yorkshire Open - Men's Division 1)",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "2b522f475125",
+   "title": "Harrogate W4 v University of Leeds W2 (hockey, YNE Moor & Dale Women's Division 1)",
+   "dates": [
+    "2027-01-09"
+   ],
+   "time": "16:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "f5715d474b9b",
+   "title": "SOUTHERN COMFORT",
+   "dates": [
+    "2027-01-10"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/southern-comfort/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "dae152917c49",
+   "title": "PETE OLIVER BAND",
+   "dates": [
+    "2027-01-10",
+    "2027-02-14",
+    "2027-03-14",
+    "2027-04-11"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/pete-oliver-band-2023-12-10-2024-12-08-2025-12-14-2026-12-13/2027-01-10/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "f8d3edd58f1d",
+   "title": "DREW NEIRIN HALL",
+   "dates": [
+    "2027-01-10"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/drew-neirin-hall-2026-06-28/2027-01-10/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "e65aa3d9b615",
+   "title": "Spring Season Launch",
+   "dates": [
+    "2027-01-12"
+   ],
+   "time": null,
+   "venue": "Harrogate Studio Theatre",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/spring-season-launch/",
+   "booking_url": null,
+   "price": null,
+   "category": "Experiences",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "eb6820a29100",
+   "title": "Harrogate Town Council: Finance and General Purposes Committee",
+   "dates": [
+    "2027-01-13"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "eb6820a29100",
+   "title": "Harrogate Town Council: Planning & Regulatory Committee",
+   "dates": [
+    "2027-01-13"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "967ba86429cf",
+   "title": "THE LESS THAN AVERAGE HEIGHT BAND",
+   "dates": [
+    "2027-01-14",
+    "2027-02-11",
+    "2027-03-11",
+    "2027-04-08"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/dori-the-outlaws-7-2023-12-14-2025-12-11-2026-12-10/2027-01-14/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "e0e059cb50c5",
+   "title": "BLUES EMPORIUM",
+   "dates": [
+    "2027-01-15"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/blues-emporium/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "7ce51945518f",
+   "title": "THE ELO EXPERIENCE",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/the-elo-experience-3",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "2e4b2bf20246",
+   "title": "The ELO Experience",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/elo-experience/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music, Tribute",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "25cb806a5eb3",
+   "title": "Harrogate M3 v Aire Valley M2 (hockey, YNE Moor & Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "25cb806a5eb3",
+   "title": "Harrogate W1 v Ben Rhydding W2 (hockey, Yorkshire & North East Women's Division 1)",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "25cb806a5eb3",
+   "title": "Harrogate M1 v Ben Rhydding M1 (hockey, Yorkshire & North East Open - Men's Premier Division)",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "25cb806a5eb3",
+   "title": "Harrogate M4 v Slazenger M3 (hockey, YNE Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-01-16"
+   ],
+   "time": "16:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "305301152b79",
+   "title": "SONG COLLECTIVES",
+   "dates": [
+    "2027-01-17",
+    "2027-02-21"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/the-george-farrar-band-2026-02-15-2026-12-20-2027-01-17/2027-01-17/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "163b08674135",
+   "title": "RENO SPARKS",
+   "dates": [
+    "2027-01-17"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/reno-sparks/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "696e97e18149",
+   "title": "SMELLS LIKE LITHIUM",
+   "dates": [
+    "2027-01-17"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/smells-like-lithium/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "40d0ee5c086e",
+   "title": "Pateley Bridge Town Council: Finance Committee",
+   "dates": [
+    "2027-01-19"
+   ],
+   "time": "18:30",
+   "venue": null,
+   "town": "Pateley Bridge",
+   "url": "https://www.pateleybridgetowncouncil.gov.uk/the-council/meeting-calendar/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "pateley-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "9262fc41d601",
+   "title": "Harrogate Town Council: Culture Events & Heritage Committee",
+   "dates": [
+    "2027-01-20"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "9262fc41d601",
+   "title": "Harrogate Town Council: Neighbourhood Plan Group",
+   "dates": [
+    "2027-01-20"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "c12d3d9d5925",
+   "title": "Speed Dating - Harrogate - Ages 35-55",
+   "dates": [
+    "2027-01-20"
+   ],
+   "time": "19:30",
+   "venue": "The Barologist",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/The-Barologist/Speed-Dating---Harrogate---Ages-35-55/43357012/",
+   "booking_url": null,
+   "price": "£17.00",
+   "category": null,
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "74616f989eae",
+   "title": "Speed Dating - Harrogate - Ages 50-65",
+   "dates": [
+    "2027-01-20"
+   ],
+   "time": "19:30",
+   "venue": "The Barologist",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/The-Barologist/Speed-Dating---Harrogate---Ages-50-65/43357013/",
+   "booking_url": null,
+   "price": "£17.00",
+   "category": null,
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "e88b299e6200",
+   "title": "The Drifters",
+   "dates": [
+    "2027-01-21"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/the-drifters-2",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3e069c53cf81",
+   "title": "The Drifters",
+   "dates": [
+    "2027-01-21"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/the-drifters/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "1f7879d13bfc",
+   "title": "DROP LEG STEPPERS",
+   "dates": [
+    "2027-01-21",
+    "2027-02-18",
+    "2027-03-18",
+    "2027-04-15"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/drop-leg-steppers-2025-07-31-2025-12-07-2026-12-17/2027-01-21/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "43a4d808b74f",
+   "title": "80S LIVE!",
+   "dates": [
+    "2027-01-22"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/80s-live-2",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "bd814c237627",
+   "title": "80s Live!",
+   "dates": [
+    "2027-01-22"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/80s-live/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music, Tribute",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "937f31cea6d0",
+   "title": "AFTER HOURS",
+   "dates": [
+    "2027-01-22"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/after-hours/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "e002cfbe8b21",
+   "title": "Hyena Lounge Comedy Club January 2027",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": null,
+   "venue": "Harrogate Theatre",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/hyena-comedy-club-january-2027/",
+   "booking_url": null,
+   "price": null,
+   "category": "Comedy",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "6659156215fa",
+   "title": "Kayne Taylor",
+   "dates": [
+    "2027-01-23",
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-13",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-12",
+    "2027-03-20",
+    "2027-03-27",
+    "2027-04-02",
+    "2027-04-09",
+    "2027-04-23",
+    "2027-04-24"
+   ],
+   "time": null,
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/kayne-taylor-katie-obriens-harrogate-17536771",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "56c3a6a126fe",
+   "title": "Harrogate W5 v Otliensians Ladies 1 (hockey, YNE Moor & Dale Women's Division 2)",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "56c3a6a126fe",
+   "title": "Harrogate W2 v Leeds W4 (hockey, YNE Yorkshire Women's Division 1)",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "56c3a6a126fe",
+   "title": "Harrogate M2 v Brigg M1 (hockey, YNE Yorkshire Open - Men's Division 1)",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "56c3a6a126fe",
+   "title": "Harrogate W6 v Bradford W1 (hockey, YNE Dale Women's Division 1)",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "56c3a6a126fe",
+   "title": "Harrogate W4 v Ben Rhydding W3 (hockey, YNE Moor & Dale Women's Division 1)",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "16:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "e8a1566d4015",
+   "title": "Hayao Miyazaki's Dreams by Mystery Ensemble",
+   "dates": [
+    "2027-01-23"
+   ],
+   "time": "18:00",
+   "venue": "Holy Trinity Church Ripon",
+   "town": "Ripon",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Holy-Trinity-Church---Ripon/Hayao-Miyazakis-Dreams-by-Mystery-Ensemble/43368179/",
+   "booking_url": null,
+   "price": null,
+   "category": "Live music",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "8e112dab24c3",
+   "title": "Harrogate Mixed v Marton Furness Mixed (hockey, EH Mixed Vase)",
+   "dates": [
+    "2027-01-24"
+   ],
+   "time": null,
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "de610ad9206d",
+   "title": "THE FLUKES",
+   "dates": [
+    "2027-01-24"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/the-flukes-5-2023-07-30-2024-06-02-2024-10-27-2025-03-30-2025-06-29-2025-09-07/2027-01-24/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "d3b1034335b5",
+   "title": "PETE WESTERMAN",
+   "dates": [
+    "2027-01-24"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/pete-westerman/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "50095337e110",
+   "title": "CAPTAIN & THE BEAR",
+   "dates": [
+    "2027-01-24",
+    "2027-02-28"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/captain-the-bear-2023-05-21-2023-08-13-2024-02-18-2024-03-31-2024-06-09-2025-08-17-2025-12-21/2027-01-24/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "a53d3b81cd9a",
+   "title": "Harrogate and Knaresborough Area Planning Committee",
+   "dates": [
+    "2027-01-26"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=2096&MId=20729",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "c88f27d77e27",
+   "title": "Shrek the Musical",
+   "dates": [
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "time": null,
+   "venue": "Harrogate Theatre",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/shrek/",
+   "booking_url": null,
+   "price": null,
+   "category": "Children/Family",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "d816b09bec7f",
+   "title": "HOT SAUCE",
+   "dates": [
+    "2027-01-28",
+    "2027-02-25",
+    "2027-03-25",
+    "2027-04-22"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/hot-sauce-9-2023-12-28-2024-12-26-2025-11-27-2026-12-24/2027-01-28/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "9c7798d62178",
+   "title": "WADCUTTER",
+   "dates": [
+    "2027-01-29"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/wadcutter-2024-12-20-2025-12-12-2026-07-17/2027-01-29/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "551bf1fa27bb",
+   "title": "Barry Steele’s Roy Orbison Story: The Platinum Years",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": null,
+   "venue": "Harrogate Theatre",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/roy-orbison-barry-steele/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music, Tribute",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3ec3a2f98e75",
+   "title": "Cirque: The Greatest Show",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/cirque-the-greatest-show-reimagined/",
+   "booking_url": null,
+   "price": null,
+   "category": "Children/Family, Music, Circus Arts",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "d979b09664ed",
+   "title": "Cirque: The Greatest Show Reimagined",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/cirque-the-greatest-show-reimagined-2",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "03ee2cfa2390",
+   "title": "Harrogate M3 v University of Hull M1 (hockey, YNE Moor & Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "03ee2cfa2390",
+   "title": "Harrogate W1 v Rotherham W1 (hockey, Yorkshire & North East Women's Division 1)",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "03ee2cfa2390",
+   "title": "Harrogate M1 v Sheffield M2 (hockey, Yorkshire & North East Open - Men's Premier Division)",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "03ee2cfa2390",
+   "title": "Harrogate M4 v Leeds M7 (hockey, YNE Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "16:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "8b7285b6fae4",
+   "title": "Daz Cadwallander",
+   "dates": [
+    "2027-01-30"
+   ],
+   "time": "18:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/daz-cadwallander-katie-obriens-harrogate-19039443",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "ad6a2d6804ec",
+   "title": "THE GLENN MILLER ORCHESTRA",
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/the-glenn-miller-orchestra",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "2d752b9e3fbf",
+   "title": "The Glenn Miller Orchestra",
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/glenn-miller-band/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "ce937ceb781e",
+   "title": "Harrogate M1 v Stockton M1 (hockey, Yorkshire & North East Open - Men's Premier Division)",
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "5bb8e52ebd9f",
+   "title": "CLINTON",
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/clinton-2-2024-01-21-2024-07-21-2024-12-08-2025-03-09-2025-07-13-2025-10-19/2027-01-31/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "f72f63911099",
+   "title": "BILLY BILLY",
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/billy-billy/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "c90fa3c6875e",
+   "title": "RED KITES",
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/red-kites/2027-01-31/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "551498ee586e",
+   "title": "Janet Street-Porter is Still Off the Leash at 80",
+   "dates": [
+    "2027-02-01"
+   ],
+   "time": null,
+   "venue": "Harrogate Theatre",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/janet-street-porter-is-off-the-leash-at-80/",
+   "booking_url": null,
+   "price": null,
+   "category": "Comedy, Evenings With",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "23e9a9aa4273",
+   "title": "Punk Days",
+   "dates": [
+    "2027-02-02",
+    "2027-02-03"
+   ],
+   "time": null,
+   "venue": "Harrogate Theatre",
+   "town": "Harrogate",
+   "url": "https://www.harrogatetheatre.co.uk/events/punk-days/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music, Theatre",
+   "source": "harrogate-theatre",
+   "source_kind": "venue"
+  },
+  {
+   "id": "85dd489f807a",
+   "title": "Skipton and Ripon Area Planning Committee",
+   "dates": [
+    "2027-02-02"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Ripon",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=2097&MId=20770",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "354b93363d1c",
+   "title": "Pateley Bridge Town Council: Full Council",
+   "dates": [
+    "2027-02-02"
+   ],
+   "time": "18:30",
+   "venue": null,
+   "town": "Pateley Bridge",
+   "url": "https://www.pateleybridgetowncouncil.gov.uk/the-council/meeting-calendar/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "pateley-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "b178ceaa7ed9",
+   "title": "Hilarity Bites Comedy Club ft. Silky & Jake Donaldson",
+   "dates": [
+    "2027-02-02"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Arts Hub",
+   "town": "Ripon",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Ripon-Arts-Hub/Hilarity-Bites-Comedy-Club-ft-Silky--Jake-Donaldson/43263286/",
+   "booking_url": null,
+   "price": null,
+   "category": "Comedy",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "f9e879764def",
+   "title": "Harrogate Town Council: Full Council",
+   "dates": [
+    "2027-02-03"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "fdfe859faef0",
+   "title": "THE HARRY MASON PROJECT",
+   "dates": [
+    "2027-02-05"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/the-harry-mason-project-2026-08-28/2027-02-05/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3861e484ce0b",
+   "title": "Harrogate W6 v Bye - Dale 1 (hockey, YNE Dale Women's Division 1)",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": null,
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "3861e484ce0b",
+   "title": "Harrogate W5 v Pudsey 1 (hockey, YNE Moor & Dale Women's Division 2)",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "3861e484ce0b",
+   "title": "Harrogate W4 v Spen Valley 1 (hockey, YNE Moor & Dale Women's Division 1)",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "3861e484ce0b",
+   "title": "Harrogate W2 v Pocklington Ladies 1 (hockey, YNE Yorkshire Women's Division 1)",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "3861e484ce0b",
+   "title": "Harrogate M2 v Boston Spa M1 (hockey, YNE Yorkshire Open - Men's Division 1)",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "8b1b9c13c7d1",
+   "title": "St Cecilia Orchestra - Beethoven 200 Years",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Cathedral, Ripon",
+   "town": "Ripon",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Ripon-Cathedral%2C-Ripon/St-Cecilia-Orchestra---Beethoven-200-Years/43383152/",
+   "booking_url": null,
+   "price": "Free",
+   "category": "Live music",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "1ebb6b208cab",
+   "title": "MICK MCCONNELL & THE BLUE THUNDER",
+   "dates": [
+    "2027-02-06"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/mick-mcconnell-the-blue-thunder-2026-10-23/2027-02-06/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "9e1583dce5e4",
+   "title": "GLITCH",
+   "dates": [
+    "2027-02-07"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/glitch/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "7341ec53e196",
+   "title": "Harrogate Town Council: Finance and General Purposes Committee",
+   "dates": [
+    "2027-02-10"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "7341ec53e196",
+   "title": "Harrogate Town Council: Planning & Regulatory Committee",
+   "dates": [
+    "2027-02-10"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "3a25890971b4",
+   "title": "AN EVENING WITH NIGEL OWENS MBE",
+   "dates": [
+    "2027-02-11"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/an-evening-with-nigel-owens-mbe",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "9d90ace73210",
+   "title": "LUCY BEAUMONT: BAD AT QUIZ SHOWS, GOOD WITH WEIRDOS 2027",
+   "dates": [
+    "2027-02-12"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/lucy-beaumont-bad-at-quiz-shows-good-with-weirdos-2027",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "771af375d192",
+   "title": "The Music of Elo by Candlelight",
+   "dates": [
+    "2027-02-12"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Cathedral",
+   "town": "Ripon",
+   "url": "https://riponcathedral.org.uk/events/the-music-of-elo-by-candlelight/",
+   "booking_url": null,
+   "price": null,
+   "category": "Concert",
+   "source": "ripon-cathedral",
+   "source_kind": "venue"
+  },
+  {
+   "id": "25aa0c17cb04",
+   "title": "DIRTY RUBY",
+   "dates": [
+    "2027-02-12"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/dirty-ruby-2-2025-02-07-2025-10-17-2026-03-06-2026-09-11/2027-02-12/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "c2960acde3ad",
+   "title": "FASCINATING AIDA",
+   "dates": [
+    "2027-02-13"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/fascinating-aida-2",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "630bc1a55a06",
+   "title": "Galentine's Day Party",
+   "dates": [
+    "2027-02-13"
+   ],
+   "time": "13:00",
+   "venue": "Foundry Project Harrogate",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Foundry-Project-Harrogate/Galentines-Day-Party/43218549/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "48f8f19ad515",
+   "title": "FML For The Love Of House.....",
+   "dates": [
+    "2027-02-13"
+   ],
+   "time": "14:00",
+   "venue": "The Yorkshire Hotel Sky Bar",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/The-Yorkshire-Hotel---Sky-Bar/FML-For-The-Love-Of-House/43161883/",
+   "booking_url": null,
+   "price": null,
+   "category": "Live music",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "5a6a971400ec",
+   "title": "Eagles By Candlelight returns to Ripon Cathedral!",
+   "dates": [
+    "2027-02-13"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Cathedral",
+   "town": "Ripon",
+   "url": "https://riponcathedral.org.uk/events/eagles-by-candlelight-returns-to-ripon-cathedral-2/",
+   "booking_url": null,
+   "price": null,
+   "category": "Concert",
+   "source": "ripon-cathedral",
+   "source_kind": "venue"
+  },
+  {
+   "id": "8b78a93fc621",
+   "title": "THE AMY WINEHOUSE BAND",
+   "dates": [
+    "2027-02-14"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/the-amy-winehouse-band",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "2d3ed09d847b",
+   "title": "BIG LOVE",
+   "dates": [
+    "2027-02-14"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/big-love/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "541844a3e649",
+   "title": "THE WHISKY PISTOLS",
+   "dates": [
+    "2027-02-14"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/the-whisky-pistols/2027-02-14/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "e5268f311bb0",
+   "title": "Banff Film Festival 2027 (Red Film Programme)",
+   "dates": [
+    "2027-02-17"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/banff-film-festival-2027-red-film-programme",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "a8f475d5c9f2",
+   "title": "Speed Dating in Harrogate @ The Barologist | 30s-40s",
+   "dates": [
+    "2027-02-17"
+   ],
+   "time": "20:00",
+   "venue": "The Barologist",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/The-Barologist/Speed-Dating-in-Harrogate--The-Barologist--30s-40s/43056693/",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "cb874da255ca",
+   "title": "MO GILLIGAN: THE MO YOU KNOW",
+   "dates": [
+    "2027-02-18"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/mo-gilligan-the-mo-you-know",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3083eb063be5",
+   "title": "DIVAS OF THE WORLD 2027",
+   "dates": [
+    "2027-02-19"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/divas-of-the-world-2027",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "fd3880b8d56e",
+   "title": "SUPERCELL",
+   "dates": [
+    "2027-02-19"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/supercell-5-2023-07-21-2024-03-15-2024-08-23-2025-06-20/2027-02-19/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "686fc82dff3b",
+   "title": "UK Pink Floyd Experience",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/uk-pink-floyd-experience-2",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "9a3d69d6372b",
+   "title": "Harrogate W4 v University of Leeds W3 (hockey, YNE Moor & Dale Women's Division 1)",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "9a3d69d6372b",
+   "title": "Harrogate W2 v Phoenix (Sheffield) Ladies W1 (hockey, YNE Yorkshire Women's Division 1)",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "9a3d69d6372b",
+   "title": "Harrogate M2 v Slazenger M1 (hockey, YNE Yorkshire Open - Men's Division 1)",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "9a3d69d6372b",
+   "title": "Harrogate M4 v Halifax M3 (hockey, YNE Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "d0b6eaca7f8b",
+   "title": "Queen By Candlelight returns to Ripon Cathedral!",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Cathedral",
+   "town": "Ripon",
+   "url": "https://riponcathedral.org.uk/events/queen-by-candlelight-returns-to-ripon-cathedral/",
+   "booking_url": null,
+   "price": null,
+   "category": "Concert",
+   "source": "ripon-cathedral",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3b847b430868",
+   "title": "STONE DEAD JOHN",
+   "dates": [
+    "2027-02-20"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/stone-dead-john/2027-02-20/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "4b0aa97f632c",
+   "title": "The Classic Rock Show",
+   "dates": [
+    "2027-02-21"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/the-classic-rock-show-2",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "758001fbf3c3",
+   "title": "RATTLESNAKE SHAKE",
+   "dates": [
+    "2027-02-21"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/rattlesnake-shake/2027-02-21/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "c819e34d089e",
+   "title": "BLIND MONKEYS",
+   "dates": [
+    "2027-02-21"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/blind-monkeys-2026-01-25-2026-08-09-2026-09-13/2027-02-21/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "ba8a0f5ac721",
+   "title": "Harrogate and Knaresborough Area Planning Committee",
+   "dates": [
+    "2027-02-23"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=2096&MId=20730",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "ec2483c76122",
+   "title": "ROYAL HALL OPEN DAY",
+   "dates": [
+    "2027-02-23"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/royal-hall-open-day-230227",
+   "booking_url": null,
+   "price": null,
+   "category": null,
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "df5942fb655a",
+   "title": "Layton Williams: Layton Live 2027",
+   "dates": [
+    "2027-02-24"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/layton-williams-layton-live-2027",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "a0166885c9f9",
+   "title": "THE ETERNAL SHAME OF SUE PERKINS",
+   "dates": [
+    "2027-02-26"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/the-eternal-shame-of-sue-perkins",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "6262d90b73a3",
+   "title": "RIVER KING BAND",
+   "dates": [
+    "2027-02-26"
+   ],
+   "time": "21:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/river-king-band/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "9551ff32dbc6",
+   "title": "10cc and Another Bloody Greatest Hits Tour",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": null,
+   "venue": "Harrogate Convention Centre, Main Auditorium",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/10cc-and-another-bloody-greatest-hits-tour",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "9de2222fac00",
+   "title": "MAISIE ADAM: WHATSHERFACE AT THE ROYAL HALL 2027",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/maisie-adam-whatsherface-at-the-royal-hall-2027",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "cfd402d2631a",
+   "title": "Harrogate W5 v Horsforth Ladies 1 (hockey, YNE Moor & Dale Women's Division 2)",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "cfd402d2631a",
+   "title": "Harrogate W1 v Leeds W3 (hockey, Yorkshire & North East Women's Division 1)",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "cfd402d2631a",
+   "title": "Harrogate M1 v Wakefield M1 (hockey, Yorkshire & North East Open - Men's Premier Division)",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "cfd402d2631a",
+   "title": "Harrogate M3 v Leeds M5 (hockey, YNE Moor & Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "cfd402d2631a",
+   "title": "Harrogate W6 v University of Leeds W7 (hockey, YNE Dale Women's Division 1)",
+   "dates": [
+    "2027-02-27"
+   ],
+   "time": "16:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "a8b1256f3402",
+   "title": "Joe warren",
+   "dates": [
+    "2027-02-27",
+    "2027-04-10"
+   ],
+   "time": "20:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/joe-warren-katie-obriens-harrogate-17627504",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "66dc8ff6934b",
+   "title": "VINTAGE",
+   "dates": [
+    "2027-02-28"
+   ],
+   "time": "15:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/vintage-6-2023-08-13-2023-10-01-2024-02-18-2024-06-09-2024-11-24-2026-03-01-2026-09-13/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "515959b07850",
+   "title": "HEISENBUG",
+   "dates": [
+    "2027-02-28"
+   ],
+   "time": "18:00",
+   "venue": "Blues Bar",
+   "town": "Harrogate",
+   "url": "https://www.bluesbar.co.uk/event/heisenbug/",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "blues-bar",
+   "source_kind": "venue"
+  },
+  {
+   "id": "8b0d640cfc52",
+   "title": "Skipton and Ripon Area Planning Committee",
+   "dates": [
+    "2027-03-02"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Ripon",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=2097&MId=20771",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "a5303d1a94af",
+   "title": "Pateley Bridge Town Council: Full Council",
+   "dates": [
+    "2027-03-02"
+   ],
+   "time": "18:30",
+   "venue": null,
+   "town": "Pateley Bridge",
+   "url": "https://www.pateleybridgetowncouncil.gov.uk/the-council/meeting-calendar/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "pateley-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "f0e83a643985",
+   "title": "Hilarity Bites Comedy Club ft. Sam Avery & Alex Mitchell",
+   "dates": [
+    "2027-03-02"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Arts Hub",
+   "town": "Ripon",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Ripon-Arts-Hub/Hilarity-Bites-Comedy-Club-ft-Sam-Avery--Alex-Mitchell/43390390/",
+   "booking_url": null,
+   "price": null,
+   "category": "Comedy",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "de40b90bc276",
+   "title": "Harrogate Town Council: Full Council",
+   "dates": [
+    "2027-03-03"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "d4158973906a",
+   "title": "Skipton and Ripon Area Committee",
+   "dates": [
+    "2027-03-04"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Ripon",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=1146&MId=20965",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "16d9adcc4bdf",
+   "title": "Harrogate W6 v Adel W6 (hockey, YNE Dale Women's Division 1)",
+   "dates": [
+    "2027-03-06"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "16d9adcc4bdf",
+   "title": "Harrogate W1 v Kingston-upon-Hull W1 (hockey, Yorkshire & North East Women's Division 1)",
+   "dates": [
+    "2027-03-06"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "16d9adcc4bdf",
+   "title": "Harrogate M1 v Whitley Bay & Tynemouth M1 (hockey, Yorkshire & North East Open - Men's Premier Division)",
+   "dates": [
+    "2027-03-06"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "16d9adcc4bdf",
+   "title": "Harrogate M3 v Kingston-upon-Hull M3 (hockey, YNE Moor & Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-03-06"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "8ac5e038c4b2",
+   "title": "Harrogate Town Council: Finance and General Purposes Committee",
+   "dates": [
+    "2027-03-10"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "8ac5e038c4b2",
+   "title": "Harrogate Town Council: Planning & Regulatory Committee",
+   "dates": [
+    "2027-03-10"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "e467de34eb1b",
+   "title": "AireCon Analog Gaming Festival 2027",
+   "dates": [
+    "2027-03-11",
+    "2027-03-12",
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "time": null,
+   "venue": "Harrogate Convention Centre, Exhibition Halls",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/airecon-analog-gaming-festival-2027",
+   "booking_url": null,
+   "price": null,
+   "category": "Exhibition",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "f8060677523e",
+   "title": "Bowie By Candlelight returns to Ripon Cathedral!",
+   "dates": [
+    "2027-03-12"
+   ],
+   "time": "19:30",
+   "venue": "Ripon Cathedral",
+   "town": "Ripon",
+   "url": "https://riponcathedral.org.uk/events/bowie-by-candlelight-returns-to-ripon-cathedral/",
+   "booking_url": null,
+   "price": null,
+   "category": "Concert",
+   "source": "ripon-cathedral",
+   "source_kind": "venue"
+  },
+  {
+   "id": "b8be91fec825",
+   "title": "BEAR GRYLLS - NEVER GIVE UP",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": null,
+   "venue": "Harrogate Convention Centre, Mail Auditorium",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/bear-grylls",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "594e12e8f3a1",
+   "title": "Harrogate W5 v Aire Valley W2 (hockey, YNE Moor & Dale Women's Division 2)",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "594e12e8f3a1",
+   "title": "Harrogate W4 v Acomb 1 (hockey, YNE Moor & Dale Women's Division 1)",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "594e12e8f3a1",
+   "title": "Harrogate M2 v Huddersfield Dragons M1 (hockey, YNE Yorkshire Open - Men's Division 1)",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "594e12e8f3a1",
+   "title": "Harrogate W2 v City Of York W2 (hockey, YNE Yorkshire Women's Division 1)",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "594e12e8f3a1",
+   "title": "Harrogate M4 v Ben Rhydding M6 (hockey, YNE Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-03-13"
+   ],
+   "time": "16:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "9b2c21b517b4",
+   "title": "James Scanlan",
+   "dates": [
+    "2027-03-17"
+   ],
+   "time": "18:00",
+   "venue": "Katie O'Brien's",
+   "town": "Harrogate",
+   "url": "https://www.gigpig.uk/whats-on/james-scanlan-katie-obriens-harrogate-17519984",
+   "booking_url": null,
+   "price": null,
+   "category": "Music",
+   "source": "katies",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3d7a4630d569",
+   "title": "AN AUDIENCE WITH AGGERS & TUFFERS",
+   "dates": [
+    "2027-03-19"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/an-audience-with-aggers-tuffers",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "d09bdef7832b",
+   "title": "HSO: A Night of Beethoven",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/hso-a-night-of-beethoven",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "d126591a96a3",
+   "title": "Harrogate W6 v Aire Valley W3 (hockey, YNE Dale Women's Division 1)",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "10:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "d126591a96a3",
+   "title": "Harrogate M3 v Bradford M1 (hockey, YNE Moor & Dale Open - Men's Division 1)",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "12:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "d126591a96a3",
+   "title": "Harrogate M1 v City Of York M1 (hockey, Yorkshire & North East Open - Men's Premier Division)",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "13:30",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "d126591a96a3",
+   "title": "Harrogate W1 v Sheffield W2 (hockey, Yorkshire & North East Women's Division 1)",
+   "dates": [
+    "2027-03-20"
+   ],
+   "time": "15:00",
+   "venue": "Granby Hockey Centre",
+   "town": "Harrogate",
+   "url": "https://www.englandhockey.co.uk/clubs/harrogate-hc/fixtures",
+   "booking_url": null,
+   "price": null,
+   "category": "Sport, hockey",
+   "source": "harrogate-hockey",
+   "source_kind": "sport"
+  },
+  {
+   "id": "6708e6a2afb0",
+   "title": "BJÖRN AGAIN",
+   "dates": [
+    "2027-03-21"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/björn-again",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "8225b73a0306",
+   "title": "Hand Made Man with Patrick Grant",
+   "dates": [
+    "2027-03-22"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/hand-made-man-with-patrick-grant",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "3ff2fe3e7f6e",
+   "title": "A Night to Remember Motown Show",
+   "dates": [
+    "2027-03-25"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/a-night-to-remember-motown-show-2027",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "0c6f07ae94e8",
+   "title": "Harrogate and Knaresborough Area Committee",
+   "dates": [
+    "2027-03-25"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=1148&MId=20895",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "574575a02785",
+   "title": "Harrogate Town Council: Annual Town Meeting",
+   "dates": [
+    "2027-03-26"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "6c110c193204",
+   "title": "Bowie Live",
+   "dates": [
+    "2027-03-27"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/bowie-live",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "b286bd5f6124",
+   "title": "Harrogate and Knaresborough Area Planning Committee",
+   "dates": [
+    "2027-03-30"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=2096&MId=20731",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "11eb60b6a6cd",
+   "title": "G4: Phantoms of the Popera",
+   "dates": [
+    "2027-03-31"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/g4-phantoms-of-the-popera",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "398e9e3038cf",
+   "title": "Harrogate Town Council: Planning & Regulatory Committee",
+   "dates": [
+    "2027-03-31"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "2473b480b482",
+   "title": "Phantoms of the Popera",
+   "dates": [
+    "2027-03-31"
+   ],
+   "time": "20:30",
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.skiddle.com/whats-on/Harrogate/Royal-Hall/Phantoms-of-the-Popera/42832387/",
+   "booking_url": null,
+   "price": "£28.00",
+   "category": "Theatre",
+   "source": "skiddle",
+   "source_kind": "aggregator"
+  },
+  {
+   "id": "254780c3701a",
+   "title": "Susannah Lipscomb & Kate Williams: To Kill a Queen",
+   "dates": [
+    "2027-04-01"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/to-kill-a-queen-elizabeth-i-mary-queens-of-scots-and-the-politics-of-survival",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "4f80d050a7aa",
+   "title": "GIOVANNI - UNSTOPPABLE",
+   "dates": [
+    "2027-04-02"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/giovanni-unstoppable",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "a06a4a8c9b8d",
+   "title": "Liam Gray – Live at the Royal Hall",
+   "dates": [
+    "2027-04-03"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/liam-gray-live-at-the-royal-hall",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "df04731272d2",
+   "title": "Skipton and Ripon Area Planning Committee",
+   "dates": [
+    "2027-04-06"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Ripon",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=2097&MId=20772",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "d67b10c33c6f",
+   "title": "Gyles Brandreth: Up Memory Lane!",
+   "dates": [
+    "2027-04-07"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/gyles-brandreth-up-memory-lane",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "681755f368ef",
+   "title": "Harrogate Town Council: Full Council",
+   "dates": [
+    "2027-04-07"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "80d0acc3b5a8",
+   "title": "Harrogate Town Council: Finance and General Purposes Committee",
+   "dates": [
+    "2027-04-14"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  },
+  {
+   "id": "de2bbc6c92ae",
+   "title": "Northern Live – Do I love You",
+   "dates": [
+    "2027-04-17"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/-2",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "ceaa577a503a",
+   "title": "The Making of Britain with Dan Snow",
+   "dates": [
+    "2027-04-19"
+   ],
+   "time": null,
+   "venue": "Royal Hall",
+   "town": "Harrogate",
+   "url": "https://www.harrogateconventioncentre.co.uk/whats-on/the-making-of-britain-with-dan-snow",
+   "booking_url": null,
+   "price": null,
+   "category": "Entertainment",
+   "source": "hcc",
+   "source_kind": "venue"
+  },
+  {
+   "id": "f52ade1135d0",
+   "title": "Harrogate and Knaresborough Area Planning Committee",
+   "dates": [
+    "2027-04-20"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://edemocracy.northyorks.gov.uk/ieListDocuments.aspx?CId=2096&MId=20732",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "ny-democracy",
+   "source_kind": "council"
+  },
+  {
+   "id": "718ddc91b03f",
+   "title": "Harrogate Town Council: Planning & Regulatory Committee",
+   "dates": [
+    "2027-04-21"
+   ],
+   "time": null,
+   "venue": null,
+   "town": "Harrogate",
+   "url": "https://harrogatetowncouncil.gov.uk/the-council/meetings/",
+   "booking_url": null,
+   "price": null,
+   "category": "Council meeting",
+   "source": "harrogate-tc",
+   "source_kind": "council"
+  }
+ ]
+}

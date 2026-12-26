@@ -1,0 +1,276 @@
+{
+ "pulled": "21 Dec 2026",
+ "window": "last 14 days",
+ "counts": {
+  "posts": 304,
+  "platforms": 4
+ },
+ "summary": "Over the last two weeks, people in Leeds posted most about gigs, Christmas days out and places to eat. Morrissey, Dermot Kennedy and a Michael Jackson tribute show played the first direct bank arena, and Bleech 9:3 played the Brudenell. The Christmas markets, the Northern Lights trail at Temple Newsam and Christmas shows were popular. Many fans are still waiting for the Leeds Festival 2027 line-up.",
+ "themes": [
+  {
+   "title": "A busy run of gigs",
+   "towns": [
+    "City centre",
+    "Headingley & Kirkstall"
+   ],
+   "text": "At least six posts came from Morrissey at the first direct bank arena on 19 December. A Dermot Kennedy video from the arena had about 43k views. Bleech 9:3 at the Brudenell drew at least six posts, and Shed Seven and Jamie T played the O2 Academy.",
+   "links": [
+    {
+     "t": "Dermot Kennedy at the arena (TikTok)",
+     "u": "https://www.tiktok.com/@tyler_concertss/video/7720815495561088258"
+    },
+    {
+     "t": "Shed Seven at the O2 Academy (Instagram)",
+     "u": "https://www.instagram.com/reel/Dg4kr63ALzk/"
+    }
+   ]
+  },
+  {
+   "title": "The Christmas markets",
+   "towns": [
+    "City centre"
+   ],
+   "text": "The council says the markets in City Square and Millennium Square are open until 23 December, and Ice Cube until 31 December. About eight posts were about the markets. One r/Leeds thread asking if the market is worth a visit drew 67 comments.",
+   "links": [
+    {
+     "t": "Leeds Council on the markets (TikTok)",
+     "u": "https://www.tiktok.com/@leedscouncil/video/7717655695771897121"
+    },
+    {
+     "t": "Is the market worth a visit? (Reddit)",
+     "u": "https://www.reddit.com/r/Leeds/comments/1yk3gh2/is_it_worth_visiting_the_leeds_xmas_market_this/"
+    }
+   ]
+  },
+  {
+   "title": "Waiting for the Leeds Festival 2027 line-up",
+   "towns": [
+    "Outer towns"
+   ],
+   "text": "At least seven posts ask when the 2027 line-up will be announced. The most-watched, with about 115k views, thinks it will come in January 2027 at the earliest.",
+   "links": [
+    {
+     "t": "When will the line-up come? (TikTok)",
+     "u": "https://www.tiktok.com/@thatfestivalgirl/video/7720705782248967446"
+    }
+   ]
+  },
+  {
+   "title": "Christmas and winter theatre",
+   "towns": [
+    "City centre"
+   ],
+   "text": "Opera North is putting on A Christmas Carol at the Howard Assembly Room from 18 December until Christmas Eve. Northern Ballet's Cinderella is in Leeds. Everybody's Talking About Jamie opens at Leeds Grand Theatre, 15 to 23 January.",
+   "links": [
+    {
+     "t": "A Christmas Carol, Opera North (Instagram)",
+     "u": "https://www.instagram.com/reel/DhDJGGLRxC8/"
+    },
+    {
+     "t": "Jamie at the Grand Theatre (TikTok)",
+     "u": "https://www.tiktok.com/@welcometoleeds/video/7718831963938753814"
+    }
+   ]
+  },
+  {
+   "title": "Family days out",
+   "towns": [
+    "East Leeds",
+    "Outer towns"
+   ],
+   "text": "The new Airhop Leeds trampoline park, which used to be Jump Inc, was the most-watched family post, at about 239k views. The Northern Lights trail at Temple Newsam runs until 31 December. People also shared Elf Academy at Temple Newsam and Christmas at Harewood House.",
+   "links": [
+    {
+     "t": "Airhop Leeds (TikTok)",
+     "u": "https://www.tiktok.com/@lostinleeds_/video/7721079380755090710"
+    },
+    {
+     "t": "Northern Lights, Temple Newsam (TikTok)",
+     "u": "https://www.tiktok.com/@jesskesteven/video/7717214800874458401"
+    }
+   ]
+  },
+  {
+   "title": "Places to eat",
+   "towns": [
+    "City centre",
+    "North Leeds",
+    "Headingley & Kirkstall",
+    "Outer towns"
+   ],
+   "text": "Food creators shared cheap lunches and hidden gems. A £2.10 pizza slice at Belgrave Music Hall had about 25k views. Mistal Kitchen in Otley, El Bareto in Chapel Allerton and Only Bread in Headingley were also popular.",
+   "links": [
+    {
+     "t": "Pizza slices at Belgrave Music Hall (TikTok)",
+     "u": "https://www.tiktok.com/@erinrivers_/video/7720369287222791457"
+    },
+    {
+     "t": "Mistal Kitchen, Otley (TikTok)",
+     "u": "https://www.tiktok.com/@erinrivers_/video/7721386676060278055"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Belgrave Music Hall",
+   "town": "City centre",
+   "why": "Home of Dough Boys, with half-price pizza slices at £2.10. Called the cheapest but still tastiest lunch in Leeds. About 25k views.",
+   "link": "https://www.tiktok.com/@erinrivers_/video/7720369287222791457"
+  },
+  {
+   "name": "The New Conservatory",
+   "town": "City centre",
+   "why": "A pub below the streets on Albion Place since 1982. Its own video had about 27k views.",
+   "link": "https://www.tiktok.com/@thenewconleeds/video/7717354937289805078"
+  },
+  {
+   "name": "Mistal Kitchen",
+   "town": "Outer towns",
+   "why": "A vegetarian restaurant in Otley, called a \"proper hidden gem\". About 27k views.",
+   "link": "https://www.tiktok.com/@erinrivers_/video/7721386676060278055"
+  },
+  {
+   "name": "El Bareto",
+   "town": "North Leeds",
+   "why": "A family-owned tapas bar in Chapel Allerton. About 25k views.",
+   "link": "https://www.tiktok.com/@el.bareto.leeds/video/7718455319998975235"
+  },
+  {
+   "name": "Only Bread",
+   "town": "Headingley & Kirkstall",
+   "why": "A bakery by the stadium, called \"a hidden gem\". About 19k views.",
+   "link": "https://www.tiktok.com/@erinrivers_/video/7718093048223124775"
+  },
+  {
+   "name": "Kirkgate Market",
+   "town": "City centre",
+   "why": "Named for lunch at the Amazing Gyoza stall (about 15k views) and for breakfast and a wander.",
+   "link": "https://www.tiktok.com/@the.tight.englishman/video/7716979504505228566"
+  },
+  {
+   "name": "Northern Lights, Temple Newsam",
+   "town": "East Leeds",
+   "why": "A Christmas light trail through the woods, running until 31 December. \"Truly is a magical evening.\"",
+   "link": "https://www.tiktok.com/@jesskesteven/video/7717214800874458401"
+  },
+  {
+   "name": "Brudenell Social Club",
+   "town": "Headingley & Kirkstall",
+   "why": "At least six posts about Bleech 9:3. One fan called it \"my favourite venue\".",
+   "link": "https://www.tiktok.com/@xeemilyyx/video/7717827378721967382"
+  }
+ ],
+ "complaints": [
+  {
+   "title": "Is the Christmas Market worth it?",
+   "towns": [
+    "City centre"
+   ],
+   "text": "One r/Leeds user remembered a past visit as \"rather poor\" and asked if it is better this year. The thread drew 67 comments."
+  },
+  {
+   "title": "Bad experiences in the city centre",
+   "towns": [
+    "City centre"
+   ],
+   "text": "One r/Leeds user asked if their bad experiences in the city centre are normal. The thread drew 76 comments."
+  },
+  {
+   "title": "A small city centre",
+   "towns": [
+    "City centre"
+   ],
+   "text": "A newcomer from London said they dislike Leeds and called it \"a pretty small city centre\". The thread drew 54 comments."
+  },
+  {
+   "title": "A slow festival line-up",
+   "towns": [
+    "Outer towns"
+   ],
+   "text": "Fans say the Leeds Festival line-up is late, and ask \"why is it taking soooo long?\""
+  }
+ ],
+ "posts": [
+  {
+   "title": "Airhop Leeds, a new trampoline park",
+   "url": "https://www.tiktok.com/@lostinleeds_/video/7721079380755090710",
+   "n": "239k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "Across Leeds"
+   ]
+  },
+  {
+   "title": "When will the festival line-up come?",
+   "url": "https://www.tiktok.com/@thatfestivalgirl/video/7720705782248967446",
+   "n": "115k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "Outer towns"
+   ]
+  },
+  {
+   "title": "Cycling now banned on some shopping streets",
+   "url": "https://www.tiktok.com/@leedsplussocial/video/7719078705183640854",
+   "n": "69k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "Dermot Kennedy at the arena",
+   "url": "https://www.tiktok.com/@tyler_concertss/video/7720815495561088258",
+   "n": "43k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "Mistal Kitchen in Otley",
+   "url": "https://www.tiktok.com/@erinrivers_/video/7721386676060278055",
+   "n": "27k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "Outer towns"
+   ]
+  },
+  {
+   "title": "The New Conservatory on Albion Place",
+   "url": "https://www.tiktok.com/@thenewconleeds/video/7717354937289805078",
+   "n": "27k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "£2.10 pizza slices at Belgrave Music Hall",
+   "url": "https://www.tiktok.com/@erinrivers_/video/7720369287222791457",
+   "n": "25k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "City centre"
+   ]
+  },
+  {
+   "title": "El Bareto in Chapel Allerton",
+   "url": "https://www.tiktok.com/@el.bareto.leeds/video/7718455319998975235",
+   "n": "25k",
+   "unit": "views",
+   "platform": "TikTok",
+   "towns": [
+    "North Leeds"
+   ]
+  }
+ ]
+}
