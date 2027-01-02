@@ -1,0 +1,86 @@
+{
+ "pulled": "28 Dec 2026",
+ "window": "last 14 days",
+ "counts": {"posts": 88, "platforms": 5},
+ "summary": "We looked at what people posted about Harrogate, Knaresborough, Ripon, Pateley Bridge and Nidderdale in the last two weeks. Polar Kingdom at the Great Yorkshire Showground was again the biggest talking point, though several later visitors said they enjoyed it. People also shared Christmas in Knaresborough, the ancient crypt at Ripon Cathedral, the Harrogate Theatre pantomime and winter walks in Nidderdale.",
+ "themes": [
+  {
+   "title": "Polar Kingdom at the Great Yorkshire Showground",
+   "towns": ["Harrogate"],
+   "text": "Six posts discuss this Christmas attraction. A national news video, watched about 2.8 million times, says families called it a rip-off. Four visitors posted their own reviews, and three of them said they had a good time.",
+   "links": [
+    {"t": "Families call Polar Kingdom a rip-off (TikTok)", "u": "https://www.tiktok.com/@dailymailuk/video/7719864946594467094"},
+    {"t": "An honest review of Polar Kingdom (TikTok)", "u": "https://www.tiktok.com/@eleanormaewheatley/video/7720948064059526422"}
+   ]
+  },
+  {
+   "title": "Ripon Cathedral and its crypt",
+   "towns": ["Ripon"],
+   "text": "About fourteen posts feature Ripon Cathedral. Visitors were drawn to its Anglo-Saxon crypt, which posts say was built in 672. The cathedral also shared its Christmas services online, including the Festival of Lessons and Carols on 24 December.",
+   "links": [
+    {"t": "The Anglo-Saxon crypt (TikTok)", "u": "https://www.tiktok.com/@colette.myers4/video/7722205483389537558"},
+    {"t": "Festival of Lessons and Carols (YouTube)", "u": "https://www.youtube.com/watch?v=_M7Wi046FAE"}
+   ]
+  },
+  {
+   "title": "Knaresborough at Christmas",
+   "towns": ["Knaresborough"],
+   "text": "About twenty posts show Knaresborough over Christmas: the river, the viaduct, the castle and the market square. Three visitors filmed Mother Shipton's Cave, and one walking tour shows the Christmas market.",
+   "links": [
+    {"t": "A visit to Knaresborough (Instagram)", "u": "https://www.instagram.com/reel/DhctHPmo2xe/"},
+    {"t": "Walking tour and Christmas market (YouTube)", "u": "https://www.youtube.com/watch?v=7Sb29YCk2-Y"}
+   ]
+  },
+  {
+   "title": "Sleeping Beauty pantomime",
+   "towns": ["Harrogate"],
+   "text": "Four posts from Harrogate Theatre and a local news account cover this year's pantomime, Sleeping Beauty. One post says it runs until 17 January.",
+   "links": [
+    {"t": "Panto magic at Harrogate Theatre (TikTok)", "u": "https://www.tiktok.com/@harrogatetheatre/video/7722105591434333462"},
+    {"t": "Getting to know the Sleeping Beauty stars (Instagram)", "u": "https://www.instagram.com/reel/Dg-aE6TzI3o/"}
+   ]
+  },
+  {
+   "title": "Winter walks in Nidderdale",
+   "towns": ["Pateley Bridge", "Nidderdale", "Knaresborough"],
+   "text": "About seven posts show walks and rides in the dales. They include a walk from Pateley Bridge up to Brimham Rocks, a walk on Nought Moor and a dog-friendly circuit of the Nidd Gorge from Knaresborough. One visitor says Glow Wild at How Stean Gorge runs until March.",
+   "links": [
+    {"t": "Nidd Gorge circular walk (TikTok)", "u": "https://www.tiktok.com/@wildpackcollectiveuk/video/7723589295633747233"},
+    {"t": "Pateley Bridge to Brimham Rocks (TikTok)", "u": "https://www.tiktok.com/@yorkshireactive/video/7722160221384215830"}
+   ]
+  },
+  {
+   "title": "Festive food and stays",
+   "towns": ["Harrogate", "Pateley Bridge"],
+   "text": "About fourteen posts cover food and hotel stays. Weetons food hall was praised for its Christmas displays, and the West Park Hotel launched a winter menu. The Pancake House in Pateley Bridge says it is closed from 31 December to 1 January.",
+   "links": [
+    {"t": "Christmas at Weetons (TikTok)", "u": "https://www.tiktok.com/@erinrivers_/video/7720732169965948193"},
+    {"t": "The Pancake House, Pateley Bridge (TikTok)", "u": "https://www.tiktok.com/@patelypancakehouse/video/7721779912582974753"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "Weetons", "town": "Harrogate", "why": "Called a favourite garden centre that puts you in the festive mood, and good for presents: 30,753 views.", "link": "https://www.tiktok.com/@erinrivers_/video/7720732169965948193"},
+  {"name": "Ripon Cathedral", "town": "Ripon", "why": "Visitors were fascinated by its crypt, said to be over 1,300 years old: 7,541 views on one post.", "link": "https://www.tiktok.com/@colette.myers4/video/7722205483389537558"},
+  {"name": "Mother Shipton's Cave", "town": "Knaresborough", "why": "Three visitors filmed it over Christmas, calling it one of Yorkshire's most fascinating historic attractions: 6,066 views on one post.", "link": "https://www.instagram.com/reel/DhdcIA-x6I0/"},
+  {"name": "Harrogate Theatre", "town": "Harrogate", "why": "The pantomime Sleeping Beauty, which one post says runs until 17 January: 4,757 views on its own post.", "link": "https://www.tiktok.com/@harrogatetheatre/video/7722105591434333462"},
+  {"name": "Nidd Gorge", "town": "Knaresborough", "why": "A dog-friendly 9.7 km circular walk from Conyngham Hall car park, following the River Nidd: 2,785 views.", "link": "https://www.tiktok.com/@wildpackcollectiveuk/video/7723589295633747233"},
+  {"name": "The West Park Hotel", "town": "Harrogate", "why": "A new winter menu in its AA Rosette restaurant: 855 views.", "link": "https://www.tiktok.com/@yorkshirefoodguide/video/7722456719296580886"},
+  {"name": "The Pancake House", "town": "Pateley Bridge", "why": "Three posts of its own, including a lunch of soup, a drink and a pancake for £12.50.", "link": "https://www.tiktok.com/@patelypancakehouse/video/7721704095337303335"},
+  {"name": "How Stean Gorge, Glow Wild", "town": "Pateley Bridge", "why": "A visitor described a great evening at the light event and says it runs until March: 740 views.", "link": "https://www.tiktok.com/@yorkshiregirlsolohiker/video/7721418584852892950"}
+ ],
+ "complaints": [
+  {"title": "Polar Kingdom", "towns": ["Harrogate"], "text": "A national news video says families called it an \"AI-generated\" rip-off and complained of long queues. A local news post says the organisers apologised to families who faced long queues."},
+  {"title": "Everyday manners", "towns": ["Harrogate"], "text": "A newcomer to Harrogate said many people do not return simple courtesies, such as thanks for a held door. The post drew 54 comments."}
+ ],
+ "posts": [
+  {"title": "Families call Polar Kingdom a rip-off", "url": "https://www.tiktok.com/@dailymailuk/video/7719864946594467094", "n": "2.8m", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "Christmas at Weetons", "url": "https://www.tiktok.com/@erinrivers_/video/7720732169965948193", "n": "31k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "Ripon Cathedral and Old Liberty Prison", "url": "https://www.youtube.com/watch?v=z2_9YPGlX8g", "n": "24k", "unit": "views", "platform": "YouTube", "towns": ["Ripon"]},
+  {"title": "An honest review of Polar Kingdom", "url": "https://www.tiktok.com/@eleanormaewheatley/video/7720948064059526422", "n": "20k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "A good day at Polar Kingdom", "url": "https://www.tiktok.com/@ayshas82/video/7719992182106508566", "n": "12k", "unit": "views", "platform": "TikTok", "towns": ["Harrogate"]},
+  {"title": "A visit to Knaresborough", "url": "https://www.instagram.com/reel/DhctHPmo2xe/", "n": "11k", "unit": "views", "platform": "Instagram", "towns": ["Knaresborough"]},
+  {"title": "A festive pub stop in Harrogate", "url": "https://www.youtube.com/watch?v=6g1b1CO5oJ0", "n": "9k", "unit": "views", "platform": "YouTube", "towns": ["Harrogate"]},
+  {"title": "Winter days in Knaresborough", "url": "https://www.tiktok.com/@annisadventures2001/video/7719884676957031702", "n": "7.8k", "unit": "views", "platform": "TikTok", "towns": ["Knaresborough"]}
+ ]
+}

@@ -1,0 +1,1 @@
+[["hg", "Harrogate", "harrogate"], ["kn", "Knaresborough", "knaresborough"], ["rp", "Ripon", "ripon"], ["pb", "Pateley Bridge", "pateley-bridge"]]

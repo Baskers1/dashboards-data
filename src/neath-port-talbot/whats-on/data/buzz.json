@@ -1,0 +1,83 @@
+{
+ "pulled": "29 Dec 2026",
+ "window": "last 14 days",
+ "counts": {"posts": 1059, "platforms": 3},
+ "summary": "Christmas and the days after it filled the fortnight in Neath Port Talbot. People shared walks and views, from the Bwlch Mountain road to a 10km circular walk from the Royal Oak in Bryn, each watched about 86,000 times. Cafes and pubs gave away free breakfasts and dinners, food reviews of The Front, The Hideout Cafe and Cinnamon Kitchen did well, and Aberavon and Briton Ferry Llansawel had derby days. Old photos of Neath, Briton Ferry and Port Talbot drew hundreds of likes.",
+ "themes": [
+  {
+   "title": "Walks, views and days out",
+   "towns": ["Port Talbot", "Margam"],
+   "text": "The most watched posts were about getting outdoors. Videos of the Bwlch Mountain road and of a 10km walk from the Royal Oak pub in Bryn were each watched about 86,000 times. Brombil Reservoir was filmed from the air, the new Christmas Woodland Trail at Wiggleys Fun Farm was shared, and the Glyncorrwg playground makeover was watched about 59,000 times.",
+   "links": [
+    {"t": "Over the Bwlch Mountain road (Facebook)", "u": "https://www.facebook.com/reel/1864908548053849/"},
+    {"t": "A 10km walk from the Royal Oak in Bryn (Facebook)", "u": "https://www.facebook.com/reel/2298719897355015/"}
+   ]
+  },
+  {
+   "title": "Christmas kindness",
+   "towns": ["Neath", "Port Talbot"],
+   "text": "The council thanked residents, businesses and volunteers for thousands of toys and gifts given to children. The Dillwyn Arms offered free Christmas dinners for collection on Christmas Eve, and The Docks Cafe said over 60 children came to a free breakfast with Father Christmas. Memo on the beach opened on Christmas morning as it does every year.",
+   "links": [
+    {"t": "Toys and gifts for children (Facebook)", "u": "https://www.facebook.com/NeathPortTalbotCBC/posts/pfbid02B4kSQpfC9k8TFRVSZ1pDKb8v4mBRjKCh8NBFiP9FCnPvpjcRr3C71PyEUNPL8LhAl"},
+    {"t": "Free Christmas dinners at The Dillwyn Arms (Facebook)", "u": "https://www.facebook.com/thedillwynarms/posts/pfbid02ni6auKntBoJDY9W7TQwxx4iasXdQHacLu1iMb1vUjnkTgeDhTka5inKgWhj2Ung3l"}
+   ]
+  },
+  {
+   "title": "Food reviews and festive treats",
+   "towns": ["Port Talbot", "Aberavon", "Neath", "Briton Ferry"],
+   "text": "At least eight posts reviewed local food. The cheese-pan burger at The Front was watched about 36,000 times, and a large breakfast at The Hideout Cafe about 10,000 times. Cinnamon Kitchen on Aberavon seafront was reviewed twice, and a food reviewer spent day 7 of his 12 days of Christmas in Neath. We Are Butty said its turkey and beef sold out again.",
+   "links": [
+    {"t": "Breakfast at The Hideout Cafe (TikTok)", "u": "https://www.tiktok.com/@scottjamesdale/video/7721775837871131926"},
+    {"t": "Cinnamon Kitchen on Aberavon seafront (Facebook)", "u": "https://www.facebook.com/reel/1157837096835812/"}
+   ]
+  },
+  {
+   "title": "Rugby and football derbies",
+   "towns": ["Aberavon", "Briton Ferry"],
+   "text": "Aberavon lost 26-29 at home to Swansea after a last-minute try, then lost 45-29 at Swansea on 27 December, with a try by Charlie Thomas watched about 26,000 times. Briton Ferry Llansawel beat Trefelin on derby day with an overhead kick watched about 14,000 times.",
+   "links": [
+    {"t": "Charlie Thomas try for Aberavon (TikTok)", "u": "https://www.tiktok.com/@s4cchwaraeon/video/7724042770951720214"},
+    {"t": "Briton Ferry Llansawel beat Trefelin (TikTok)", "u": "https://www.tiktok.com/@cymruleagues/video/7723636868285353255"}
+   ]
+  },
+  {
+   "title": "Old photos and local stars",
+   "towns": ["Neath", "Briton Ferry", "Port Talbot", "Aberavon"],
+   "text": "Old photos of Angel Square, Windsor Road and the Windsor Cinema in Neath, and of Briton Ferry, drew between 100 and 280 likes each. A new painting of Richard Burton, Anthony Hopkins and Michael Sheen had 2,317 likes, and Michael Sheen's Christmas narration about Port Talbot had 1,895. Swimmers also took the Boxing Day dip at Aberavon Beach.",
+   "links": [
+    {"t": "Painting of Burton, Hopkins and Sheen (Facebook)", "u": "https://www.facebook.com/groups/1016434321744080/permalink/29507694308858034/"},
+    {"t": "Angel Square, Neath (Facebook)", "u": "https://www.facebook.com/groups/68860453452/permalink/10166632072978453/"}
+   ]
+  },
+  {
+   "title": "Live music, books and a festival",
+   "towns": ["Neath", "Skewen", "Margam"],
+   "text": "The Bryncoch Inn had Christmas songs played live, The Green Dragon in Neath had a visit from Santa, and the Rock and Fountain in Skewen had a saxophone player. A book stall had a busy night at The Loft in Neath. In It Together Festival said it returns to Old Park Farm, Margam on 28 to 30 May 2027.",
+   "links": [
+    {"t": "In It Together Festival returns (TikTok)", "u": "https://www.tiktok.com/@inittogetherfestival/video/7719564457705262358"},
+    {"t": "Christmas songs at The Bryncoch Inn (Facebook)", "u": "https://www.facebook.com/thebryncochinn/videos/1883174756254354/"}
+   ]
+  }
+ ],
+ "places": [
+  {"name": "The Front", "town": "Port Talbot", "why": "Its double cheeseburger in a pan of hot cheese was watched about 36,000 times.", "link": "https://www.facebook.com/reel/1891355368580182/"},
+  {"name": "The Hideout Cafe", "town": "Port Talbot", "why": "Its large breakfast at £9.95 in the Aberafan Shopping Centre was watched about 10,000 times, with 337 likes.", "link": "https://www.tiktok.com/@scottjamesdale/video/7721775837871131926"},
+  {"name": "Cinnamon Kitchen", "town": "Aberavon", "why": "Reviewed in two videos watched about 13,000 times in all, and its own Christmas message had 278 likes.", "link": "https://www.tiktok.com/@mozamozaofficial/video/7721790621840690454"},
+  {"name": "Tikka Wala", "town": "Briton Ferry", "why": "A new Indian takeaway with box meals, reviewed in a video watched about 13,000 times.", "link": "https://www.facebook.com/reel/1592802885941298/"},
+  {"name": "Sgwd Gwladys", "town": "Glynneath", "why": "Its honeycomb cheesecake French toast with local Welsh honeycomb was watched about 9,800 times.", "link": "https://www.facebook.com/reel/2294252937786070/"},
+  {"name": "Forty Six", "town": "Neath", "why": "Came second for its Christmas window, and its white hot chocolate was watched about 10,600 times.", "link": "https://www.facebook.com/46neath/posts/pfbid02xCBdjozfzK4HegnQCyFYLnwLUkVWyn24uovH3DxnhpkXKQf3dV63kefhbK6LyqLKl"},
+  {"name": "We Are Butty", "town": "Neath", "why": "Said it sold out of turkey and beef again on a busy day, with 99 likes.", "link": "https://www.tiktok.com/@wearebutty/video/7722444572265155873"},
+  {"name": "The Bryncoch Inn", "town": "Neath", "why": "Live Christmas songs watched about 8,200 times, and its Christmas Day message had 104 likes.", "link": "https://www.facebook.com/thebryncochinn/videos/1883174756254354/"}
+ ],
+ "complaints": [],
+ "posts": [
+  {"title": "A 10km walk from the Royal Oak in Bryn", "url": "https://www.facebook.com/reel/2298719897355015/", "n": "86k", "unit": "views", "platform": "Facebook", "towns": []},
+  {"title": "Over the Bwlch Mountain road", "url": "https://www.facebook.com/reel/1864908548053849/", "n": "86k", "unit": "views", "platform": "Facebook", "towns": []},
+  {"title": "The Afan Forest Park from above", "url": "https://www.facebook.com/reel/1124826010538779/", "n": "75k", "unit": "views", "platform": "Facebook", "towns": []},
+  {"title": "Glyncorrwg playground's makeover", "url": "https://www.facebook.com/reel/1809490603461381/", "n": "59k", "unit": "views", "platform": "Facebook", "towns": []},
+  {"title": "Cheese-pan burger at The Front", "url": "https://www.facebook.com/reel/1891355368580182/", "n": "37k", "unit": "views", "platform": "Facebook", "towns": ["Port Talbot"]},
+  {"title": "Charlie Thomas try for Aberavon", "url": "https://www.tiktok.com/@s4cchwaraeon/video/7724042770951720214", "n": "26k", "unit": "views", "platform": "TikTok", "towns": ["Aberavon"]},
+  {"title": "A collectibles shop in Port Talbot", "url": "https://www.tiktok.com/@lukecolwellgoa/video/7722504212965330209", "n": "18k", "unit": "views", "platform": "TikTok", "towns": ["Port Talbot"]},
+  {"title": "Briton Ferry Llansawel beat Trefelin", "url": "https://www.tiktok.com/@cymruleagues/video/7723636868285353255", "n": "14k", "unit": "views", "platform": "TikTok", "towns": ["Briton Ferry"]}
+ ]
+}
